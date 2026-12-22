@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>AIBrix Wrapped · Community yearbook</title>
+    <link rel="icon" href="./brand.jpg" />
+    <link rel="stylesheet" href="./style.css" />
+    <script defer src="./card.js"></script>
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div><img src="./brand.jpg" alt="" />AIBrix <span>Wrapped</span></div>
+      <a href="https://github.com/googs1025/aibrix-wrapped">View source ↗</a>
+    </header>
+    <main>
+      <section>
+        <p class="label">COMMUNITY YEARBOOK</p>
+        <h1>Your year <br />in <em>AIBrix.</em></h1>
+        <p>
+          See what you built, who approved your pull requests and how you helped
+          others ship.
+        </p>
+        <form>
+          <label for="user">GitHub username</label>
+          <div class="fields">
+            <div class="handle">
+              @<input
+                id="user"
+                list="names"
+                required
+                placeholder="username"
+                maxlength="40"
+                autocomplete="off"
+                spellcheck="false"
+                autocapitalize="none"
+              />
+            </div>
+            <select id="year" aria-label="Year">
+              <option>2026</option>
+              <option>2025</option>
+            </select>
+          </div>
+          <datalist id="names"></datalist>
+          <button id="generate">Generate my card →</button>
+        </form>
+        <p id="notice" role="status"></p>
+        <details>
+          <summary>How we count contributions</summary>
+          <p>
+            Public activity in
+            <a href="https://github.com/vllm-project/aibrix"
+              >vllm-project/aibrix</a
+            >, by UTC year. Merged PRs count by merge date. Line totals include
+            documentation, tests and generated files.
+          </p>
+          <p>
+            Reviews count distinct PRs by others with a submitted review,
+            including comment reviews. Active months include merges and reviews.
+            Approvers are ranked by distinct merged PRs with an approval by
+            merge time.
+          </p>
+          <p>
+            Components use changed paths. A PR can touch multiple areas. Titles
+            are playful descriptions, not official roles. This is an independent
+            community project.
+          </p>
+        </details>
+      </section>
+      <article>
+        <div class="caption">
+          <span id="caption">SAMPLE CARD</span><span id="stamp"></span>
+        </div>
+        <canvas
+          width="1080"
+          height="1350"
+          role="img"
+          aria-label="Contribution card"
+        ></canvas>
+        <div class="actions">
+          <button hidden id="native">Share</button
+          ><button id="save" disabled>Download PNG ↓</button
+          ><button id="share" disabled>Copy link</button>
+        </div>
+        <p id="feedback" role="status"></p>
+      </article>
+    </main>
+  </body>
+</html>

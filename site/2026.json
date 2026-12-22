@@ -1,0 +1,4910 @@
+{
+ "date": "2026-12-22",
+ "people": {
+  "1fanwang": {
+   "added": 661,
+   "approvers": [
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     1
+    ],
+    [
+     "Delivery",
+     1
+    ],
+    [
+     "Docs & Examples",
+     1
+    ]
+   ],
+   "deleted": 26,
+   "merged": 2,
+   "months": 2,
+   "name": "1fanwang",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "6riemann9": {
+   "added": 1064,
+   "approvers": [
+    [
+     "varungup90",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     2
+    ],
+    [
+     "Gateway",
+     2
+    ]
+   ],
+   "deleted": 19,
+   "merged": 2,
+   "months": 1,
+   "name": "6Riemann9",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "aarnavnoble": {
+   "added": 8084,
+   "approvers": [
+    [
+     "googs1025",
+     14
+    ],
+    [
+     "varungup90",
+     4
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     22
+    ],
+    [
+     "Gateway",
+     19
+    ],
+    [
+     "Docs & Examples",
+     8
+    ]
+   ],
+   "deleted": 929,
+   "merged": 43,
+   "months": 3,
+   "name": "AarnavNoble",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "abe-servescale": {
+   "added": 4094,
+   "approvers": [
+    [
+     "varungup90",
+     6
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     7
+    ],
+    [
+     "Docs & Examples",
+     6
+    ],
+    [
+     "Delivery",
+     3
+    ]
+   ],
+   "deleted": 702,
+   "merged": 9,
+   "months": 3,
+   "name": "abe-servescale",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "addielaruee": {
+   "added": 139,
+   "approvers": [
+    [
+     "Jeffwan",
+     1
+    ]
+   ],
+   "areas": [],
+   "deleted": 8,
+   "merged": 1,
+   "months": 1,
+   "name": "addielaruee",
+   "reviewed": 0,
+   "role": "Community Builder"
+  },
+  "agilealpha1": {
+   "added": 11,
+   "approvers": [
+    [
+     "varungup90",
+     2
+    ],
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     2
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ],
+   "deleted": 11,
+   "merged": 3,
+   "months": 1,
+   "name": "agilealpha1",
+   "reviewed": 0,
+   "role": "Knowledge Builder"
+  },
+  "alpe": {
+   "added": 232,
+   "approvers": [
+    [
+     "Jeffwan",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ],
+   "deleted": 0,
+   "merged": 1,
+   "months": 1,
+   "name": "alpe",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "alsh007": {
+   "added": 996,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ],
+    [
+     "zhangjyr",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     3
+    ],
+    [
+     "Gateway",
+     2
+    ],
+    [
+     "KV Cache",
+     2
+    ]
+   ],
+   "deleted": 56,
+   "merged": 10,
+   "months": 3,
+   "name": "AlSh007",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "alvarobalbin": {
+   "added": 6,
+   "approvers": [],
+   "areas": [
+    [
+     "Docs & Examples",
+     1
+    ],
+    [
+     "Gateway",
+     1
+    ],
+    [
+     "Runtime",
+     1
+    ]
+   ],
+   "deleted": 6,
+   "merged": 1,
+   "months": 1,
+   "name": "AlvaroBalbin",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "amirf194": {
+   "added": 188,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Runtime",
+     1
+    ]
+   ],
+   "deleted": 6,
+   "merged": 1,
+   "months": 1,
+   "name": "AmirF194",
+   "reviewed": 0,
+   "role": "Runtime Engineer"
+  },
+  "anai-guo": {
+   "added": 184,
+   "approvers": [
+    [
+     "Jeffwan",
+     1
+    ],
+    [
+     "varungup90",
+     1
+    ],
+    [
+     "zhangjyr",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Delivery",
+     1
+    ],
+    [
+     "Gateway",
+     1
+    ],
+    [
+     "KV Cache",
+     1
+    ]
+   ],
+   "deleted": 21,
+   "merged": 6,
+   "months": 2,
+   "name": "Anai-Guo",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "anencore94": {
+   "added": 1283,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     1
+    ],
+    [
+     "KV Cache",
+     1
+    ]
+   ],
+   "deleted": 71,
+   "merged": 1,
+   "months": 1,
+   "name": "anencore94",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "ankit373": {
+   "added": 877,
+   "approvers": [],
+   "areas": [
+    [
+     "Control Plane",
+     2
+    ],
+    [
+     "KV Cache",
+     1
+    ]
+   ],
+   "deleted": 47,
+   "merged": 4,
+   "months": 2,
+   "name": "ankit373",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "anonymouszed-beep": {
+   "added": 182,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     2
+    ],
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 47,
+   "merged": 3,
+   "months": 2,
+   "name": "ANONYMOUSZED-beep",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "arijitroy003": {
+   "added": 11,
+   "approvers": [
+    [
+     "varungup90",
+     2
+    ],
+    [
+     "Jeffwan",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Delivery",
+     1
+    ]
+   ],
+   "deleted": 11,
+   "merged": 3,
+   "months": 1,
+   "name": "arijitroy003",
+   "reviewed": 0,
+   "role": "Release Builder"
+  },
+  "arnavnagzirkar": {
+   "added": 270,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     1
+    ]
+   ],
+   "deleted": 0,
+   "merged": 1,
+   "months": 1,
+   "name": "arnavnagzirkar",
+   "reviewed": 0,
+   "role": "Knowledge Builder"
+  },
+  "ashrafahmed9": {
+   "added": 108,
+   "approvers": [
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     1
+    ],
+    [
+     "Delivery",
+     1
+    ],
+    [
+     "Docs & Examples",
+     1
+    ]
+   ],
+   "deleted": 10,
+   "merged": 1,
+   "months": 1,
+   "name": "AshrafAhmed9",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "ashsmith": {
+   "added": 899,
+   "approvers": [],
+   "areas": [
+    [
+     "Runtime",
+     1
+    ]
+   ],
+   "deleted": 31,
+   "merged": 1,
+   "months": 1,
+   "name": "ashsmith",
+   "reviewed": 0,
+   "role": "Runtime Engineer"
+  },
+  "askarshabdanov1-collab": {
+   "added": 557,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     1
+    ],
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 9,
+   "merged": 2,
+   "months": 2,
+   "name": "askarshabdanov1-collab",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "atao2004": {
+   "added": 922,
+   "approvers": [
+    [
+     "Jeffwan",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     1
+    ],
+    [
+     "Delivery",
+     1
+    ]
+   ],
+   "deleted": 36,
+   "merged": 1,
+   "months": 1,
+   "name": "atao2004",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "autopear": {
+   "added": 785,
+   "approvers": [
+    [
+     "DwyaneShi",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     1
+    ],
+    [
+     "KV Cache",
+     1
+    ]
+   ],
+   "deleted": 804,
+   "merged": 1,
+   "months": 1,
+   "name": "autopear",
+   "reviewed": 0,
+   "role": "Memory Architect"
+  },
+  "beastgotfried": {
+   "added": 299,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     1
+    ],
+    [
+     "KV Cache",
+     1
+    ]
+   ],
+   "deleted": 17,
+   "merged": 1,
+   "months": 1,
+   "name": "beastgotfried",
+   "reviewed": 0,
+   "role": "Memory Architect"
+  },
+  "begcdn": {
+   "added": 10,
+   "approvers": [],
+   "areas": [
+    [
+     "Docs & Examples",
+     1
+    ]
+   ],
+   "deleted": 6,
+   "merged": 2,
+   "months": 1,
+   "name": "begcdn",
+   "reviewed": 0,
+   "role": "Knowledge Builder"
+  },
+  "bolubo": {
+   "added": 13616,
+   "approvers": [
+    [
+     "varungup90",
+     10
+    ],
+    [
+     "googs1025",
+     6
+    ],
+    [
+     "Jeffwan",
+     1
+    ],
+    [
+     "vatsalyatandon",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     15
+    ],
+    [
+     "Docs & Examples",
+     8
+    ],
+    [
+     "Delivery",
+     5
+    ]
+   ],
+   "deleted": 889,
+   "merged": 30,
+   "months": 4,
+   "name": "bolubo",
+   "reviewed": 7,
+   "role": "Traffic Maestro"
+  },
+  "bryandero98": {
+   "added": 106,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [],
+   "deleted": 2,
+   "merged": 1,
+   "months": 1,
+   "name": "Bryandero98",
+   "reviewed": 0,
+   "role": "Community Builder"
+  },
+  "btxu-db": {
+   "added": 1427,
+   "approvers": [
+    [
+     "googs1025",
+     4
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     5
+    ],
+    [
+     "Docs & Examples",
+     1
+    ]
+   ],
+   "deleted": 95,
+   "merged": 5,
+   "months": 2,
+   "name": "btxu-db",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "c-c-hao": {
+   "added": 88,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 5,
+   "merged": 1,
+   "months": 1,
+   "name": "C-C-Hao",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "carolwinddd": {
+   "added": 2185,
+   "approvers": [
+    [
+     "Jeffwan",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     1
+    ],
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 27,
+   "merged": 2,
+   "months": 3,
+   "name": "CarolWinddd",
+   "reviewed": 1,
+   "role": "Traffic Maestro"
+  },
+  "catyans": {
+   "added": 863,
+   "approvers": [
+    [
+     "Jeffwan",
+     1
+    ],
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 11,
+   "merged": 2,
+   "months": 2,
+   "name": "catyans",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "chaitu860": {
+   "added": 52,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 1,
+   "merged": 1,
+   "months": 1,
+   "name": "chaitu860",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "chiiydd": {
+   "added": 109,
+   "approvers": [],
+   "areas": [
+    [
+     "Docs & Examples",
+     1
+    ],
+    [
+     "Gateway",
+     1
+    ],
+    [
+     "KV Cache",
+     1
+    ]
+   ],
+   "deleted": 28,
+   "merged": 1,
+   "months": 1,
+   "name": "chiiydd",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "chrikrah": {
+   "added": 0,
+   "approvers": [],
+   "areas": [],
+   "deleted": 0,
+   "merged": 0,
+   "months": 2,
+   "name": "chrikrah",
+   "reviewed": 4,
+   "role": "Code Guardian"
+  },
+  "czczycz": {
+   "added": 7543,
+   "approvers": [
+    [
+     "varungup90",
+     3
+    ],
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Delivery",
+     3
+    ],
+    [
+     "Testing",
+     3
+    ],
+    [
+     "Docs & Examples",
+     1
+    ]
+   ],
+   "deleted": 1194,
+   "merged": 5,
+   "months": 2,
+   "name": "czczycz",
+   "reviewed": 0,
+   "role": "Release Builder"
+  },
+  "daixinwang": {
+   "added": 90,
+   "approvers": [],
+   "areas": [],
+   "deleted": 0,
+   "merged": 1,
+   "months": 1,
+   "name": "daixinwang",
+   "reviewed": 0,
+   "role": "Community Builder"
+  },
+  "daveli8086": {
+   "added": 3016,
+   "approvers": [
+    [
+     "varungup90",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     2
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ],
+   "deleted": 122,
+   "merged": 2,
+   "months": 2,
+   "name": "DaveLi8086",
+   "reviewed": 1,
+   "role": "Traffic Maestro"
+  },
+  "dczhu": {
+   "added": 2167,
+   "approvers": [
+    [
+     "DwyaneShi",
+     1
+    ]
+   ],
+   "areas": [],
+   "deleted": 0,
+   "merged": 1,
+   "months": 1,
+   "name": "dczhu",
+   "reviewed": 0,
+   "role": "Community Builder"
+  },
+  "debugsy": {
+   "added": 686,
+   "approvers": [],
+   "areas": [
+    [
+     "Control Plane",
+     1
+    ]
+   ],
+   "deleted": 4,
+   "merged": 1,
+   "months": 1,
+   "name": "DebugSy",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "denghom": {
+   "added": 237,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 215,
+   "merged": 1,
+   "months": 1,
+   "name": "DengHom",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "devinhuang2001": {
+   "added": 957,
+   "approvers": [
+    [
+     "chrikrah",
+     1
+    ],
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Runtime",
+     1
+    ]
+   ],
+   "deleted": 27,
+   "merged": 2,
+   "months": 2,
+   "name": "devinhuang2001",
+   "reviewed": 0,
+   "role": "Runtime Engineer"
+  },
+  "dhyeytr": {
+   "added": 10,
+   "approvers": [],
+   "areas": [
+    [
+     "Runtime",
+     1
+    ]
+   ],
+   "deleted": 0,
+   "merged": 1,
+   "months": 1,
+   "name": "DhyeyTr",
+   "reviewed": 0,
+   "role": "Runtime Engineer"
+  },
+  "dilipna": {
+   "added": 735,
+   "approvers": [
+    [
+     "varungup90",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     1
+    ],
+    [
+     "Gateway",
+     1
+    ],
+    [
+     "KV Cache",
+     1
+    ]
+   ],
+   "deleted": 40,
+   "merged": 2,
+   "months": 1,
+   "name": "dilipna",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "dittops": {
+   "added": 657,
+   "approvers": [
+    [
+     "Jeffwan",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     2
+    ],
+    [
+     "Gateway",
+     2
+    ],
+    [
+     "Delivery",
+     1
+    ]
+   ],
+   "deleted": 4,
+   "merged": 3,
+   "months": 2,
+   "name": "dittops",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "dogeone-bit": {
+   "added": 1233,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "KV Cache",
+     1
+    ]
+   ],
+   "deleted": 20,
+   "merged": 1,
+   "months": 1,
+   "name": "dogeONE-bit",
+   "reviewed": 0,
+   "role": "Memory Architect"
+  },
+  "dongjiang1989": {
+   "added": 742,
+   "approvers": [
+    [
+     "googs1025",
+     1
+    ],
+    [
+     "Jeffwan",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     1
+    ],
+    [
+     "Delivery",
+     1
+    ],
+    [
+     "Docs & Examples",
+     1
+    ]
+   ],
+   "deleted": 306,
+   "merged": 2,
+   "months": 2,
+   "name": "dongjiang1989",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "dongmin0204": {
+   "added": 256,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 230,
+   "merged": 1,
+   "months": 1,
+   "name": "dongmin0204",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "dsthakurrawat": {
+   "added": 2575,
+   "approvers": [
+    [
+     "varungup90",
+     6
+    ],
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     4
+    ],
+    [
+     "Gateway",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ]
+   ],
+   "deleted": 392,
+   "merged": 9,
+   "months": 5,
+   "name": "DsThakurRawat",
+   "reviewed": 1,
+   "role": "Traffic Maestro"
+  },
+  "dwyaneshi": {
+   "added": 65348,
+   "approvers": [
+    [
+     "Jeffwan",
+     26
+    ],
+    [
+     "scarlet25151",
+     7
+    ],
+    [
+     "nwangfw",
+     2
+    ],
+    [
+     "varungup90",
+     1
+    ],
+    [
+     "zhangjyr",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Runtime",
+     20
+    ],
+    [
+     "Delivery",
+     1
+    ],
+    [
+     "Docs & Examples",
+     1
+    ]
+   ],
+   "deleted": 8769,
+   "merged": 58,
+   "months": 11,
+   "name": "DwyaneShi",
+   "reviewed": 33,
+   "role": "Runtime Engineer"
+  },
+  "ecgang": {
+   "added": 97,
+   "approvers": [
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [],
+   "deleted": 9,
+   "merged": 1,
+   "months": 1,
+   "name": "ecgang",
+   "reviewed": 0,
+   "role": "Community Builder"
+  },
+  "erenata16": {
+   "added": 4,
+   "approvers": [],
+   "areas": [
+    [
+     "Runtime",
+     1
+    ]
+   ],
+   "deleted": 1,
+   "merged": 1,
+   "months": 2,
+   "name": "ErenAta16",
+   "reviewed": 5,
+   "role": "Runtime Engineer"
+  },
+  "erictanjn": {
+   "added": 183,
+   "approvers": [
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     2
+    ]
+   ],
+   "deleted": 7,
+   "merged": 2,
+   "months": 2,
+   "name": "erictanjn",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "faust-benchou": {
+   "added": 27011,
+   "approvers": [
+    [
+     "Jeffwan",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     2
+    ],
+    [
+     "Docs & Examples",
+     1
+    ],
+    [
+     "Runtime",
+     1
+    ]
+   ],
+   "deleted": 117,
+   "merged": 3,
+   "months": 2,
+   "name": "FAUST-BENCHOU",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "fjvbn2003": {
+   "added": 4,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     1
+    ]
+   ],
+   "deleted": 9,
+   "merged": 1,
+   "months": 1,
+   "name": "fjvbn2003",
+   "reviewed": 0,
+   "role": "Knowledge Builder"
+  },
+  "fleqing": {
+   "added": 706,
+   "approvers": [
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     1
+    ]
+   ],
+   "deleted": 4,
+   "merged": 1,
+   "months": 1,
+   "name": "fleqing",
+   "reviewed": 0,
+   "role": "Knowledge Builder"
+  },
+  "franzego": {
+   "added": 54,
+   "approvers": [
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 3,
+   "merged": 1,
+   "months": 1,
+   "name": "franzego",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "fungaren": {
+   "added": 53,
+   "approvers": [
+    [
+     "Jeffwan",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     1
+    ]
+   ],
+   "deleted": 26,
+   "merged": 1,
+   "months": 1,
+   "name": "fungaren",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "g1en-114": {
+   "added": 48,
+   "approvers": [
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Testing",
+     1
+    ]
+   ],
+   "deleted": 326,
+   "merged": 1,
+   "months": 1,
+   "name": "G1en-114",
+   "reviewed": 0,
+   "role": "Quality Guardian"
+  },
+  "gabrnavarro": {
+   "added": 164,
+   "approvers": [
+    [
+     "Jeffwan",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     1
+    ],
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 15,
+   "merged": 1,
+   "months": 1,
+   "name": "gabrnavarro",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "gegemeimingzi": {
+   "added": 162,
+   "approvers": [
+    [
+     "varungup90",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     2
+    ]
+   ],
+   "deleted": 0,
+   "merged": 2,
+   "months": 1,
+   "name": "gegemeimingzi",
+   "reviewed": 0,
+   "role": "Knowledge Builder"
+  },
+  "genmin": {
+   "added": 33,
+   "approvers": [
+    [
+     "Jeffwan",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ],
+   "deleted": 38,
+   "merged": 1,
+   "months": 1,
+   "name": "Genmin",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "georgiapreda": {
+   "added": 122,
+   "approvers": [],
+   "areas": [
+    [
+     "Runtime",
+     1
+    ]
+   ],
+   "deleted": 4,
+   "merged": 1,
+   "months": 1,
+   "name": "GeorgiaPreda",
+   "reviewed": 0,
+   "role": "Runtime Engineer"
+  },
+  "goguzgungor": {
+   "added": 66,
+   "approvers": [
+    [
+     "googs1025",
+     2
+    ],
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Delivery",
+     2
+    ]
+   ],
+   "deleted": 24,
+   "merged": 2,
+   "months": 1,
+   "name": "Goguzgungor",
+   "reviewed": 0,
+   "role": "Release Builder"
+  },
+  "googs1025": {
+   "added": 75208,
+   "approvers": [
+    [
+     "varungup90",
+     52
+    ],
+    [
+     "Jeffwan",
+     13
+    ],
+    [
+     "Zeyu-ZEYU",
+     6
+    ],
+    [
+     "scarlet25151",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     42
+    ],
+    [
+     "Testing",
+     41
+    ],
+    [
+     "Control Plane",
+     30
+    ]
+   ],
+   "deleted": 3029,
+   "merged": 86,
+   "months": 11,
+   "name": "googs1025",
+   "reviewed": 212,
+   "role": "Control Plane Architect"
+  },
+  "hamacekh": {
+   "added": 273,
+   "approvers": [
+    [
+     "varungup90",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     2
+    ],
+    [
+     "Control Plane",
+     1
+    ],
+    [
+     "Delivery",
+     1
+    ]
+   ],
+   "deleted": 10,
+   "merged": 2,
+   "months": 2,
+   "name": "hamacekh",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "hansburg183": {
+   "added": 203,
+   "approvers": [
+    [
+     "googs1025",
+     1
+    ],
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Delivery",
+     1
+    ],
+    [
+     "Docs & Examples",
+     1
+    ],
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 0,
+   "merged": 1,
+   "months": 1,
+   "name": "Hansburg183",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "hengguangcui11-cyber": {
+   "added": 3825,
+   "approvers": [
+    [
+     "varungup90",
+     4
+    ],
+    [
+     "googs1025",
+     3
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     11
+    ],
+    [
+     "Docs & Examples",
+     8
+    ],
+    [
+     "KV Cache",
+     6
+    ]
+   ],
+   "deleted": 188,
+   "merged": 15,
+   "months": 2,
+   "name": "hengguangcui11-cyber",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "henrichter": {
+   "added": 4,
+   "approvers": [
+    [
+     "varungup90",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Delivery",
+     2
+    ],
+    [
+     "Docs & Examples",
+     1
+    ]
+   ],
+   "deleted": 22,
+   "merged": 2,
+   "months": 1,
+   "name": "henrichter",
+   "reviewed": 0,
+   "role": "Release Builder"
+  },
+  "henriquejsza": {
+   "added": 159,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 42,
+   "merged": 1,
+   "months": 1,
+   "name": "henriquejsza",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "heyzackwang": {
+   "added": 16,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Delivery",
+     1
+    ]
+   ],
+   "deleted": 0,
+   "merged": 1,
+   "months": 1,
+   "name": "HeyZackWang",
+   "reviewed": 0,
+   "role": "Release Builder"
+  },
+  "hiro208": {
+   "added": 156,
+   "approvers": [
+    [
+     "varungup90",
+     2
+    ],
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     2
+    ],
+    [
+     "Docs & Examples",
+     1
+    ]
+   ],
+   "deleted": 13,
+   "merged": 3,
+   "months": 1,
+   "name": "Hiro208",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "hmdsefi": {
+   "added": 1210,
+   "approvers": [
+    [
+     "varungup90",
+     2
+    ],
+    [
+     "Jeffwan",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     5
+    ],
+    [
+     "Gateway",
+     5
+    ],
+    [
+     "Delivery",
+     1
+    ]
+   ],
+   "deleted": 271,
+   "merged": 19,
+   "months": 2,
+   "name": "hmdsefi",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "huadeng408": {
+   "added": 294,
+   "approvers": [
+    [
+     "Jeffwan",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     1
+    ]
+   ],
+   "deleted": 8,
+   "merged": 1,
+   "months": 1,
+   "name": "huadeng408",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "ianliuy": {
+   "added": 260,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "KV Cache",
+     1
+    ],
+    [
+     "Runtime",
+     1
+    ]
+   ],
+   "deleted": 5,
+   "merged": 1,
+   "months": 1,
+   "name": "ianliuy",
+   "reviewed": 0,
+   "role": "Memory Architect"
+  },
+  "ijayer": {
+   "added": 8,
+   "approvers": [
+    [
+     "googs1025",
+     1
+    ],
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "KV Cache",
+     1
+    ]
+   ],
+   "deleted": 0,
+   "merged": 1,
+   "months": 1,
+   "name": "ijayer",
+   "reviewed": 0,
+   "role": "Memory Architect"
+  },
+  "io-wy": {
+   "added": 21,
+   "approvers": [
+    [
+     "googs1025",
+     1
+    ],
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     1
+    ],
+    [
+     "Runtime",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ],
+   "deleted": 7,
+   "merged": 3,
+   "months": 1,
+   "name": "io-wy",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "jackmeson1": {
+   "added": 7080,
+   "approvers": [
+    [
+     "googs1025",
+     7
+    ],
+    [
+     "varungup90",
+     4
+    ],
+    [
+     "Zeyu-ZEYU",
+     2
+    ],
+    [
+     "zhangjyr",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Runtime",
+     15
+    ],
+    [
+     "Control Plane",
+     7
+    ],
+    [
+     "Docs & Examples",
+     7
+    ]
+   ],
+   "deleted": 689,
+   "merged": 31,
+   "months": 3,
+   "name": "Jackmeson1",
+   "reviewed": 0,
+   "role": "Runtime Engineer"
+  },
+  "jaeminbird": {
+   "added": 77,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     1
+    ],
+    [
+     "Docs & Examples",
+     1
+    ]
+   ],
+   "deleted": 10,
+   "merged": 1,
+   "months": 1,
+   "name": "jaeminbird",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "jan-stanek": {
+   "added": 378,
+   "approvers": [
+    [
+     "varungup90",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     1
+    ],
+    [
+     "Delivery",
+     1
+    ],
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 117,
+   "merged": 2,
+   "months": 1,
+   "name": "jan-stanek",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "jasonlee-1024": {
+   "added": 4,
+   "approvers": [],
+   "areas": [],
+   "deleted": 0,
+   "merged": 1,
+   "months": 2,
+   "name": "jasonlee-1024",
+   "reviewed": 2,
+   "role": "Community Builder"
+  },
+  "jeffwan": {
+   "added": 135440,
+   "approvers": [
+    [
+     "varungup90",
+     20
+    ],
+    [
+     "scarlet25151",
+     15
+    ],
+    [
+     "googs1025",
+     10
+    ],
+    [
+     "DwyaneShi",
+     5
+    ],
+    [
+     "zhangjyr",
+     4
+    ]
+   ],
+   "areas": [
+    [
+     "Runtime",
+     59
+    ],
+    [
+     "Docs & Examples",
+     18
+    ],
+    [
+     "Delivery",
+     15
+    ]
+   ],
+   "deleted": 30933,
+   "merged": 144,
+   "months": 12,
+   "name": "Jeffwan",
+   "reviewed": 202,
+   "role": "Runtime Engineer"
+  },
+  "jiangxiaobin96": {
+   "added": 347,
+   "approvers": [
+    [
+     "googs1025",
+     4
+    ],
+    [
+     "Jeffwan",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     3
+    ],
+    [
+     "KV Cache",
+     2
+    ],
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 47,
+   "merged": 6,
+   "months": 3,
+   "name": "jiangxiaobin96",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "jimmywang0417": {
+   "added": 81,
+   "approvers": [
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     1
+    ]
+   ],
+   "deleted": 6,
+   "merged": 1,
+   "months": 1,
+   "name": "JimmyWang0417",
+   "reviewed": 0,
+   "role": "Knowledge Builder"
+  },
+  "jing-ze": {
+   "added": 133,
+   "approvers": [
+    [
+     "varungup90",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "KV Cache",
+     1
+    ],
+    [
+     "Runtime",
+     1
+    ]
+   ],
+   "deleted": 10,
+   "merged": 2,
+   "months": 1,
+   "name": "Jing-ze",
+   "reviewed": 0,
+   "role": "Memory Architect"
+  },
+  "jinkim48": {
+   "added": 10993,
+   "approvers": [
+    [
+     "Jeffwan",
+     2
+    ],
+    [
+     "DwyaneShi",
+     1
+    ],
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [],
+   "deleted": 287,
+   "merged": 6,
+   "months": 3,
+   "name": "JinKim48",
+   "reviewed": 1,
+   "role": "Community Builder"
+  },
+  "johnsonshi": {
+   "added": 3212,
+   "approvers": [
+    [
+     "googs1025",
+     3
+    ],
+    [
+     "varungup90",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     3
+    ],
+    [
+     "Runtime",
+     2
+    ]
+   ],
+   "deleted": 51,
+   "merged": 4,
+   "months": 1,
+   "name": "johnsonshi",
+   "reviewed": 0,
+   "role": "Runtime Engineer"
+  },
+  "jonglee999": {
+   "added": 61,
+   "approvers": [
+    [
+     "varungup90",
+     2
+    ],
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     2
+    ]
+   ],
+   "deleted": 26,
+   "merged": 2,
+   "months": 1,
+   "name": "Jonglee999",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "justanotherdevv": {
+   "added": 238,
+   "approvers": [],
+   "areas": [
+    [
+     "Runtime",
+     1
+    ]
+   ],
+   "deleted": 235,
+   "merged": 1,
+   "months": 1,
+   "name": "JustAnotherDevv",
+   "reviewed": 0,
+   "role": "Runtime Engineer"
+  },
+  "justinchen033": {
+   "added": 13,
+   "approvers": [
+    [
+     "Jeffwan",
+     1
+    ]
+   ],
+   "areas": [],
+   "deleted": 2,
+   "merged": 1,
+   "months": 1,
+   "name": "justinchen033",
+   "reviewed": 0,
+   "role": "Community Builder"
+  },
+  "kcodess2807": {
+   "added": 409,
+   "approvers": [
+    [
+     "varungup90",
+     6
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     2
+    ],
+    [
+     "Delivery",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ],
+   "deleted": 54,
+   "merged": 6,
+   "months": 2,
+   "name": "Kcodess2807",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "kirep-06": {
+   "added": 533,
+   "approvers": [
+    [
+     "varungup90",
+     2
+    ],
+    [
+     "googs1025",
+     1
+    ],
+    [
+     "saylee21",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     1
+    ],
+    [
+     "KV Cache",
+     1
+    ]
+   ],
+   "deleted": 41,
+   "merged": 2,
+   "months": 2,
+   "name": "Kirep-06",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "lettycat": {
+   "added": 665,
+   "approvers": [
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     1
+    ]
+   ],
+   "deleted": 28,
+   "merged": 1,
+   "months": 1,
+   "name": "lettycat",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "liangdong1201": {
+   "added": 132,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     1
+    ]
+   ],
+   "deleted": 0,
+   "merged": 1,
+   "months": 1,
+   "name": "liangdong1201",
+   "reviewed": 0,
+   "role": "Knowledge Builder"
+  },
+  "lingyi-liang": {
+   "added": 4437,
+   "approvers": [
+    [
+     "googs1025",
+     2
+    ],
+    [
+     "varungup90",
+     2
+    ],
+    [
+     "Jeffwan",
+     1
+    ],
+    [
+     "zhangjyr",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     6
+    ],
+    [
+     "KV Cache",
+     3
+    ],
+    [
+     "Runtime",
+     3
+    ]
+   ],
+   "deleted": 364,
+   "merged": 15,
+   "months": 3,
+   "name": "LingYi-Liang",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "linolayani": {
+   "added": 81,
+   "approvers": [
+    [
+     "varungup90",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Delivery",
+     2
+    ]
+   ],
+   "deleted": 12,
+   "merged": 2,
+   "months": 2,
+   "name": "linolayani",
+   "reviewed": 0,
+   "role": "Release Builder"
+  },
+  "lllleolin-max": {
+   "added": 317,
+   "approvers": [
+    [
+     "varungup90",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     2
+    ],
+    [
+     "Runtime",
+     1
+    ]
+   ],
+   "deleted": 23,
+   "merged": 4,
+   "months": 1,
+   "name": "lllleolin-max",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "logicalguy77": {
+   "added": 37,
+   "approvers": [
+    [
+     "varungup90",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 32,
+   "merged": 2,
+   "months": 1,
+   "name": "LogicalGuy77",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "manibajpai22": {
+   "added": 2126,
+   "approvers": [
+    [
+     "googs1025",
+     3
+    ],
+    [
+     "Jeffwan",
+     2
+    ],
+    [
+     "varungup90",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     3
+    ],
+    [
+     "Docs & Examples",
+     2
+    ],
+    [
+     "Gateway",
+     2
+    ]
+   ],
+   "deleted": 151,
+   "merged": 7,
+   "months": 2,
+   "name": "ManiBAJPAI22",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "mannxo": {
+   "added": 1207,
+   "approvers": [],
+   "areas": [
+    [
+     "Gateway",
+     3
+    ],
+    [
+     "Delivery",
+     2
+    ],
+    [
+     "Control Plane",
+     1
+    ]
+   ],
+   "deleted": 82,
+   "merged": 3,
+   "months": 1,
+   "name": "MannXo",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "mikemikimike": {
+   "added": 71,
+   "approvers": [
+    [
+     "varungup90",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     2
+    ]
+   ],
+   "deleted": 0,
+   "merged": 2,
+   "months": 1,
+   "name": "mikemikimike",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "mrsibe": {
+   "added": 1762,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     1
+    ],
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 66,
+   "merged": 1,
+   "months": 1,
+   "name": "mrsibe",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "muonchaser": {
+   "added": 307,
+   "approvers": [],
+   "areas": [],
+   "deleted": 0,
+   "merged": 1,
+   "months": 1,
+   "name": "MuonChaser",
+   "reviewed": 0,
+   "role": "Community Builder"
+  },
+  "my-git9": {
+   "added": 9,
+   "approvers": [
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Delivery",
+     1
+    ]
+   ],
+   "deleted": 0,
+   "merged": 1,
+   "months": 1,
+   "name": "my-git9",
+   "reviewed": 0,
+   "role": "Release Builder"
+  },
+  "naroam1": {
+   "added": 770,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [],
+   "deleted": 545,
+   "merged": 2,
+   "months": 1,
+   "name": "naroam1",
+   "reviewed": 0,
+   "role": "Community Builder"
+  },
+  "nelzyhh": {
+   "added": 1186,
+   "approvers": [
+    [
+     "varungup90",
+     4
+    ]
+   ],
+   "areas": [
+    [
+     "Delivery",
+     5
+    ],
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 47,
+   "merged": 5,
+   "months": 4,
+   "name": "NelZyhh",
+   "reviewed": 0,
+   "role": "Release Builder"
+  },
+  "nirajan1111": {
+   "added": 610,
+   "approvers": [],
+   "areas": [
+    [
+     "Docs & Examples",
+     1
+    ],
+    [
+     "Runtime",
+     1
+    ]
+   ],
+   "deleted": 16,
+   "merged": 1,
+   "months": 1,
+   "name": "nirajan1111",
+   "reviewed": 0,
+   "role": "Runtime Engineer"
+  },
+  "njx-njx": {
+   "added": 748,
+   "approvers": [
+    [
+     "Jeffwan",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Runtime",
+     2
+    ]
+   ],
+   "deleted": 106,
+   "merged": 2,
+   "months": 1,
+   "name": "NJX-njx",
+   "reviewed": 0,
+   "role": "Runtime Engineer"
+  },
+  "nurali-techie": {
+   "added": 735,
+   "approvers": [
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     2
+    ]
+   ],
+   "deleted": 368,
+   "merged": 2,
+   "months": 2,
+   "name": "nurali-techie",
+   "reviewed": 2,
+   "role": "Control Plane Architect"
+  },
+  "nwangfw": {
+   "added": 3092,
+   "approvers": [
+    [
+     "Jeffwan",
+     4
+    ],
+    [
+     "DwyaneShi",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Runtime",
+     1
+    ]
+   ],
+   "deleted": 688,
+   "merged": 7,
+   "months": 3,
+   "name": "nwangfw",
+   "reviewed": 2,
+   "role": "Runtime Engineer"
+  },
+  "omerap12": {
+   "added": 216,
+   "approvers": [
+    [
+     "Jeffwan",
+     2
+    ],
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     2
+    ],
+    [
+     "KV Cache",
+     2
+    ],
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 207,
+   "merged": 5,
+   "months": 2,
+   "name": "omerap12",
+   "reviewed": 0,
+   "role": "Memory Architect"
+  },
+  "original4422": {
+   "added": 246,
+   "approvers": [
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     1
+    ],
+    [
+     "Delivery",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ],
+   "deleted": 7,
+   "merged": 1,
+   "months": 1,
+   "name": "original4422",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "pandacooming": {
+   "added": 40247,
+   "approvers": [
+    [
+     "varungup90",
+     39
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     36
+    ],
+    [
+     "KV Cache",
+     15
+    ],
+    [
+     "Docs & Examples",
+     4
+    ]
+   ],
+   "deleted": 2266,
+   "merged": 41,
+   "months": 3,
+   "name": "pandacooming",
+   "reviewed": 16,
+   "role": "Traffic Maestro"
+  },
+  "paramveersingh-s": {
+   "added": 1194,
+   "approvers": [
+    [
+     "varungup90",
+     5
+    ],
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     5
+    ],
+    [
+     "Delivery",
+     1
+    ],
+    [
+     "Docs & Examples",
+     1
+    ]
+   ],
+   "deleted": 229,
+   "merged": 7,
+   "months": 2,
+   "name": "Paramveersingh-S",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "paranoidrick": {
+   "added": 295,
+   "approvers": [],
+   "areas": [
+    [
+     "Gateway",
+     1
+    ],
+    [
+     "KV Cache",
+     1
+    ]
+   ],
+   "deleted": 6,
+   "merged": 1,
+   "months": 1,
+   "name": "paranoidRick",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "pbillaut": {
+   "added": 133,
+   "approvers": [
+    [
+     "varungup90",
+     3
+    ],
+    [
+     "Jeffwan",
+     2
+    ],
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Delivery",
+     5
+    ]
+   ],
+   "deleted": 8,
+   "merged": 6,
+   "months": 2,
+   "name": "pbillaut",
+   "reviewed": 0,
+   "role": "Release Builder"
+  },
+  "pdggk": {
+   "added": 372,
+   "approvers": [
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     1
+    ],
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 10,
+   "merged": 2,
+   "months": 1,
+   "name": "PDGGK",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "peakpine": {
+   "added": 357,
+   "approvers": [
+    [
+     "varungup90",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     2
+    ]
+   ],
+   "deleted": 49,
+   "merged": 2,
+   "months": 1,
+   "name": "Peakpine",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "penfree": {
+   "added": 1714,
+   "approvers": [
+    [
+     "Jeffwan",
+     2
+    ],
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     4
+    ],
+    [
+     "KV Cache",
+     4
+    ]
+   ],
+   "deleted": 123,
+   "merged": 5,
+   "months": 3,
+   "name": "penfree",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "perrylink": {
+   "added": 31,
+   "approvers": [
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "KV Cache",
+     2
+    ]
+   ],
+   "deleted": 8,
+   "merged": 2,
+   "months": 1,
+   "name": "PerryLink",
+   "reviewed": 0,
+   "role": "Memory Architect"
+  },
+  "phakeandy": {
+   "added": 366,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [],
+   "deleted": 47,
+   "merged": 1,
+   "months": 1,
+   "name": "phakeandy",
+   "reviewed": 0,
+   "role": "Community Builder"
+  },
+  "pjdurden": {
+   "added": 323,
+   "approvers": [
+    [
+     "CarolWinddd",
+     1
+    ],
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "KV Cache",
+     2
+    ]
+   ],
+   "deleted": 22,
+   "merged": 2,
+   "months": 2,
+   "name": "pjdurden",
+   "reviewed": 0,
+   "role": "Memory Architect"
+  },
+  "pratikgx": {
+   "added": 8,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     1
+    ],
+    [
+     "Gateway",
+     1
+    ],
+    [
+     "Runtime",
+     1
+    ]
+   ],
+   "deleted": 8,
+   "merged": 1,
+   "months": 1,
+   "name": "pratikgx",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "ptimizeroracle": {
+   "added": 112,
+   "approvers": [],
+   "areas": [
+    [
+     "Gateway",
+     2
+    ]
+   ],
+   "deleted": 25,
+   "merged": 2,
+   "months": 1,
+   "name": "ptimizeroracle",
+   "reviewed": 6,
+   "role": "Traffic Maestro"
+  },
+  "pujitha24": {
+   "added": 1101,
+   "approvers": [
+    [
+     "varungup90",
+     2
+    ],
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     2
+    ],
+    [
+     "Gateway",
+     2
+    ],
+    [
+     "Runtime",
+     1
+    ]
+   ],
+   "deleted": 179,
+   "merged": 6,
+   "months": 2,
+   "name": "pujitha24",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "pyextreme": {
+   "added": 284,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 12,
+   "merged": 1,
+   "months": 1,
+   "name": "PyExtreme",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "qi-wutu": {
+   "added": 94,
+   "approvers": [],
+   "areas": [
+    [
+     "Gateway",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ],
+   "deleted": 27,
+   "merged": 1,
+   "months": 1,
+   "name": "qi-wutu",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "qidaye": {
+   "added": 14687,
+   "approvers": [
+    [
+     "varungup90",
+     8
+    ],
+    [
+     "googs1025",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     18
+    ],
+    [
+     "Docs & Examples",
+     7
+    ],
+    [
+     "Testing",
+     7
+    ]
+   ],
+   "deleted": 1469,
+   "merged": 19,
+   "months": 3,
+   "name": "qidaye",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "rainiellm": {
+   "added": 26,
+   "approvers": [],
+   "areas": [
+    [
+     "Runtime",
+     1
+    ]
+   ],
+   "deleted": 5,
+   "merged": 1,
+   "months": 1,
+   "name": "RainieLLM",
+   "reviewed": 0,
+   "role": "Runtime Engineer"
+  },
+  "raphaelfakhri": {
+   "added": 29,
+   "approvers": [],
+   "areas": [
+    [
+     "Runtime",
+     1
+    ]
+   ],
+   "deleted": 4,
+   "merged": 1,
+   "months": 1,
+   "name": "RaphaelFakhri",
+   "reviewed": 0,
+   "role": "Runtime Engineer"
+  },
+  "rayne-li": {
+   "added": 6576,
+   "approvers": [
+    [
+     "varungup90",
+     22
+    ],
+    [
+     "Jeffwan",
+     4
+    ],
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Delivery",
+     12
+    ],
+    [
+     "Gateway",
+     12
+    ],
+    [
+     "KV Cache",
+     4
+    ]
+   ],
+   "deleted": 659,
+   "merged": 28,
+   "months": 9,
+   "name": "rayne-Li",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "re1lya": {
+   "added": 66,
+   "approvers": [],
+   "areas": [
+    [
+     "Control Plane",
+     1
+    ]
+   ],
+   "deleted": 13,
+   "merged": 1,
+   "months": 1,
+   "name": "Re1lya",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "rishabhsai": {
+   "added": 326,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [],
+   "deleted": 14,
+   "merged": 1,
+   "months": 1,
+   "name": "rishabhsai",
+   "reviewed": 0,
+   "role": "Community Builder"
+  },
+  "rishabhsinha17": {
+   "added": 897,
+   "approvers": [
+    [
+     "googs1025",
+     1
+    ],
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     1
+    ],
+    [
+     "Docs & Examples",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ],
+   "deleted": 57,
+   "merged": 1,
+   "months": 1,
+   "name": "rishabhsinha17",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "rleungx": {
+   "added": 450,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 379,
+   "merged": 1,
+   "months": 1,
+   "name": "rleungx",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "ro10kie": {
+   "added": 1202,
+   "approvers": [
+    [
+     "varungup90",
+     3
+    ]
+   ],
+   "areas": [
+    [
+     "KV Cache",
+     1
+    ]
+   ],
+   "deleted": 28,
+   "merged": 3,
+   "months": 1,
+   "name": "ro10kie",
+   "reviewed": 0,
+   "role": "Memory Architect"
+  },
+  "roshpr": {
+   "added": 255,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     1
+    ],
+    [
+     "Delivery",
+     1
+    ],
+    [
+     "Docs & Examples",
+     1
+    ]
+   ],
+   "deleted": 5,
+   "merged": 1,
+   "months": 1,
+   "name": "roshpr",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "rupertmaiti2005": {
+   "added": 89,
+   "approvers": [
+    [
+     "varungup90",
+     6
+    ],
+    [
+     "googs1025",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     3
+    ],
+    [
+     "Docs & Examples",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ]
+   ],
+   "deleted": 39,
+   "merged": 7,
+   "months": 1,
+   "name": "RupertMaiti2005",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "sanmuny": {
+   "added": 974,
+   "approvers": [
+    [
+     "googs1025",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Delivery",
+     2
+    ],
+    [
+     "Control Plane",
+     1
+    ],
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 52,
+   "merged": 2,
+   "months": 2,
+   "name": "sanmuny",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "sarankumar1325": {
+   "added": 12,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     1
+    ],
+    [
+     "Runtime",
+     1
+    ]
+   ],
+   "deleted": 11,
+   "merged": 2,
+   "months": 2,
+   "name": "sarankumar1325",
+   "reviewed": 0,
+   "role": "Runtime Engineer"
+  },
+  "sarnadabhilash": {
+   "added": 2278,
+   "approvers": [
+    [
+     "varungup90",
+     3
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ]
+   ],
+   "deleted": 76,
+   "merged": 3,
+   "months": 1,
+   "name": "SarnadAbhilash",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "sarthakb11": {
+   "added": 109,
+   "approvers": [
+    [
+     "Jeffwan",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Runtime",
+     1
+    ]
+   ],
+   "deleted": 2,
+   "merged": 1,
+   "months": 1,
+   "name": "SarthakB11",
+   "reviewed": 0,
+   "role": "Runtime Engineer"
+  },
+  "sasuke39": {
+   "added": 714,
+   "approvers": [
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     1
+    ],
+    [
+     "KV Cache",
+     1
+    ]
+   ],
+   "deleted": 41,
+   "merged": 1,
+   "months": 1,
+   "name": "sasuke39",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "saylee21": {
+   "added": 4828,
+   "approvers": [
+    [
+     "varungup90",
+     7
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     4
+    ],
+    [
+     "Gateway",
+     4
+    ],
+    [
+     "Runtime",
+     4
+    ]
+   ],
+   "deleted": 428,
+   "merged": 12,
+   "months": 3,
+   "name": "saylee21",
+   "reviewed": 22,
+   "role": "Traffic Maestro"
+  },
+  "scarlet25151": {
+   "added": 18842,
+   "approvers": [
+    [
+     "varungup90",
+     11
+    ],
+    [
+     "Jeffwan",
+     7
+    ],
+    [
+     "zhangjyr",
+     2
+    ],
+    [
+     "DwyaneShi",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Runtime",
+     8
+    ],
+    [
+     "KV Cache",
+     6
+    ],
+    [
+     "Docs & Examples",
+     4
+    ]
+   ],
+   "deleted": 1894,
+   "merged": 29,
+   "months": 11,
+   "name": "scarlet25151",
+   "reviewed": 71,
+   "role": "Runtime Engineer"
+  },
+  "sceneryback": {
+   "added": 7,
+   "approvers": [],
+   "areas": [
+    [
+     "Control Plane",
+     1
+    ]
+   ],
+   "deleted": 1,
+   "merged": 1,
+   "months": 1,
+   "name": "sceneryback",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "sh0116": {
+   "added": 2714,
+   "approvers": [
+    [
+     "varungup90",
+     4
+    ],
+    [
+     "zhangjyr",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     4
+    ],
+    [
+     "KV Cache",
+     3
+    ],
+    [
+     "Docs & Examples",
+     2
+    ]
+   ],
+   "deleted": 549,
+   "merged": 4,
+   "months": 1,
+   "name": "sh0116",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "sh4shv4t": {
+   "added": 244,
+   "approvers": [
+    [
+     "varungup90",
+     3
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     2
+    ]
+   ],
+   "deleted": 94,
+   "merged": 3,
+   "months": 2,
+   "name": "sh4shv4t",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "shaurya2k06": {
+   "added": 1407,
+   "approvers": [
+    [
+     "Jeffwan",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     1
+    ]
+   ],
+   "deleted": 4,
+   "merged": 1,
+   "months": 1,
+   "name": "Shaurya2k06",
+   "reviewed": 0,
+   "role": "Knowledge Builder"
+  },
+  "shivangsharma01": {
+   "added": 26,
+   "approvers": [
+    [
+     "googs1025",
+     1
+    ],
+    [
+     "Jeffwan",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     1
+    ]
+   ],
+   "deleted": 5,
+   "merged": 1,
+   "months": 1,
+   "name": "shivangsharma01",
+   "reviewed": 0,
+   "role": "Knowledge Builder"
+  },
+  "shuaiyafei": {
+   "added": 41,
+   "approvers": [],
+   "areas": [
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 24,
+   "merged": 1,
+   "months": 1,
+   "name": "shuaiyafei",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "shubham-rasal": {
+   "added": 458,
+   "approvers": [
+    [
+     "DwyaneShi",
+     1
+    ],
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     1
+    ]
+   ],
+   "deleted": 32,
+   "merged": 2,
+   "months": 2,
+   "name": "Shubham-Rasal",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "shubhamojha1": {
+   "added": 0,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 0,
+   "merged": 1,
+   "months": 1,
+   "name": "shubhamojha1",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "shylin26": {
+   "added": 130,
+   "approvers": [],
+   "areas": [
+    [
+     "Control Plane",
+     1
+    ],
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 6,
+   "merged": 2,
+   "months": 1,
+   "name": "Shylin26",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "sohom-cs": {
+   "added": 2720,
+   "approvers": [
+    [
+     "varungup90",
+     6
+    ]
+   ],
+   "areas": [
+    [
+     "KV Cache",
+     7
+    ],
+    [
+     "Docs & Examples",
+     3
+    ],
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 123,
+   "merged": 7,
+   "months": 3,
+   "name": "sohom-cs",
+   "reviewed": 1,
+   "role": "Memory Architect"
+  },
+  "spicysharkco": {
+   "added": 912,
+   "approvers": [
+    [
+     "googs1025",
+     4
+    ],
+    [
+     "varungup90",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     7
+    ],
+    [
+     "Runtime",
+     5
+    ],
+    [
+     "Delivery",
+     2
+    ]
+   ],
+   "deleted": 90,
+   "merged": 13,
+   "months": 1,
+   "name": "spicysharkco",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "ssfdgsg": {
+   "added": 228,
+   "approvers": [],
+   "areas": [
+    [
+     "Runtime",
+     1
+    ]
+   ],
+   "deleted": 15,
+   "merged": 1,
+   "months": 1,
+   "name": "ssfdgsg",
+   "reviewed": 0,
+   "role": "Runtime Engineer"
+  },
+  "stywzn": {
+   "added": 759,
+   "approvers": [
+    [
+     "varungup90",
+     8
+    ],
+    [
+     "googs1025",
+     3
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     5
+    ],
+    [
+     "Runtime",
+     4
+    ],
+    [
+     "Control Plane",
+     2
+    ]
+   ],
+   "deleted": 20,
+   "merged": 13,
+   "months": 1,
+   "name": "stywzn",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "suntp": {
+   "added": 636,
+   "approvers": [
+    [
+     "varungup90",
+     5
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     3
+    ],
+    [
+     "Testing",
+     3
+    ],
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 88,
+   "merged": 5,
+   "months": 2,
+   "name": "suntp",
+   "reviewed": 0,
+   "role": "Knowledge Builder"
+  },
+  "suyi32": {
+   "added": 3659,
+   "approvers": [
+    [
+     "DwyaneShi",
+     2
+    ],
+    [
+     "varungup90",
+     2
+    ],
+    [
+     "Jeffwan",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     2
+    ],
+    [
+     "Runtime",
+     2
+    ]
+   ],
+   "deleted": 110,
+   "merged": 4,
+   "months": 4,
+   "name": "Suyi32",
+   "reviewed": 0,
+   "role": "Runtime Engineer"
+  },
+  "theminjunchoi": {
+   "added": 3343,
+   "approvers": [
+    [
+     "varungup90",
+     2
+    ],
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     9
+    ],
+    [
+     "Docs & Examples",
+     4
+    ],
+    [
+     "Control Plane",
+     2
+    ]
+   ],
+   "deleted": 302,
+   "merged": 12,
+   "months": 2,
+   "name": "theminjunchoi",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "thundercloud12": {
+   "added": 2120,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 2003,
+   "merged": 1,
+   "months": 1,
+   "name": "Thundercloud12",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "tmchow": {
+   "added": 27,
+   "approvers": [
+    [
+     "googs1025",
+     2
+    ],
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     2
+    ],
+    [
+     "Gateway",
+     2
+    ]
+   ],
+   "deleted": 11,
+   "merged": 3,
+   "months": 1,
+   "name": "tmchow",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "tokiospeed": {
+   "added": 6,
+   "approvers": [
+    [
+     "Jeffwan",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Runtime",
+     1
+    ]
+   ],
+   "deleted": 6,
+   "merged": 1,
+   "months": 1,
+   "name": "tokiospeed",
+   "reviewed": 0,
+   "role": "Runtime Engineer"
+  },
+  "tomhol": {
+   "added": 168,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 137,
+   "merged": 1,
+   "months": 1,
+   "name": "tomhol",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "tomsen02": {
+   "added": 235,
+   "approvers": [],
+   "areas": [],
+   "deleted": 10,
+   "merged": 1,
+   "months": 1,
+   "name": "tomsen02",
+   "reviewed": 0,
+   "role": "Community Builder"
+  },
+  "trukhinyuri": {
+   "added": 220,
+   "approvers": [],
+   "areas": [
+    [
+     "KV Cache",
+     1
+    ]
+   ],
+   "deleted": 0,
+   "merged": 1,
+   "months": 1,
+   "name": "trukhinyuri",
+   "reviewed": 0,
+   "role": "Memory Architect"
+  },
+  "v-3604": {
+   "added": 916,
+   "approvers": [
+    [
+     "googs1025",
+     1
+    ],
+    [
+     "varungup90",
+     1
+    ],
+    [
+     "zhangjyr",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Runtime",
+     2
+    ],
+    [
+     "Control Plane",
+     1
+    ],
+    [
+     "Delivery",
+     1
+    ]
+   ],
+   "deleted": 59,
+   "merged": 4,
+   "months": 3,
+   "name": "V-3604",
+   "reviewed": 0,
+   "role": "Runtime Engineer"
+  },
+  "varungup90": {
+   "added": 139791,
+   "approvers": [
+    [
+     "scarlet25151",
+     38
+    ],
+    [
+     "Jeffwan",
+     27
+    ],
+    [
+     "googs1025",
+     16
+    ],
+    [
+     "zhangjyr",
+     9
+    ],
+    [
+     "pandacooming",
+     3
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     88
+    ],
+    [
+     "Docs & Examples",
+     44
+    ],
+    [
+     "Testing",
+     30
+    ]
+   ],
+   "deleted": 60266,
+   "merged": 140,
+   "months": 12,
+   "name": "varungup90",
+   "reviewed": 645,
+   "role": "Traffic Maestro"
+  },
+  "vatsalyatandon": {
+   "added": 2014,
+   "approvers": [
+    [
+     "varungup90",
+     8
+    ],
+    [
+     "Jeffwan",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     5
+    ],
+    [
+     "Docs & Examples",
+     3
+    ],
+    [
+     "KV Cache",
+     3
+    ]
+   ],
+   "deleted": 252,
+   "merged": 9,
+   "months": 2,
+   "name": "vatsalyatandon",
+   "reviewed": 7,
+   "role": "Traffic Maestro"
+  },
+  "vidit-lab": {
+   "added": 451,
+   "approvers": [
+    [
+     "Jeffwan",
+     2
+    ],
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Delivery",
+     1
+    ],
+    [
+     "Gateway",
+     1
+    ],
+    [
+     "Runtime",
+     1
+    ]
+   ],
+   "deleted": 37,
+   "merged": 3,
+   "months": 1,
+   "name": "Vidit-lab",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "vie-serendipity": {
+   "added": 73,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 6,
+   "merged": 1,
+   "months": 1,
+   "name": "vie-serendipity",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "weichenxu923": {
+   "added": 492,
+   "approvers": [
+    [
+     "Jeffwan",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ],
+   "deleted": 16,
+   "merged": 1,
+   "months": 1,
+   "name": "weichenxu923",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "wguo7": {
+   "added": 1291,
+   "approvers": [
+    [
+     "googs1025",
+     1
+    ],
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Runtime",
+     7
+    ],
+    [
+     "Control Plane",
+     1
+    ],
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 74,
+   "merged": 13,
+   "months": 2,
+   "name": "wguo7",
+   "reviewed": 0,
+   "role": "Runtime Engineer"
+  },
+  "whalepark": {
+   "added": 14416,
+   "approvers": [
+    [
+     "varungup90",
+     2
+    ],
+    [
+     "Jeffwan",
+     1
+    ]
+   ],
+   "areas": [],
+   "deleted": 1405,
+   "merged": 4,
+   "months": 3,
+   "name": "whalepark",
+   "reviewed": 2,
+   "role": "Community Builder"
+  },
+  "wieghx": {
+   "added": 411,
+   "approvers": [
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     1
+    ]
+   ],
+   "deleted": 18,
+   "merged": 1,
+   "months": 1,
+   "name": "wieghx",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "wuyan-zs": {
+   "added": 746,
+   "approvers": [],
+   "areas": [
+    [
+     "KV Cache",
+     1
+    ]
+   ],
+   "deleted": 73,
+   "merged": 1,
+   "months": 1,
+   "name": "wuyan-zs",
+   "reviewed": 0,
+   "role": "Memory Architect"
+  },
+  "xiaoyu-xyz": {
+   "added": 427,
+   "approvers": [
+    [
+     "Jeffwan",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     2
+    ],
+    [
+     "Runtime",
+     1
+    ]
+   ],
+   "deleted": 21,
+   "merged": 3,
+   "months": 1,
+   "name": "xiaoyu-xyz",
+   "reviewed": 0,
+   "role": "Runtime Engineer"
+  },
+  "xiedeyantu": {
+   "added": 143,
+   "approvers": [
+    [
+     "Jeffwan",
+     1
+    ],
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     2
+    ]
+   ],
+   "deleted": 104,
+   "merged": 2,
+   "months": 1,
+   "name": "xiedeyantu",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "xieus": {
+   "added": 75,
+   "approvers": [
+    [
+     "Jeffwan",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Runtime",
+     1
+    ]
+   ],
+   "deleted": 9,
+   "merged": 1,
+   "months": 1,
+   "name": "xieus",
+   "reviewed": 0,
+   "role": "Runtime Engineer"
+  },
+  "xvchris": {
+   "added": 38,
+   "approvers": [],
+   "areas": [],
+   "deleted": 12,
+   "merged": 1,
+   "months": 1,
+   "name": "xvchris",
+   "reviewed": 0,
+   "role": "Community Builder"
+  },
+  "yahavb": {
+   "added": 1217,
+   "approvers": [
+    [
+     "varungup90",
+     2
+    ],
+    [
+     "Jeffwan",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     2
+    ],
+    [
+     "Gateway",
+     1
+    ],
+    [
+     "KV Cache",
+     1
+    ]
+   ],
+   "deleted": 159,
+   "merged": 2,
+   "months": 2,
+   "name": "yahavb",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "yang1032": {
+   "added": 2634,
+   "approvers": [
+    [
+     "varungup90",
+     6
+    ],
+    [
+     "googs1025",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     7
+    ],
+    [
+     "Docs & Examples",
+     3
+    ],
+    [
+     "Testing",
+     2
+    ]
+   ],
+   "deleted": 205,
+   "merged": 7,
+   "months": 4,
+   "name": "Yang1032",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "yaojiejia": {
+   "added": 2939,
+   "approvers": [
+    [
+     "googs1025",
+     3
+    ],
+    [
+     "varungup90",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     4
+    ],
+    [
+     "Control Plane",
+     3
+    ],
+    [
+     "Delivery",
+     3
+    ]
+   ],
+   "deleted": 213,
+   "merged": 5,
+   "months": 2,
+   "name": "yaojiejia",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "yaokaiy": {
+   "added": 464,
+   "approvers": [
+    [
+     "varungup90",
+     4
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     3
+    ],
+    [
+     "Gateway",
+     3
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ],
+   "deleted": 101,
+   "merged": 4,
+   "months": 1,
+   "name": "yaokaiy",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "yasas-sri": {
+   "added": 3027,
+   "approvers": [
+    [
+     "varungup90",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     2
+    ],
+    [
+     "Docs & Examples",
+     1
+    ]
+   ],
+   "deleted": 2743,
+   "merged": 2,
+   "months": 1,
+   "name": "Yasas-Sri",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "yigitcan-ozturk": {
+   "added": 299,
+   "approvers": [
+    [
+     "googs1025",
+     1
+    ],
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Testing",
+     2
+    ]
+   ],
+   "deleted": 2,
+   "merged": 2,
+   "months": 1,
+   "name": "yigitcan-ozturk",
+   "reviewed": 0,
+   "role": "Quality Guardian"
+  },
+  "yisususu": {
+   "added": 40,
+   "approvers": [
+    [
+     "chrikrah",
+     1
+    ],
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [],
+   "deleted": 1,
+   "merged": 1,
+   "months": 1,
+   "name": "yisususu",
+   "reviewed": 0,
+   "role": "Community Builder"
+  },
+  "young-1231": {
+   "added": 50,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [],
+   "deleted": 5,
+   "merged": 1,
+   "months": 1,
+   "name": "Young-1231",
+   "reviewed": 0,
+   "role": "Community Builder"
+  },
+  "yujun-qian6": {
+   "added": 570,
+   "approvers": [
+    [
+     "Jeffwan",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     1
+    ],
+    [
+     "Gateway",
+     1
+    ]
+   ],
+   "deleted": 131,
+   "merged": 4,
+   "months": 2,
+   "name": "Yujun-Qian6",
+   "reviewed": 1,
+   "role": "Traffic Maestro"
+  },
+  "yumestk": {
+   "added": 140,
+   "approvers": [
+    [
+     "googs1025",
+     1
+    ],
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     2
+    ],
+    [
+     "Control Plane",
+     1
+    ]
+   ],
+   "deleted": 27,
+   "merged": 2,
+   "months": 1,
+   "name": "yumestk",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "zedongh": {
+   "added": 221,
+   "approvers": [
+    [
+     "Jeffwan",
+     2
+    ],
+    [
+     "googs1025",
+     1
+    ],
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Control Plane",
+     4
+    ]
+   ],
+   "deleted": 66,
+   "merged": 4,
+   "months": 2,
+   "name": "zedongh",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  },
+  "zeyu-zeyu": {
+   "added": 30048,
+   "approvers": [
+    [
+     "Jeffwan",
+     10
+    ],
+    [
+     "googs1025",
+     9
+    ],
+    [
+     "varungup90",
+     4
+    ],
+    [
+     "chrikrah",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Docs & Examples",
+     22
+    ],
+    [
+     "Control Plane",
+     21
+    ],
+    [
+     "Testing",
+     12
+    ]
+   ],
+   "deleted": 5221,
+   "merged": 28,
+   "months": 4,
+   "name": "Zeyu-ZEYU",
+   "reviewed": 9,
+   "role": "Control Plane Architect"
+  },
+  "zhangjyr": {
+   "added": 48462,
+   "approvers": [
+    [
+     "Jeffwan",
+     12
+    ],
+    [
+     "DwyaneShi",
+     11
+    ],
+    [
+     "scarlet25151",
+     2
+    ],
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [
+    [
+     "Runtime",
+     31
+    ],
+    [
+     "Docs & Examples",
+     1
+    ]
+   ],
+   "deleted": 7859,
+   "merged": 31,
+   "months": 8,
+   "name": "zhangjyr",
+   "reviewed": 30,
+   "role": "Runtime Engineer"
+  },
+  "zhutong196": {
+   "added": 72,
+   "approvers": [
+    [
+     "varungup90",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     2
+    ]
+   ],
+   "deleted": 4,
+   "merged": 2,
+   "months": 2,
+   "name": "zhutong196",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "zhuyanhuazhuyanhua": {
+   "added": 0,
+   "approvers": [],
+   "areas": [],
+   "deleted": 0,
+   "merged": 0,
+   "months": 1,
+   "name": "zhuyanhuazhuyanhua",
+   "reviewed": 1,
+   "role": "Code Guardian"
+  },
+  "zilinfg": {
+   "added": 45,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "areas": [],
+   "deleted": 22,
+   "merged": 1,
+   "months": 1,
+   "name": "zilinfg",
+   "reviewed": 0,
+   "role": "Community Builder"
+  },
+  "zlg-codes": {
+   "added": 271,
+   "approvers": [
+    [
+     "varungup90",
+     2
+    ]
+   ],
+   "areas": [
+    [
+     "Gateway",
+     1
+    ],
+    [
+     "KV Cache",
+     1
+    ]
+   ],
+   "deleted": 36,
+   "merged": 2,
+   "months": 1,
+   "name": "zlg-codes",
+   "reviewed": 0,
+   "role": "Traffic Maestro"
+  },
+  "zupengwang": {
+   "added": 878,
+   "approvers": [],
+   "areas": [
+    [
+     "Control Plane",
+     1
+    ],
+    [
+     "Delivery",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ],
+   "deleted": 16,
+   "merged": 1,
+   "months": 1,
+   "name": "zupengwang",
+   "reviewed": 0,
+   "role": "Control Plane Architect"
+  }
+ },
+ "year": "2026"
+}
