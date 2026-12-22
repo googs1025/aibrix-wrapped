@@ -264,3 +264,26 @@ details {
     max-width: 460px;
   }
 }
+main:has(article[hidden]) {
+  justify-content: center;
+  min-height: calc(100svh - 108px);
+}
+main:has(article[hidden]) section {
+  width: 100%;
+  max-width: 570px;
+}
+main:has(article[hidden]) h1 br {
+  display: none;
+}
+main:has(article[hidden]) h1 {
+  font-size: clamp(32px, 7vw, 64px);
+}
+@media (max-width: 780px) {
+  main:has(article[hidden]) {
+    justify-content: flex-start;
+    padding-top: 9vh;
+  }
+  main:has(article[hidden]) h1 {
+    font-size: clamp(32px, 10vw, 54px);
+  }
+}

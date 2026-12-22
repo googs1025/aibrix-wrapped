@@ -6,28 +6,50 @@ const query = new URLSearchParams(location.search);
 if (query.get("year") === "2025") $("#year").value = "2025";
 $("#user").value = query.get("user") || "";
 
-async function show(sample = false, scroll = false) {
-  const id = ++version;
-  const year = $("#year").value;
-  const key = sample
-    ? "googs1025"
-    : $("#user").value.trim().replace(/^@/, "").toLowerCase();
-  $("#save").disabled = $("#share").disabled = true;
-  $("#feedback").textContent = "";
-  $("#notice").textContent = "Loading yearbook…";
-  $("article").hidden = true;
+function username() {
+  return $("#user").value.trim().replace(/^@/, "").trim().toLowerCase();
+}
+
+function resetCard() {
+  ++version;
   current = null;
+  $("article").hidden = true;
+  $("#save").disabled = $("#share").disabled = true;
   $("#native").hidden = true;
+  $("#feedback").textContent = "";
+  $("#notice").textContent = "Public GitHub activity · No sign-in";
+  $("canvas").removeAttribute("aria-label");
+  $("canvas").getContext("2d").clearRect(0, 0, 1080, 1350);
+  const year = $("#year").value;
+  if (location.search || year !== "2026")
+    history.replaceState(
+      null,
+      "",
+      location.pathname + (year === "2026" ? "" : "?year=" + year),
+    );
+}
+
+async function loadYear(year) {
+  if (!cache.has(year)) {
+    const response = await fetch("./" + year + ".json");
+    if (!response.ok) throw new Error("snapshot unavailable");
+    cache.set(year, await response.json());
+  }
+}
+
+async function show() {
+  resetCard();
+  const id = version;
+  const year = $("#year").value;
+  const key = username();
+  if (!key) return;
+  $("#notice").textContent = "Loading yearbook…";
   try {
-    if (!cache.has(year)) {
-      const response = await fetch("./" + year + ".json");
-      if (!response.ok) throw new Error("snapshot unavailable");
-      cache.set(year, await response.json());
-    }
+    await loadYear(year);
     if (id !== version) return;
     const snapshot = cache.get(year);
     const names = Object.keys(snapshot.people);
-    $("#names").replaceChildren(...names.map((name) => new Option(name, name)));
+
     if (!Object.hasOwn(snapshot.people, key)) {
       $("#notice").textContent =
         "No merged PR or submitted review found for this ID in " +
@@ -72,11 +94,7 @@ async function show(sample = false, scroll = false) {
       url: url.href,
       file: "aibrix-" + row.name + "-" + year + ".png",
     };
-    history.replaceState(
-      null,
-      "",
-      sample ? location.pathname + "?year=" + year : url,
-    );
+    history.replaceState(null, "", url);
     if (navigator.share) {
       canvas.toBlob((blob) => {
         if (!blob || id !== version) return;
@@ -90,14 +108,12 @@ async function show(sample = false, scroll = false) {
         $("#native").hidden = false;
       });
     }
-    $("#caption").textContent = sample ? "SAMPLE CARD" : "YOUR CARD";
     $("#stamp").textContent = snapshot.date;
     $("#notice").textContent =
       names.length + " contributors · Public GitHub activity · No sign-in";
     $("article").hidden = false;
     $("#save").disabled = $("#share").disabled = false;
-    if (scroll && !sample && innerWidth <= 780)
-      $("article").scrollIntoView({ behavior: "smooth" });
+    if (innerWidth <= 780) $("article").scrollIntoView({ behavior: "smooth" });
   } catch (error) {
     if (id === version)
       $("#notice").textContent =
@@ -108,9 +124,32 @@ async function show(sample = false, scroll = false) {
 $("form").onsubmit = (e) => {
   e.preventDefault();
   $("#user").blur();
-  show(false, true);
+  show();
 };
-$("#year").onchange = () => show(!$("#user").value.trim(), true);
+$("#year").onchange = () => {
+  $("#names").replaceChildren();
+  show();
+};
+$("#user").oninput = async () => {
+  resetCard();
+  $("#names").replaceChildren();
+  const key = username();
+  if (!key) return;
+  const year = $("#year").value;
+  const id = version;
+  try {
+    await loadYear(year);
+    if (version !== id) return;
+    const matches = Object.keys(cache.get(year).people).filter((name) =>
+      name.startsWith(key),
+    );
+    $("#names").replaceChildren(
+      ...matches.map((name) => new Option(name, name)),
+    );
+  } catch {
+    // Suggestions are optional. Submitting retries the request.
+  }
+};
 $("#save").onclick = () => {
   if (!current) return;
   const a = document.createElement("a");
@@ -128,7 +167,7 @@ $("#share").onclick = async () => {
     $("#feedback").textContent = url;
   }
 };
-show(!$("#user").value.trim(), true);
+show();
 
 $("#native").onclick = async () => {
   if (!current?.payload) return;
