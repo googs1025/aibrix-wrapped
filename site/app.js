@@ -31,7 +31,7 @@ function resetCard() {
 
 async function loadYear(year) {
   if (!cache.has(year)) {
-    const response = await fetch("./" + year + ".json");
+    const response = await fetch("./" + year + ".json?v=4");
     if (!response.ok) throw new Error("snapshot unavailable");
     cache.set(year, await response.json());
   }
@@ -207,7 +207,11 @@ async function show(suggestions = false) {
         " deleted. Approvers: " +
         row.approvers.join("; ") +
         ". Components: " +
-        row.areas.join("; "),
+        row.areas
+          .map(([a, n]) => a + " (" + n + "): " + row.features[a].join(", "))
+          .join("; ") +
+        ". Contribution types: " +
+        row.types.map(([kind]) => kind).join(", "),
     );
     current = {
       url: url.href,

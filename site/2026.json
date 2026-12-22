@@ -11,24 +11,47 @@
    ],
    "areas": [
     [
-     "Control Plane",
+     "Gateway & Routing",
      1
     ],
     [
-     "Delivery",
-     1
-    ],
-    [
-     "Docs & Examples",
+     "Workload Orchestration",
      1
     ]
    ],
    "deleted": 26,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ],
+    "Workload Orchestration": [
+     "RayCluster"
+    ]
+   },
    "merged": 2,
    "months": 2,
    "name": "1fanwang",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ],
+    [
+     "CI/CD",
+     1
+    ],
+    [
+     "Documentation",
+     1
+    ]
+   ]
   },
   "6riemann9": {
    "added": 1064,
@@ -40,20 +63,43 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
+     "Gateway & Routing",
      2
     ],
     [
-     "Gateway",
-     2
+     "Observability",
+     1
     ]
    ],
    "deleted": 19,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ],
+    "Observability": [
+     "Metrics"
+    ]
+   },
    "merged": 2,
    "months": 1,
    "name": "6Riemann9",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "Documentation",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ]
+   ]
   },
   "aarnavnoble": {
    "added": 8084,
@@ -69,24 +115,57 @@
    ],
    "areas": [
     [
-     "Control Plane",
-     22
+     "Autoscaling",
+     21
     ],
     [
-     "Gateway",
-     19
+     "Gateway & Routing",
+     21
     ],
     [
-     "Docs & Examples",
-     8
+     "Observability",
+     2
     ]
    ],
    "deleted": 929,
+   "features": {
+    "Autoscaling": [
+     "PodAutoscaler",
+     "KPA",
+     "APA"
+    ],
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing",
+     "Prefix Cache"
+    ],
+    "Observability": [
+     "Metrics"
+    ]
+   },
    "merged": 43,
    "months": 3,
    "name": "AarnavNoble",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Elasticity Engineer",
+   "types": [
+    [
+     "Testing",
+     41
+    ],
+    [
+     "Code",
+     40
+    ],
+    [
+     "Documentation",
+     9
+    ],
+    [
+     "CI/CD",
+     1
+    ]
+   ]
   },
   "abe-servescale": {
    "added": 4094,
@@ -98,24 +177,40 @@
    ],
    "areas": [
     [
-     "Gateway",
-     7
-    ],
-    [
-     "Docs & Examples",
-     6
-    ],
-    [
-     "Delivery",
-     3
+     "Gateway & Routing",
+     9
     ]
    ],
    "deleted": 702,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ]
+   },
    "merged": 9,
    "months": 3,
    "name": "abe-servescale",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Documentation",
+     8
+    ],
+    [
+     "Testing",
+     8
+    ],
+    [
+     "Code",
+     7
+    ],
+    [
+     "CI/CD",
+     3
+    ]
+   ]
   },
   "addielaruee": {
    "added": 139,
@@ -125,13 +220,33 @@
      1
     ]
    ],
-   "areas": [],
+   "areas": [
+    [
+     "Developer Platform",
+     1
+    ]
+   ],
    "deleted": 8,
+   "features": {
+    "Developer Platform": [
+     "Console"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "addielaruee",
    "reviewed": 0,
-   "role": "Community Builder"
+   "role": "Developer Tools Builder",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "agilealpha1": {
    "added": 11,
@@ -147,20 +262,46 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
-     2
+     "Inference Runtime",
+     3
     ],
     [
-     "Testing",
+     "KV Cache",
+     1
+    ],
+    [
+     "Workload Orchestration",
      1
     ]
    ],
    "deleted": 11,
+   "features": {
+    "Inference Runtime": [
+     "Engine Integration"
+    ],
+    "KV Cache": [
+     "Cache Offloading",
+     "KV Cache"
+    ],
+    "Workload Orchestration": [
+     "StormService"
+    ]
+   },
    "merged": 3,
    "months": 1,
    "name": "agilealpha1",
    "reviewed": 0,
-   "role": "Knowledge Builder"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Documentation",
+     3
+    ],
+    [
+     "Examples",
+     1
+    ]
+   ]
   },
   "alpe": {
    "added": 232,
@@ -172,20 +313,32 @@
    ],
    "areas": [
     [
-     "Control Plane",
+     "Autoscaling",
+     1
+    ]
+   ],
+   "deleted": 0,
+   "features": {
+    "Autoscaling": [
+     "APA",
+     "PodAutoscaler"
+    ]
+   },
+   "merged": 1,
+   "months": 1,
+   "name": "alpe",
+   "reviewed": 0,
+   "role": "Elasticity Engineer",
+   "types": [
+    [
+     "Code",
      1
     ],
     [
      "Testing",
      1
     ]
-   ],
-   "deleted": 0,
-   "merged": 1,
-   "months": 1,
-   "name": "alpe",
-   "reviewed": 0,
-   "role": "Control Plane Architect"
+   ]
   },
   "alsh007": {
    "added": 996,
@@ -201,48 +354,75 @@
    ],
    "areas": [
     [
-     "Control Plane",
+     "Gateway & Routing",
      3
     ],
     [
-     "Gateway",
+     "Workload Orchestration",
      2
     ],
     [
-     "KV Cache",
-     2
+     "Autoscaling",
+     1
     ]
    ],
    "deleted": 56,
+   "features": {
+    "Autoscaling": [
+     "PodAutoscaler"
+    ],
+    "Gateway & Routing": [
+     "Gateway",
+     "Prefix Cache"
+    ],
+    "Workload Orchestration": []
+   },
    "merged": 10,
    "months": 3,
    "name": "AlSh007",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     10
+    ],
+    [
+     "Testing",
+     10
+    ]
+   ]
   },
   "alvarobalbin": {
    "added": 6,
    "approvers": [],
    "areas": [
     [
-     "Docs & Examples",
-     1
-    ],
-    [
-     "Gateway",
-     1
-    ],
-    [
-     "Runtime",
+     "Gateway & Routing",
      1
     ]
    ],
    "deleted": 6,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "AlvaroBalbin",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Documentation",
+     1
+    ],
+    [
+     "Examples",
+     1
+    ]
+   ]
   },
   "amirf194": {
    "added": 188,
@@ -254,16 +434,31 @@
    ],
    "areas": [
     [
-     "Runtime",
+     "Inference Runtime",
      1
     ]
    ],
    "deleted": 6,
+   "features": {
+    "Inference Runtime": [
+     "Model Download"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "AmirF194",
    "reviewed": 0,
-   "role": "Runtime Engineer"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "anai-guo": {
    "added": 184,
@@ -283,24 +478,50 @@
    ],
    "areas": [
     [
-     "Delivery",
+     "Gateway & Routing",
+     3
+    ],
+    [
+     "Batch Inference",
      1
     ],
     [
-     "Gateway",
-     1
-    ],
-    [
-     "KV Cache",
+     "Infrastructure",
      1
     ]
    ],
    "deleted": 21,
+   "features": {
+    "Batch Inference": [
+     "Batch Processing"
+    ],
+    "Gateway & Routing": [
+     "Routing",
+     "Gateway"
+    ],
+    "Infrastructure": [
+     "Helm"
+    ]
+   },
    "merged": 6,
    "months": 2,
    "name": "Anai-Guo",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     5
+    ],
+    [
+     "Testing",
+     4
+    ],
+    [
+     "CI/CD",
+     1
+    ]
+   ]
   },
   "anencore94": {
    "added": 1283,
@@ -312,7 +533,7 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      1
     ],
     [
@@ -321,19 +542,46 @@
     ]
    ],
    "deleted": 71,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ],
+    "KV Cache": [
+     "KV Cache"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "anencore94",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Documentation",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "ankit373": {
    "added": 877,
    "approvers": [],
    "areas": [
     [
-     "Control Plane",
-     2
+     "Autoscaling",
+     1
+    ],
+    [
+     "Gateway & Routing",
+     1
     ],
     [
      "KV Cache",
@@ -341,11 +589,33 @@
     ]
    ],
    "deleted": 47,
+   "features": {
+    "Autoscaling": [
+     "KPA",
+     "PodAutoscaler"
+    ],
+    "Gateway & Routing": [
+     "Prefix Cache"
+    ],
+    "KV Cache": [
+     "KV Events"
+    ]
+   },
    "merged": 4,
    "months": 2,
    "name": "ankit373",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Elasticity Engineer",
+   "types": [
+    [
+     "Code",
+     4
+    ],
+    [
+     "Testing",
+     4
+    ]
+   ]
   },
   "anonymouszed-beep": {
    "added": 182,
@@ -357,20 +627,42 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
+     "Gateway & Routing",
      2
     ],
     [
-     "Gateway",
+     "Model Management",
      1
     ]
    ],
    "deleted": 47,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ],
+    "Model Management": [
+     "ModelWarmup"
+    ]
+   },
    "merged": 3,
    "months": 2,
    "name": "ANONYMOUSZED-beep",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Documentation",
+     2
+    ],
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "arijitroy003": {
    "added": 11,
@@ -386,16 +678,42 @@
    ],
    "areas": [
     [
-     "Delivery",
+     "Community",
+     2
+    ],
+    [
+     "KV Cache",
      1
     ]
    ],
    "deleted": 11,
+   "features": {
+    "Community": [
+     "Contributor Guide"
+    ],
+    "KV Cache": [
+     "KV Cache"
+    ]
+   },
    "merged": 3,
    "months": 1,
    "name": "arijitroy003",
    "reviewed": 0,
-   "role": "Release Builder"
+   "role": "Community Builder",
+   "types": [
+    [
+     "Documentation",
+     2
+    ],
+    [
+     "CI/CD",
+     1
+    ],
+    [
+     "Code",
+     1
+    ]
+   ]
   },
   "arnavnagzirkar": {
    "added": 270,
@@ -407,16 +725,42 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
+     "Inference Runtime",
+     1
+    ],
+    [
+     "KV Cache",
+     1
+    ],
+    [
+     "Model Management",
      1
     ]
    ],
    "deleted": 0,
+   "features": {
+    "Inference Runtime": [
+     "Engine Integration",
+     "Runtime"
+    ],
+    "KV Cache": [
+     "KV Cache"
+    ],
+    "Model Management": [
+     "Model Adapter"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "arnavnagzirkar",
    "reviewed": 0,
-   "role": "Knowledge Builder"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Examples",
+     1
+    ]
+   ]
   },
   "ashrafahmed9": {
    "added": 108,
@@ -428,40 +772,70 @@
    ],
    "areas": [
     [
-     "Control Plane",
-     1
-    ],
-    [
-     "Delivery",
-     1
-    ],
-    [
-     "Docs & Examples",
+     "Autoscaling",
      1
     ]
    ],
    "deleted": 10,
+   "features": {
+    "Autoscaling": [
+     "PodAutoscaler"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "AshrafAhmed9",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Elasticity Engineer",
+   "types": [
+    [
+     "CI/CD",
+     1
+    ],
+    [
+     "Code",
+     1
+    ],
+    [
+     "Documentation",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "ashsmith": {
    "added": 899,
    "approvers": [],
    "areas": [
     [
-     "Runtime",
+     "Inference Runtime",
      1
     ]
    ],
    "deleted": 31,
+   "features": {
+    "Inference Runtime": [
+     "Runtime"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "ashsmith",
    "reviewed": 0,
-   "role": "Runtime Engineer"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "askarshabdanov1-collab": {
    "added": 557,
@@ -473,20 +847,31 @@
    ],
    "areas": [
     [
-     "Control Plane",
-     1
-    ],
-    [
-     "Gateway",
+     "Gateway & Routing",
      1
     ]
    ],
    "deleted": 9,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ]
+   },
    "merged": 2,
    "months": 2,
    "name": "askarshabdanov1-collab",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Testing",
+     2
+    ],
+    [
+     "Code",
+     1
+    ]
+   ]
   },
   "atao2004": {
    "added": 922,
@@ -498,20 +883,39 @@
    ],
    "areas": [
     [
-     "Control Plane",
-     1
-    ],
-    [
-     "Delivery",
+     "KV Cache",
      1
     ]
    ],
    "deleted": 36,
+   "features": {
+    "KV Cache": [
+     "KV Cache"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "atao2004",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Memory Architect",
+   "types": [
+    [
+     "CI/CD",
+     1
+    ],
+    [
+     "Code",
+     1
+    ],
+    [
+     "Documentation",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "autopear": {
    "added": 785,
@@ -523,20 +927,36 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
-     1
-    ],
-    [
      "KV Cache",
      1
     ]
    ],
    "deleted": 804,
+   "features": {
+    "KV Cache": [
+     "KV Cache",
+     "KV Events"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "autopear",
    "reviewed": 0,
-   "role": "Memory Architect"
+   "role": "Memory Architect",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Documentation",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "beastgotfried": {
    "added": 299,
@@ -548,36 +968,87 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
+     "Inference Runtime",
      1
     ],
     [
-     "KV Cache",
+     "Model Management",
+     1
+    ],
+    [
+     "Observability",
      1
     ]
    ],
    "deleted": 17,
+   "features": {
+    "Inference Runtime": [
+     "Engine Integration"
+    ],
+    "Model Management": [
+     "ModelClaim"
+    ],
+    "Observability": [
+     "Metrics"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "beastgotfried",
    "reviewed": 0,
-   "role": "Memory Architect"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Documentation",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "begcdn": {
    "added": 10,
    "approvers": [],
    "areas": [
     [
-     "Docs & Examples",
+     "Gateway & Routing",
+     1
+    ],
+    [
+     "Observability",
      1
     ]
    ],
    "deleted": 6,
+   "features": {
+    "Gateway & Routing": [
+     "Routing"
+    ],
+    "Observability": [
+     "Metrics"
+    ]
+   },
    "merged": 2,
    "months": 1,
    "name": "begcdn",
    "reviewed": 0,
-   "role": "Knowledge Builder"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Examples",
+     1
+    ]
+   ]
   },
   "bolubo": {
    "added": 13616,
@@ -601,24 +1072,65 @@
    ],
    "areas": [
     [
-     "Gateway",
-     15
+     "Gateway & Routing",
+     17
     ],
     [
-     "Docs & Examples",
-     8
+     "Inference Runtime",
+     4
     ],
     [
-     "Delivery",
-     5
+     "Infrastructure",
+     3
     ]
    ],
    "deleted": 889,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing",
+     "Prefix Cache"
+    ],
+    "Inference Runtime": [
+     "Engine Integration",
+     "Runtime"
+    ],
+    "Infrastructure": [
+     "CI/CD",
+     "Deployment"
+    ]
+   },
    "merged": 30,
    "months": 4,
    "name": "bolubo",
    "reviewed": 7,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     21
+    ],
+    [
+     "Testing",
+     21
+    ],
+    [
+     "Documentation",
+     11
+    ],
+    [
+     "CI/CD",
+     9
+    ],
+    [
+     "Examples",
+     2
+    ],
+    [
+     "Review",
+     7
+    ]
+   ]
   },
   "bryandero98": {
    "added": 106,
@@ -628,13 +1140,29 @@
      1
     ]
    ],
-   "areas": [],
+   "areas": [
+    [
+     "Infrastructure",
+     1
+    ]
+   ],
    "deleted": 2,
+   "features": {
+    "Infrastructure": [
+     "CI/CD"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "Bryandero98",
    "reviewed": 0,
-   "role": "Community Builder"
+   "role": "Infrastructure Builder",
+   "types": [
+    [
+     "CI/CD",
+     1
+    ]
+   ]
   },
   "btxu-db": {
    "added": 1427,
@@ -646,20 +1174,49 @@
    ],
    "areas": [
     [
-     "Control Plane",
-     5
+     "Model Management",
+     2
     ],
     [
-     "Docs & Examples",
+     "Autoscaling",
+     1
+    ],
+    [
+     "Gateway & Routing",
      1
     ]
    ],
    "deleted": 95,
+   "features": {
+    "Autoscaling": [
+     "PodAutoscaler"
+    ],
+    "Gateway & Routing": [
+     "Routing"
+    ],
+    "Model Management": [
+     "Model Adapter"
+    ]
+   },
    "merged": 5,
    "months": 2,
    "name": "btxu-db",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Control Plane Architect",
+   "types": [
+    [
+     "Code",
+     5
+    ],
+    [
+     "Testing",
+     5
+    ],
+    [
+     "Documentation",
+     1
+    ]
+   ]
   },
   "c-c-hao": {
    "added": 88,
@@ -671,16 +1228,31 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      1
     ]
    ],
    "deleted": 5,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "C-C-Hao",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "carolwinddd": {
    "added": 2185,
@@ -692,20 +1264,40 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
-     1
-    ],
-    [
-     "Gateway",
+     "Gateway & Routing",
      1
     ]
    ],
    "deleted": 27,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Prefix Cache"
+    ]
+   },
    "merged": 2,
    "months": 3,
    "name": "CarolWinddd",
    "reviewed": 1,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "Documentation",
+     2
+    ],
+    [
+     "Testing",
+     1
+    ],
+    [
+     "Review",
+     1
+    ]
+   ]
   },
   "catyans": {
    "added": 863,
@@ -721,16 +1313,43 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Developer Platform",
+     1
+    ],
+    [
+     "Gateway & Routing",
      1
     ]
    ],
    "deleted": 11,
+   "features": {
+    "Developer Platform": [
+     "CLI"
+    ],
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ]
+   },
    "merged": 2,
    "months": 2,
    "name": "catyans",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Developer Tools Builder",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "Documentation",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ]
+   ]
   },
   "chaitu860": {
    "added": 52,
@@ -742,27 +1361,42 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      1
     ]
    ],
    "deleted": 1,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "chaitu860",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "chiiydd": {
    "added": 109,
    "approvers": [],
    "areas": [
     [
-     "Docs & Examples",
+     "Autoscaling",
      1
     ],
     [
-     "Gateway",
+     "Gateway & Routing",
      1
     ],
     [
@@ -771,22 +1405,54 @@
     ]
    ],
    "deleted": 28,
+   "features": {
+    "Autoscaling": [],
+    "Gateway & Routing": [
+     "Gateway",
+     "Prefix Cache",
+     "Routing"
+    ],
+    "KV Cache": [
+     "KV Events"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "chiiydd",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Elasticity Engineer",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Documentation",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "chrikrah": {
    "added": 0,
    "approvers": [],
    "areas": [],
    "deleted": 0,
+   "features": {},
    "merged": 0,
    "months": 2,
    "name": "chrikrah",
    "reviewed": 4,
-   "role": "Code Guardian"
+   "role": "Code Guardian",
+   "types": [
+    [
+     "Review",
+     4
+    ]
+   ]
   },
   "czczycz": {
    "added": 7543,
@@ -802,7 +1468,40 @@
    ],
    "areas": [
     [
-     "Delivery",
+     "Gateway & Routing",
+     3
+    ],
+    [
+     "Infrastructure",
+     2
+    ],
+    [
+     "Inference Runtime",
+     1
+    ]
+   ],
+   "deleted": 1194,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ],
+    "Inference Runtime": [
+     "Engine Integration"
+    ],
+    "Infrastructure": [
+     "CI/CD",
+     "Build"
+    ]
+   },
+   "merged": 5,
+   "months": 2,
+   "name": "czczycz",
+   "reviewed": 0,
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "CI/CD",
      3
     ],
     [
@@ -810,27 +1509,36 @@
      3
     ],
     [
-     "Docs & Examples",
-     1
+     "Code",
+     2
+    ],
+    [
+     "Documentation",
+     2
     ]
-   ],
-   "deleted": 1194,
-   "merged": 5,
-   "months": 2,
-   "name": "czczycz",
-   "reviewed": 0,
-   "role": "Release Builder"
+   ]
   },
   "daixinwang": {
    "added": 90,
    "approvers": [],
    "areas": [],
    "deleted": 0,
+   "features": {},
    "merged": 1,
    "months": 1,
    "name": "daixinwang",
    "reviewed": 0,
-   "role": "Community Builder"
+   "role": "Community Builder",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "daveli8086": {
    "added": 3016,
@@ -842,20 +1550,48 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      2
     ],
     [
-     "Testing",
+     "KV Cache",
      1
     ]
    ],
    "deleted": 122,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Prefix Cache",
+     "Routing"
+    ],
+    "KV Cache": [
+     "KV Cache"
+    ]
+   },
    "merged": 2,
    "months": 2,
    "name": "DaveLi8086",
    "reviewed": 1,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "Documentation",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ],
+    [
+     "Review",
+     1
+    ]
+   ]
   },
   "dczhu": {
    "added": 2167,
@@ -865,29 +1601,72 @@
      1
     ]
    ],
-   "areas": [],
+   "areas": [
+    [
+     "Inference Runtime",
+     1
+    ],
+    [
+     "KV Cache",
+     1
+    ]
+   ],
    "deleted": 0,
+   "features": {
+    "Inference Runtime": [
+     "Engine Integration"
+    ],
+    "KV Cache": [
+     "KV Cache"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "dczhu",
    "reviewed": 0,
-   "role": "Community Builder"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "debugsy": {
    "added": 686,
    "approvers": [],
    "areas": [
     [
-     "Control Plane",
+     "Workload Orchestration",
      1
     ]
    ],
    "deleted": 4,
+   "features": {
+    "Workload Orchestration": [
+     "PodSet",
+     "RoleSet"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "DebugSy",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Service Orchestrator",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "denghom": {
    "added": 237,
@@ -899,16 +1678,33 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      1
     ]
    ],
    "deleted": 215,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Prefix Cache",
+     "Routing"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "DengHom",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "devinhuang2001": {
    "added": 957,
@@ -924,32 +1720,69 @@
    ],
    "areas": [
     [
-     "Runtime",
+     "Developer Platform",
+     1
+    ],
+    [
+     "Inference Runtime",
      1
     ]
    ],
    "deleted": 27,
+   "features": {
+    "Developer Platform": [
+     "Console"
+    ],
+    "Inference Runtime": [
+     "Runtime"
+    ]
+   },
    "merged": 2,
    "months": 2,
    "name": "devinhuang2001",
    "reviewed": 0,
-   "role": "Runtime Engineer"
+   "role": "Developer Tools Builder",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ],
+    [
+     "Documentation",
+     1
+    ]
+   ]
   },
   "dhyeytr": {
    "added": 10,
    "approvers": [],
    "areas": [
     [
-     "Runtime",
+     "Observability",
      1
     ]
    ],
    "deleted": 0,
+   "features": {
+    "Observability": [
+     "Metrics"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "DhyeyTr",
    "reviewed": 0,
-   "role": "Runtime Engineer"
+   "role": "Observability Engineer",
+   "types": [
+    [
+     "Code",
+     1
+    ]
+   ]
   },
   "dilipna": {
    "added": 735,
@@ -961,24 +1794,45 @@
    ],
    "areas": [
     [
-     "Control Plane",
+     "Gateway & Routing",
      1
     ],
     [
-     "Gateway",
+     "Model Management",
      1
     ],
     [
-     "KV Cache",
+     "Observability",
      1
     ]
    ],
    "deleted": 40,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ],
+    "Model Management": [
+     "Model Adapter"
+    ],
+    "Observability": [
+     "Metrics"
+    ]
+   },
    "merged": 2,
    "months": 1,
    "name": "dilipna",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ]
+   ]
   },
   "dittops": {
    "added": 657,
@@ -990,24 +1844,47 @@
    ],
    "areas": [
     [
-     "Control Plane",
+     "Gateway & Routing",
      2
     ],
     [
-     "Gateway",
-     2
-    ],
-    [
-     "Delivery",
+     "Inference Runtime",
      1
     ]
    ],
    "deleted": 4,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ],
+    "Inference Runtime": [
+     "Engine Integration"
+    ]
+   },
    "merged": 3,
    "months": 2,
    "name": "dittops",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "CI/CD",
+     1
+    ],
+    [
+     "Examples",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "dogeone-bit": {
    "added": 1233,
@@ -1019,16 +1896,38 @@
    ],
    "areas": [
     [
-     "KV Cache",
+     "Inference Runtime",
+     1
+    ],
+    [
+     "Observability",
      1
     ]
    ],
    "deleted": 20,
+   "features": {
+    "Inference Runtime": [
+     "Engine Integration"
+    ],
+    "Observability": [
+     "Metrics"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "dogeONE-bit",
    "reviewed": 0,
-   "role": "Memory Architect"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "dongjiang1989": {
    "added": 742,
@@ -1044,24 +1943,56 @@
    ],
    "areas": [
     [
-     "Control Plane",
+     "Autoscaling",
      1
     ],
     [
-     "Delivery",
+     "Gateway & Routing",
      1
     ],
     [
-     "Docs & Examples",
+     "Inference Runtime",
      1
     ]
    ],
    "deleted": 306,
+   "features": {
+    "Autoscaling": [
+     "PodAutoscaler"
+    ],
+    "Gateway & Routing": [
+     "Gateway",
+     "Prefix Cache",
+     "Routing"
+    ],
+    "Inference Runtime": [
+     "Model Download",
+     "Runtime"
+    ]
+   },
    "merged": 2,
    "months": 2,
    "name": "dongjiang1989",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Elasticity Engineer",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ],
+    [
+     "CI/CD",
+     1
+    ],
+    [
+     "Documentation",
+     1
+    ]
+   ]
   },
   "dongmin0204": {
    "added": 256,
@@ -1073,16 +2004,32 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      1
     ]
    ],
    "deleted": 230,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "dongmin0204",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "dsthakurrawat": {
    "added": 2575,
@@ -1098,24 +2045,57 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
-     4
+     "Gateway & Routing",
+     5
     ],
     [
-     "Gateway",
+     "Autoscaling",
      2
     ],
     [
-     "Testing",
-     2
+     "Model Management",
+     1
     ]
    ],
    "deleted": 392,
+   "features": {
+    "Autoscaling": [],
+    "Gateway & Routing": [
+     "Gateway",
+     "Prefix Cache",
+     "Routing"
+    ],
+    "Model Management": [
+     "Model Adapter"
+    ]
+   },
    "merged": 9,
    "months": 5,
    "name": "DsThakurRawat",
    "reviewed": 1,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Testing",
+     6
+    ],
+    [
+     "Code",
+     5
+    ],
+    [
+     "Documentation",
+     4
+    ],
+    [
+     "CI/CD",
+     1
+    ],
+    [
+     "Review",
+     1
+    ]
+   ]
   },
   "dwyaneshi": {
    "added": 65348,
@@ -1143,24 +2123,59 @@
    ],
    "areas": [
     [
-     "Runtime",
-     20
+     "Developer Platform",
+     31
     ],
     [
-     "Delivery",
-     1
+     "Inference Runtime",
+     19
     ],
     [
-     "Docs & Examples",
-     1
+     "KV Cache",
+     9
     ]
    ],
    "deleted": 8769,
+   "features": {
+    "Developer Platform": [
+     "Console"
+    ],
+    "Inference Runtime": [
+     "Engine Integration",
+     "Runtime"
+    ],
+    "KV Cache": [
+     "KV Cache",
+     "Cache Offloading"
+    ]
+   },
    "merged": 58,
    "months": 11,
    "name": "DwyaneShi",
    "reviewed": 33,
-   "role": "Runtime Engineer"
+   "role": "Developer Tools Builder",
+   "types": [
+    [
+     "Code",
+     58
+    ],
+    [
+     "Testing",
+     21
+    ],
+    [
+     "Documentation",
+     9
+    ],
+    [
+     "CI/CD",
+     3
+    ],
+    [
+     "Review",
+     33
+    ]
+   ]
   },
   "ecgang": {
    "added": 97,
@@ -1170,29 +2185,71 @@
      1
     ]
    ],
-   "areas": [],
+   "areas": [
+    [
+     "Model Management",
+     1
+    ],
+    [
+     "Observability",
+     1
+    ]
+   ],
    "deleted": 9,
+   "features": {
+    "Model Management": [
+     "ModelClaim"
+    ],
+    "Observability": [
+     "Monitoring"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "ecgang",
    "reviewed": 0,
-   "role": "Community Builder"
+   "role": "Control Plane Architect",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Documentation",
+     1
+    ]
+   ]
   },
   "erenata16": {
    "added": 4,
    "approvers": [],
    "areas": [
     [
-     "Runtime",
+     "Batch Inference",
      1
     ]
    ],
    "deleted": 1,
+   "features": {
+    "Batch Inference": [
+     "Batch Processing"
+    ]
+   },
    "merged": 1,
    "months": 2,
    "name": "ErenAta16",
    "reviewed": 5,
-   "role": "Runtime Engineer"
+   "role": "Batch Engineer",
+   "types": [
+    [
+     "Testing",
+     1
+    ],
+    [
+     "Review",
+     5
+    ]
+   ]
   },
   "erictanjn": {
    "added": 183,
@@ -1204,16 +2261,31 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      2
     ]
    ],
    "deleted": 7,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ]
+   },
    "merged": 2,
    "months": 2,
    "name": "erictanjn",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "faust-benchou": {
    "added": 27011,
@@ -1225,24 +2297,51 @@
    ],
    "areas": [
     [
-     "Control Plane",
+     "Model Management",
+     3
+    ],
+    [
+     "Inference Runtime",
      2
     ],
     [
-     "Docs & Examples",
-     1
-    ],
-    [
-     "Runtime",
-     1
+     "Observability",
+     2
     ]
    ],
    "deleted": 117,
+   "features": {
+    "Inference Runtime": [
+     "Runtime",
+     "Engine Integration"
+    ],
+    "Model Management": [
+     "ModelClaim",
+     "Model Adapter"
+    ],
+    "Observability": [
+     "Monitoring"
+    ]
+   },
    "merged": 3,
    "months": 2,
    "name": "FAUST-BENCHOU",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Control Plane Architect",
+   "types": [
+    [
+     "Code",
+     3
+    ],
+    [
+     "Documentation",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ]
+   ]
   },
   "fjvbn2003": {
    "added": 4,
@@ -1254,16 +2353,32 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
+     "Autoscaling",
+     1
+    ],
+    [
+     "KV Cache",
      1
     ]
    ],
    "deleted": 9,
+   "features": {
+    "Autoscaling": [],
+    "KV Cache": [
+     "KV Events"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "fjvbn2003",
    "reviewed": 0,
-   "role": "Knowledge Builder"
+   "role": "Elasticity Engineer",
+   "types": [
+    [
+     "Documentation",
+     1
+    ]
+   ]
   },
   "fleqing": {
    "added": 706,
@@ -1275,16 +2390,31 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
+     "Inference Runtime",
      1
     ]
    ],
    "deleted": 4,
+   "features": {
+    "Inference Runtime": [
+     "Engine Integration"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "fleqing",
    "reviewed": 0,
-   "role": "Knowledge Builder"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Documentation",
+     1
+    ],
+    [
+     "Examples",
+     1
+    ]
+   ]
   },
   "franzego": {
    "added": 54,
@@ -1296,16 +2426,31 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      1
     ]
    ],
    "deleted": 3,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "franzego",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "fungaren": {
    "added": 53,
@@ -1317,16 +2462,32 @@
    ],
    "areas": [
     [
-     "Control Plane",
+     "Workload Orchestration",
      1
     ]
    ],
    "deleted": 26,
+   "features": {
+    "Workload Orchestration": [
+     "PodSet",
+     "RoleSet"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "fungaren",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Service Orchestrator",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "g1en-114": {
    "added": 48,
@@ -1338,16 +2499,27 @@
    ],
    "areas": [
     [
-     "Testing",
+     "KV Cache",
      1
     ]
    ],
    "deleted": 326,
+   "features": {
+    "KV Cache": [
+     "KV Events"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "G1en-114",
    "reviewed": 0,
-   "role": "Quality Guardian"
+   "role": "Memory Architect",
+   "types": [
+    [
+     "Documentation",
+     1
+    ]
+   ]
   },
   "gabrnavarro": {
    "added": 164,
@@ -1359,20 +2531,40 @@
    ],
    "areas": [
     [
-     "Control Plane",
+     "Gateway & Routing",
      1
     ],
     [
-     "Gateway",
+     "Workload Orchestration",
      1
     ]
    ],
    "deleted": 15,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ],
+    "Workload Orchestration": [
+     "PodSet",
+     "RayCluster",
+     "RoleSet"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "gabrnavarro",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "gegemeimingzi": {
    "added": 162,
@@ -1384,16 +2576,27 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
-     2
+     "Gateway & Routing",
+     1
     ]
    ],
    "deleted": 0,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ]
+   },
    "merged": 2,
    "months": 1,
    "name": "gegemeimingzi",
    "reviewed": 0,
-   "role": "Knowledge Builder"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Examples",
+     2
+    ]
+   ]
   },
   "genmin": {
    "added": 33,
@@ -1405,36 +2608,71 @@
    ],
    "areas": [
     [
+     "Gateway & Routing",
+     1
+    ]
+   ],
+   "deleted": 38,
+   "features": {
+    "Gateway & Routing": [
      "Gateway",
+     "Routing"
+    ]
+   },
+   "merged": 1,
+   "months": 1,
+   "name": "Genmin",
+   "reviewed": 0,
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "CI/CD",
+     1
+    ],
+    [
+     "Code",
      1
     ],
     [
      "Testing",
      1
     ]
-   ],
-   "deleted": 38,
-   "merged": 1,
-   "months": 1,
-   "name": "Genmin",
-   "reviewed": 0,
-   "role": "Traffic Maestro"
+   ]
   },
   "georgiapreda": {
    "added": 122,
    "approvers": [],
    "areas": [
     [
-     "Runtime",
+     "Batch Inference",
      1
     ]
    ],
    "deleted": 4,
+   "features": {
+    "Batch Inference": [
+     "Batch Processing"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "GeorgiaPreda",
    "reviewed": 0,
-   "role": "Runtime Engineer"
+   "role": "Batch Engineer",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Documentation",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "goguzgungor": {
    "added": 66,
@@ -1450,16 +2688,31 @@
    ],
    "areas": [
     [
-     "Delivery",
+     "Observability",
      2
     ]
    ],
    "deleted": 24,
+   "features": {
+    "Observability": [
+     "Metrics"
+    ]
+   },
    "merged": 2,
    "months": 1,
    "name": "Goguzgungor",
    "reviewed": 0,
-   "role": "Release Builder"
+   "role": "Observability Engineer",
+   "types": [
+    [
+     "CI/CD",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ]
+   ]
   },
   "googs1025": {
    "added": 75208,
@@ -1483,24 +2736,67 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
-     42
+     "Gateway & Routing",
+     27
     ],
     [
-     "Testing",
-     41
+     "Model Management",
+     24
     ],
     [
-     "Control Plane",
-     30
+     "Workload Orchestration",
+     20
     ]
    ],
    "deleted": 3029,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing",
+     "Prefix Cache"
+    ],
+    "Model Management": [
+     "ModelClaim",
+     "ModelWarmup",
+     "Model Adapter"
+    ],
+    "Workload Orchestration": [
+     "StormService",
+     "RoleSet",
+     "PodSet"
+    ]
+   },
    "merged": 86,
    "months": 11,
    "name": "googs1025",
    "reviewed": 212,
-   "role": "Control Plane Architect"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Testing",
+     58
+    ],
+    [
+     "Code",
+     43
+    ],
+    [
+     "Documentation",
+     40
+    ],
+    [
+     "CI/CD",
+     30
+    ],
+    [
+     "Examples",
+     27
+    ],
+    [
+     "Review",
+     212
+    ]
+   ]
   },
   "hamacekh": {
    "added": 273,
@@ -1512,24 +2808,36 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      2
-    ],
-    [
-     "Control Plane",
-     1
-    ],
-    [
-     "Delivery",
-     1
     ]
    ],
    "deleted": 10,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ]
+   },
    "merged": 2,
    "months": 2,
    "name": "hamacekh",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ],
+    [
+     "CI/CD",
+     1
+    ]
+   ]
   },
   "hansburg183": {
    "added": 203,
@@ -1545,24 +2853,39 @@
    ],
    "areas": [
     [
-     "Delivery",
-     1
-    ],
-    [
-     "Docs & Examples",
-     1
-    ],
-    [
-     "Gateway",
+     "Gateway & Routing",
      1
     ]
    ],
    "deleted": 0,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "Hansburg183",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "CI/CD",
+     1
+    ],
+    [
+     "Code",
+     1
+    ],
+    [
+     "Documentation",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "hengguangcui11-cyber": {
    "added": 3825,
@@ -1578,24 +2901,54 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      11
     ],
     [
-     "Docs & Examples",
-     8
+     "Inference Runtime",
+     2
     ],
     [
-     "KV Cache",
-     6
+     "Observability",
+     2
     ]
    ],
    "deleted": 188,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ],
+    "Inference Runtime": [
+     "Engine Integration"
+    ],
+    "Observability": [
+     "Metrics"
+    ]
+   },
    "merged": 15,
    "months": 2,
    "name": "hengguangcui11-cyber",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Testing",
+     14
+    ],
+    [
+     "Code",
+     13
+    ],
+    [
+     "Documentation",
+     7
+    ],
+    [
+     "Examples",
+     1
+    ]
+   ]
   },
   "henrichter": {
    "added": 4,
@@ -1607,20 +2960,39 @@
    ],
    "areas": [
     [
-     "Delivery",
-     2
+     "Gateway & Routing",
+     1
     ],
     [
-     "Docs & Examples",
+     "Infrastructure",
      1
     ]
    ],
    "deleted": 22,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ],
+    "Infrastructure": [
+     "Deployment",
+     "Helm"
+    ]
+   },
    "merged": 2,
    "months": 1,
    "name": "henrichter",
    "reviewed": 0,
-   "role": "Release Builder"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "CI/CD",
+     2
+    ],
+    [
+     "Documentation",
+     1
+    ]
+   ]
   },
   "henriquejsza": {
    "added": 159,
@@ -1632,16 +3004,31 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      1
     ]
    ],
    "deleted": 42,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "henriquejsza",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "heyzackwang": {
    "added": 16,
@@ -1653,16 +3040,27 @@
    ],
    "areas": [
     [
-     "Delivery",
+     "Gateway & Routing",
      1
     ]
    ],
    "deleted": 0,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "HeyZackWang",
    "reviewed": 0,
-   "role": "Release Builder"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "CI/CD",
+     1
+    ]
+   ]
   },
   "hiro208": {
    "added": 156,
@@ -1678,20 +3076,43 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      2
     ],
     [
-     "Docs & Examples",
+     "Model Management",
      1
     ]
    ],
    "deleted": 13,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Prefix Cache"
+    ],
+    "Model Management": [
+     "Model Adapter"
+    ]
+   },
    "merged": 3,
    "months": 1,
    "name": "Hiro208",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "Documentation",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ]
+   ]
   },
   "hmdsefi": {
    "added": 1210,
@@ -1707,24 +3128,56 @@
    ],
    "areas": [
     [
-     "Control Plane",
-     5
+     "Gateway & Routing",
+     7
     ],
     [
-     "Gateway",
-     5
+     "KV Cache",
+     3
     ],
     [
-     "Delivery",
-     1
+     "Workload Orchestration",
+     3
     ]
    ],
    "deleted": 271,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Prefix Cache"
+    ],
+    "KV Cache": [
+     "KV Cache"
+    ],
+    "Workload Orchestration": [
+     "RayCluster",
+     "RoleSet",
+     "StormService"
+    ]
+   },
    "merged": 19,
    "months": 2,
    "name": "hmdsefi",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Testing",
+     19
+    ],
+    [
+     "Code",
+     13
+    ],
+    [
+     "CI/CD",
+     1
+    ],
+    [
+     "Documentation",
+     1
+    ]
+   ]
   },
   "huadeng408": {
    "added": 294,
@@ -1736,16 +3189,32 @@
    ],
    "areas": [
     [
-     "Control Plane",
+     "Workload Orchestration",
      1
     ]
    ],
    "deleted": 8,
+   "features": {
+    "Workload Orchestration": [
+     "RoleSet",
+     "StormService"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "huadeng408",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Service Orchestrator",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "ianliuy": {
    "added": 260,
@@ -1757,20 +3226,38 @@
    ],
    "areas": [
     [
-     "KV Cache",
+     "Inference Runtime",
      1
     ],
     [
-     "Runtime",
+     "Observability",
      1
     ]
    ],
    "deleted": 5,
+   "features": {
+    "Inference Runtime": [
+     "Engine Integration"
+    ],
+    "Observability": [
+     "Metrics"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "ianliuy",
    "reviewed": 0,
-   "role": "Memory Architect"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "ijayer": {
    "added": 8,
@@ -1784,18 +3271,20 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "KV Cache",
-     1
-    ]
-   ],
+   "areas": [],
    "deleted": 0,
+   "features": {},
    "merged": 1,
    "months": 1,
    "name": "ijayer",
    "reviewed": 0,
-   "role": "Memory Architect"
+   "role": "Community Builder",
+   "types": [
+    [
+     "Code",
+     1
+    ]
+   ]
   },
   "io-wy": {
    "added": 21,
@@ -1811,24 +3300,42 @@
    ],
    "areas": [
     [
-     "Control Plane",
+     "KV Cache",
      1
     ],
     [
-     "Runtime",
+     "Model Management",
+     1
+    ]
+   ],
+   "deleted": 7,
+   "features": {
+    "KV Cache": [
+     "KV Cache"
+    ],
+    "Model Management": [
+     "Model Adapter"
+    ]
+   },
+   "merged": 3,
+   "months": 1,
+   "name": "io-wy",
+   "reviewed": 0,
+   "role": "Memory Architect",
+   "types": [
+    [
+     "Documentation",
+     2
+    ],
+    [
+     "Code",
      1
     ],
     [
      "Testing",
      1
     ]
-   ],
-   "deleted": 7,
-   "merged": 3,
-   "months": 1,
-   "name": "io-wy",
-   "reviewed": 0,
-   "role": "Control Plane Architect"
+   ]
   },
   "jackmeson1": {
    "added": 7080,
@@ -1852,24 +3359,60 @@
    ],
    "areas": [
     [
-     "Runtime",
-     15
+     "Inference Runtime",
+     13
     ],
     [
-     "Control Plane",
+     "Gateway & Routing",
      7
     ],
     [
-     "Docs & Examples",
-     7
+     "Workload Orchestration",
+     4
     ]
    ],
    "deleted": 689,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ],
+    "Inference Runtime": [
+     "Runtime",
+     "Model Download"
+    ],
+    "Workload Orchestration": [
+     "RayCluster",
+     "RoleSet"
+    ]
+   },
    "merged": 31,
    "months": 3,
    "name": "Jackmeson1",
    "reviewed": 0,
-   "role": "Runtime Engineer"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Testing",
+     30
+    ],
+    [
+     "Code",
+     28
+    ],
+    [
+     "Documentation",
+     8
+    ],
+    [
+     "CI/CD",
+     1
+    ],
+    [
+     "Examples",
+     1
+    ]
+   ]
   },
   "jaeminbird": {
    "added": 77,
@@ -1881,20 +3424,42 @@
    ],
    "areas": [
     [
-     "Control Plane",
+     "Inference Runtime",
      1
     ],
     [
-     "Docs & Examples",
+     "Model Management",
      1
     ]
    ],
    "deleted": 10,
+   "features": {
+    "Inference Runtime": [
+     "Runtime"
+    ],
+    "Model Management": [
+     "Model Adapter"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "jaeminbird",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Documentation",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "jan-stanek": {
    "added": 378,
@@ -1906,35 +3471,74 @@
    ],
    "areas": [
     [
-     "Control Plane",
-     1
-    ],
-    [
-     "Delivery",
-     1
-    ],
-    [
-     "Gateway",
-     1
+     "Gateway & Routing",
+     2
     ]
    ],
    "deleted": 117,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ]
+   },
    "merged": 2,
    "months": 1,
    "name": "jan-stanek",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "CI/CD",
+     2
+    ],
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "jasonlee-1024": {
    "added": 4,
    "approvers": [],
-   "areas": [],
+   "areas": [
+    [
+     "Developer Platform",
+     1
+    ],
+    [
+     "Gateway & Routing",
+     1
+    ]
+   ],
    "deleted": 0,
+   "features": {
+    "Developer Platform": [
+     "Chat"
+    ],
+    "Gateway & Routing": [
+     "Routing"
+    ]
+   },
    "merged": 1,
    "months": 2,
    "name": "jasonlee-1024",
    "reviewed": 2,
-   "role": "Community Builder"
+   "role": "Developer Tools Builder",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Review",
+     2
+    ]
+   ]
   },
   "jeffwan": {
    "added": 135440,
@@ -1962,24 +3566,64 @@
    ],
    "areas": [
     [
-     "Runtime",
-     59
+     "Developer Platform",
+     60
     ],
     [
-     "Docs & Examples",
-     18
+     "Batch Inference",
+     50
     ],
     [
-     "Delivery",
-     15
+     "Inference Runtime",
+     20
     ]
    ],
    "deleted": 30933,
+   "features": {
+    "Batch Inference": [
+     "Batch Processing",
+     "Batch API"
+    ],
+    "Developer Platform": [
+     "Console",
+     "Chat"
+    ],
+    "Inference Runtime": [
+     "Runtime",
+     "Engine Integration"
+    ]
+   },
    "merged": 144,
    "months": 12,
    "name": "Jeffwan",
    "reviewed": 202,
-   "role": "Runtime Engineer"
+   "role": "Developer Tools Builder",
+   "types": [
+    [
+     "Code",
+     126
+    ],
+    [
+     "Testing",
+     77
+    ],
+    [
+     "Documentation",
+     31
+    ],
+    [
+     "CI/CD",
+     22
+    ],
+    [
+     "Examples",
+     9
+    ],
+    [
+     "Review",
+     202
+    ]
+   ]
   },
   "jiangxiaobin96": {
    "added": 347,
@@ -1995,24 +3639,47 @@
    ],
    "areas": [
     [
-     "Control Plane",
-     3
+     "Model Management",
+     5
     ],
     [
-     "KV Cache",
-     2
+     "Gateway & Routing",
+     1
     ],
     [
-     "Gateway",
+     "Inference Runtime",
      1
     ]
    ],
    "deleted": 47,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ],
+    "Inference Runtime": [
+     "Runtime"
+    ],
+    "Model Management": [
+     "ModelClaim",
+     "ModelWarmup",
+     "Model Adapter"
+    ]
+   },
    "merged": 6,
    "months": 3,
    "name": "jiangxiaobin96",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Control Plane Architect",
+   "types": [
+    [
+     "Code",
+     6
+    ],
+    [
+     "Testing",
+     5
+    ]
+   ]
   },
   "jimmywang0417": {
    "added": 81,
@@ -2024,16 +3691,33 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
+     "Autoscaling",
      1
     ]
    ],
    "deleted": 6,
+   "features": {
+    "Autoscaling": []
+   },
    "merged": 1,
    "months": 1,
    "name": "JimmyWang0417",
    "reviewed": 0,
-   "role": "Knowledge Builder"
+   "role": "Elasticity Engineer",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Documentation",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "jing-ze": {
    "added": 133,
@@ -2045,20 +3729,31 @@
    ],
    "areas": [
     [
-     "KV Cache",
-     1
-    ],
-    [
-     "Runtime",
+     "Inference Runtime",
      1
     ]
    ],
    "deleted": 10,
+   "features": {
+    "Inference Runtime": [
+     "Runtime"
+    ]
+   },
    "merged": 2,
    "months": 1,
    "name": "Jing-ze",
    "reviewed": 0,
-   "role": "Memory Architect"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ]
+   ]
   },
   "jinkim48": {
    "added": 10993,
@@ -2076,13 +3771,56 @@
      1
     ]
    ],
-   "areas": [],
+   "areas": [
+    [
+     "Gateway & Routing",
+     4
+    ],
+    [
+     "Inference Runtime",
+     3
+    ],
+    [
+     "Observability",
+     2
+    ]
+   ],
    "deleted": 287,
+   "features": {
+    "Gateway & Routing": [
+     "Routing",
+     "Gateway"
+    ],
+    "Inference Runtime": [
+     "Engine Integration"
+    ],
+    "Observability": [
+     "Monitoring"
+    ]
+   },
    "merged": 6,
    "months": 3,
    "name": "JinKim48",
    "reviewed": 1,
-   "role": "Community Builder"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     6
+    ],
+    [
+     "Testing",
+     5
+    ],
+    [
+     "Documentation",
+     4
+    ],
+    [
+     "Review",
+     1
+    ]
+   ]
   },
   "johnsonshi": {
    "added": 3212,
@@ -2098,20 +3836,51 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
-     3
+     "Inference Runtime",
+     2
     ],
     [
-     "Runtime",
-     2
+     "Batch Inference",
+     1
+    ],
+    [
+     "Infrastructure",
+     1
     ]
    ],
    "deleted": 51,
+   "features": {
+    "Batch Inference": [
+     "Batch Processing"
+    ],
+    "Inference Runtime": [
+     "Engine Integration",
+     "Model Download",
+     "Runtime"
+    ],
+    "Infrastructure": [
+     "Deployment"
+    ]
+   },
    "merged": 4,
    "months": 1,
    "name": "johnsonshi",
    "reviewed": 0,
-   "role": "Runtime Engineer"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Documentation",
+     3
+    ],
+    [
+     "Code",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ]
+   ]
   },
   "jonglee999": {
    "added": 61,
@@ -2127,32 +3896,74 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      2
     ]
    ],
    "deleted": 26,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ]
+   },
    "merged": 2,
    "months": 1,
    "name": "Jonglee999",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Testing",
+     2
+    ]
+   ]
   },
   "justanotherdevv": {
    "added": 238,
    "approvers": [],
    "areas": [
     [
-     "Runtime",
+     "Batch Inference",
+     1
+    ],
+    [
+     "Inference Runtime",
+     1
+    ],
+    [
+     "Observability",
      1
     ]
    ],
    "deleted": 235,
+   "features": {
+    "Batch Inference": [
+     "Batch API",
+     "Batch Processing"
+    ],
+    "Inference Runtime": [
+     "Engine Integration",
+     "Runtime"
+    ],
+    "Observability": [
+     "Metrics"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "JustAnotherDevv",
    "reviewed": 0,
-   "role": "Runtime Engineer"
+   "role": "Batch Engineer",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "justinchen033": {
    "added": 13,
@@ -2162,13 +3973,29 @@
      1
     ]
    ],
-   "areas": [],
+   "areas": [
+    [
+     "Developer Platform",
+     1
+    ]
+   ],
    "deleted": 2,
+   "features": {
+    "Developer Platform": [
+     "Console"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "justinchen033",
    "reviewed": 0,
-   "role": "Community Builder"
+   "role": "Developer Tools Builder",
+   "types": [
+    [
+     "Code",
+     1
+    ]
+   ]
   },
   "kcodess2807": {
    "added": 409,
@@ -2180,24 +4007,50 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
+     3
+    ],
+    [
+     "Infrastructure",
      2
     ],
     [
-     "Delivery",
-     1
-    ],
-    [
-     "Testing",
+     "Model Management",
      1
     ]
    ],
    "deleted": 54,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ],
+    "Infrastructure": [
+     "Deployment",
+     "CI/CD"
+    ],
+    "Model Management": [
+     "Model Adapter"
+    ]
+   },
    "merged": 6,
    "months": 2,
    "name": "Kcodess2807",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "CI/CD",
+     5
+    ],
+    [
+     "Testing",
+     3
+    ],
+    [
+     "Documentation",
+     1
+    ]
+   ]
   },
   "kirep-06": {
    "added": 533,
@@ -2217,20 +4070,45 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      1
     ],
     [
-     "KV Cache",
+     "Model Management",
+     1
+    ],
+    [
+     "Observability",
      1
     ]
    ],
    "deleted": 41,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ],
+    "Model Management": [
+     "ModelClaim"
+    ],
+    "Observability": [
+     "Metrics"
+    ]
+   },
    "merged": 2,
    "months": 2,
    "name": "Kirep-06",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ]
+   ]
   },
   "lettycat": {
    "added": 665,
@@ -2242,16 +4120,31 @@
    ],
    "areas": [
     [
-     "Control Plane",
+     "Autoscaling",
      1
     ]
    ],
    "deleted": 28,
+   "features": {
+    "Autoscaling": [
+     "PodAutoscaler"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "lettycat",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Elasticity Engineer",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "liangdong1201": {
    "added": 132,
@@ -2263,16 +4156,27 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
+     "Inference Runtime",
      1
     ]
    ],
    "deleted": 0,
+   "features": {
+    "Inference Runtime": [
+     "Engine Integration"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "liangdong1201",
    "reviewed": 0,
-   "role": "Knowledge Builder"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Examples",
+     1
+    ]
+   ]
   },
   "lingyi-liang": {
    "added": 4437,
@@ -2296,24 +4200,57 @@
    ],
    "areas": [
     [
-     "Gateway",
-     6
+     "Gateway & Routing",
+     8
     ],
     [
      "KV Cache",
-     3
+     2
     ],
     [
-     "Runtime",
-     3
+     "Workload Orchestration",
+     2
     ]
    ],
    "deleted": 364,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Prefix Cache",
+     "Routing"
+    ],
+    "KV Cache": [
+     "KV Cache",
+     "KV Events"
+    ],
+    "Workload Orchestration": [
+     "RayCluster",
+     "StormService"
+    ]
+   },
    "merged": 15,
    "months": 3,
    "name": "LingYi-Liang",
-   "reviewed": 0,
-   "role": "Traffic Maestro"
+   "reviewed": 1,
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     15
+    ],
+    [
+     "Testing",
+     15
+    ],
+    [
+     "Documentation",
+     4
+    ],
+    [
+     "Review",
+     1
+    ]
+   ]
   },
   "linolayani": {
    "added": 81,
@@ -2325,16 +4262,39 @@
    ],
    "areas": [
     [
-     "Delivery",
+     "Gateway & Routing",
      2
     ]
    ],
    "deleted": 12,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ]
+   },
    "merged": 2,
    "months": 2,
    "name": "linolayani",
    "reviewed": 0,
-   "role": "Release Builder"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "CI/CD",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ],
+    [
+     "Code",
+     1
+    ],
+    [
+     "Documentation",
+     1
+    ]
+   ]
   },
   "lllleolin-max": {
    "added": 317,
@@ -2346,20 +4306,42 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      2
     ],
     [
-     "Runtime",
+     "Batch Inference",
      1
     ]
    ],
    "deleted": 23,
+   "features": {
+    "Batch Inference": [
+     "Batch Processing"
+    ],
+    "Gateway & Routing": [
+     "Gateway"
+    ]
+   },
    "merged": 4,
    "months": 1,
    "name": "lllleolin-max",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     3
+    ],
+    [
+     "Testing",
+     3
+    ],
+    [
+     "Documentation",
+     1
+    ]
+   ]
   },
   "logicalguy77": {
    "added": 37,
@@ -2371,16 +4353,31 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      1
     ]
    ],
    "deleted": 32,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ]
+   },
    "merged": 2,
    "months": 1,
    "name": "LogicalGuy77",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "manibajpai22": {
    "added": 2126,
@@ -2400,48 +4397,97 @@
    ],
    "areas": [
     [
-     "Control Plane",
-     3
-    ],
-    [
-     "Docs & Examples",
+     "Gateway & Routing",
      2
     ],
     [
-     "Gateway",
+     "Infrastructure",
+     2
+    ],
+    [
+     "Observability",
      2
     ]
    ],
    "deleted": 151,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ],
+    "Infrastructure": [
+     "Deployment"
+    ],
+    "Observability": [
+     "Metrics"
+    ]
+   },
    "merged": 7,
    "months": 2,
    "name": "ManiBAJPAI22",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     6
+    ],
+    [
+     "Testing",
+     6
+    ],
+    [
+     "Documentation",
+     2
+    ]
+   ]
   },
   "mannxo": {
    "added": 1207,
    "approvers": [],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      3
     ],
     [
-     "Delivery",
-     2
-    ],
-    [
-     "Control Plane",
+     "Inference Runtime",
      1
     ]
    ],
    "deleted": 82,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ],
+    "Inference Runtime": [
+     "Engine Integration"
+    ]
+   },
    "merged": 3,
    "months": 1,
    "name": "MannXo",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     3
+    ],
+    [
+     "Testing",
+     3
+    ],
+    [
+     "CI/CD",
+     2
+    ],
+    [
+     "Documentation",
+     1
+    ]
+   ]
   },
   "mikemikimike": {
    "added": 71,
@@ -2453,16 +4499,38 @@
    ],
    "areas": [
     [
-     "Control Plane",
-     2
+     "Model Management",
+     1
+    ],
+    [
+     "Workload Orchestration",
+     1
     ]
    ],
    "deleted": 0,
+   "features": {
+    "Model Management": [
+     "Model Adapter"
+    ],
+    "Workload Orchestration": [
+     "RoleSet"
+    ]
+   },
    "merged": 2,
    "months": 1,
    "name": "mikemikimike",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Control Plane Architect",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "mrsibe": {
    "added": 1762,
@@ -2474,31 +4542,84 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
+     "Gateway & Routing",
      1
     ],
     [
-     "Gateway",
+     "Inference Runtime",
      1
     ]
    ],
    "deleted": 66,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ],
+    "Inference Runtime": [
+     "Engine Integration"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "mrsibe",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Documentation",
+     1
+    ],
+    [
+     "Examples",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "muonchaser": {
    "added": 307,
    "approvers": [],
-   "areas": [],
+   "areas": [
+    [
+     "Inference Runtime",
+     1
+    ],
+    [
+     "Observability",
+     1
+    ]
+   ],
    "deleted": 0,
+   "features": {
+    "Inference Runtime": [
+     "Engine Integration"
+    ],
+    "Observability": [
+     "Metrics"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "MuonChaser",
    "reviewed": 0,
-   "role": "Community Builder"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "my-git9": {
    "added": 9,
@@ -2510,16 +4631,27 @@
    ],
    "areas": [
     [
-     "Delivery",
+     "Gateway & Routing",
      1
     ]
    ],
    "deleted": 0,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "my-git9",
    "reviewed": 0,
-   "role": "Release Builder"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "CI/CD",
+     1
+    ]
+   ]
   },
   "naroam1": {
    "added": 770,
@@ -2529,13 +4661,44 @@
      1
     ]
    ],
-   "areas": [],
+   "areas": [
+    [
+     "Inference Runtime",
+     2
+    ],
+    [
+     "KV Cache",
+     2
+    ]
+   ],
    "deleted": 545,
+   "features": {
+    "Inference Runtime": [
+     "Engine Integration"
+    ],
+    "KV Cache": [
+     "KV Cache"
+    ]
+   },
    "merged": 2,
    "months": 1,
    "name": "naroam1",
    "reviewed": 0,
-   "role": "Community Builder"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "CI/CD",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "nelzyhh": {
    "added": 1186,
@@ -2547,40 +4710,75 @@
    ],
    "areas": [
     [
-     "Delivery",
+     "Gateway & Routing",
      5
-    ],
-    [
-     "Gateway",
-     1
     ]
    ],
    "deleted": 47,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ]
+   },
    "merged": 5,
    "months": 4,
    "name": "NelZyhh",
    "reviewed": 0,
-   "role": "Release Builder"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "CI/CD",
+     5
+    ],
+    [
+     "Testing",
+     4
+    ],
+    [
+     "Code",
+     1
+    ],
+    [
+     "Documentation",
+     1
+    ]
+   ]
   },
   "nirajan1111": {
    "added": 610,
    "approvers": [],
    "areas": [
     [
-     "Docs & Examples",
-     1
-    ],
-    [
-     "Runtime",
+     "Inference Runtime",
      1
     ]
    ],
    "deleted": 16,
+   "features": {
+    "Inference Runtime": [
+     "Model Download",
+     "Runtime"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "nirajan1111",
    "reviewed": 0,
-   "role": "Runtime Engineer"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Documentation",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "njx-njx": {
    "added": 748,
@@ -2592,16 +4790,39 @@
    ],
    "areas": [
     [
-     "Runtime",
-     2
+     "Batch Inference",
+     1
+    ],
+    [
+     "Inference Runtime",
+     1
     ]
    ],
    "deleted": 106,
+   "features": {
+    "Batch Inference": [
+     "Batch API",
+     "Batch Processing"
+    ],
+    "Inference Runtime": [
+     "Runtime"
+    ]
+   },
    "merged": 2,
    "months": 1,
    "name": "NJX-njx",
    "reviewed": 0,
-   "role": "Runtime Engineer"
+   "role": "Batch Engineer",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ]
+   ]
   },
   "nurali-techie": {
    "added": 735,
@@ -2613,16 +4834,35 @@
    ],
    "areas": [
     [
-     "Control Plane",
+     "Model Management",
      2
     ]
    ],
    "deleted": 368,
+   "features": {
+    "Model Management": [
+     "Model Adapter"
+    ]
+   },
    "merged": 2,
    "months": 2,
    "name": "nurali-techie",
    "reviewed": 2,
-   "role": "Control Plane Architect"
+   "role": "Control Plane Architect",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "Testing",
+     1
+    ],
+    [
+     "Review",
+     2
+    ]
+   ]
   },
   "nwangfw": {
    "added": 3092,
@@ -2638,16 +4878,35 @@
    ],
    "areas": [
     [
-     "Runtime",
-     1
+     "Developer Platform",
+     7
     ]
    ],
    "deleted": 688,
+   "features": {
+    "Developer Platform": [
+     "Console"
+    ]
+   },
    "merged": 7,
    "months": 3,
    "name": "nwangfw",
    "reviewed": 2,
-   "role": "Runtime Engineer"
+   "role": "Developer Tools Builder",
+   "types": [
+    [
+     "Code",
+     7
+    ],
+    [
+     "Testing",
+     1
+    ],
+    [
+     "Review",
+     2
+    ]
+   ]
   },
   "omerap12": {
    "added": 216,
@@ -2663,24 +4922,56 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
+     "Gateway & Routing",
      2
     ],
     [
-     "KV Cache",
+     "Model Management",
      2
     ],
     [
-     "Gateway",
+     "Autoscaling",
      1
     ]
    ],
    "deleted": 207,
+   "features": {
+    "Autoscaling": [],
+    "Gateway & Routing": [
+     "Gateway",
+     "Prefix Cache"
+    ],
+    "Model Management": [
+     "Model Adapter"
+    ]
+   },
    "merged": 5,
    "months": 2,
    "name": "omerap12",
    "reviewed": 0,
-   "role": "Memory Architect"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     4
+    ],
+    [
+     "Testing",
+     3
+    ],
+    [
+     "Examples",
+     2
+    ],
+    [
+     "CI/CD",
+     1
+    ],
+    [
+     "Documentation",
+     1
+    ]
+   ]
   },
   "original4422": {
    "added": 246,
@@ -2692,24 +4983,36 @@
    ],
    "areas": [
     [
-     "Control Plane",
+     "Workload Orchestration",
+     1
+    ]
+   ],
+   "deleted": 7,
+   "features": {
+    "Workload Orchestration": [
+     "RoleSet",
+     "StormService"
+    ]
+   },
+   "merged": 1,
+   "months": 1,
+   "name": "original4422",
+   "reviewed": 0,
+   "role": "Service Orchestrator",
+   "types": [
+    [
+     "CI/CD",
      1
     ],
     [
-     "Delivery",
+     "Code",
      1
     ],
     [
      "Testing",
      1
     ]
-   ],
-   "deleted": 7,
-   "merged": 1,
-   "months": 1,
-   "name": "original4422",
-   "reviewed": 0,
-   "role": "Control Plane Architect"
+   ]
   },
   "pandacooming": {
    "added": 40247,
@@ -2721,24 +5024,60 @@
    ],
    "areas": [
     [
-     "Gateway",
-     36
+     "Gateway & Routing",
+     38
     ],
     [
-     "KV Cache",
-     15
-    ],
-    [
-     "Docs & Examples",
+     "Observability",
      4
+    ],
+    [
+     "Model Management",
+     2
     ]
    ],
    "deleted": 2266,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing",
+     "Prefix Cache"
+    ],
+    "Model Management": [
+     "ModelClaim"
+    ],
+    "Observability": [
+     "Metrics",
+     "Monitoring"
+    ]
+   },
    "merged": 41,
    "months": 3,
    "name": "pandacooming",
    "reviewed": 16,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Testing",
+     41
+    ],
+    [
+     "Code",
+     38
+    ],
+    [
+     "Documentation",
+     18
+    ],
+    [
+     "CI/CD",
+     1
+    ],
+    [
+     "Review",
+     16
+    ]
+   ]
   },
   "paramveersingh-s": {
    "added": 1194,
@@ -2754,44 +5093,88 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      5
     ],
     [
-     "Delivery",
+     "Autoscaling",
      1
     ],
     [
-     "Docs & Examples",
+     "Batch Inference",
      1
     ]
    ],
    "deleted": 229,
+   "features": {
+    "Autoscaling": [
+     "PodAutoscaler"
+    ],
+    "Batch Inference": [
+     "Batch Processing"
+    ],
+    "Gateway & Routing": [
+     "Gateway",
+     "Prefix Cache",
+     "Routing"
+    ]
+   },
    "merged": 7,
    "months": 2,
    "name": "Paramveersingh-S",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     6
+    ],
+    [
+     "Testing",
+     6
+    ],
+    [
+     "Documentation",
+     4
+    ],
+    [
+     "CI/CD",
+     2
+    ]
+   ]
   },
   "paranoidrick": {
    "added": 295,
    "approvers": [],
    "areas": [
     [
-     "Gateway",
-     1
-    ],
-    [
-     "KV Cache",
+     "Gateway & Routing",
      1
     ]
    ],
    "deleted": 6,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Prefix Cache",
+     "Routing"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "paranoidRick",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "pbillaut": {
    "added": 133,
@@ -2811,16 +5194,38 @@
    ],
    "areas": [
     [
-     "Delivery",
-     5
+     "Gateway & Routing",
+     3
+    ],
+    [
+     "Infrastructure",
+     2
     ]
    ],
    "deleted": 8,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ],
+    "Infrastructure": [
+     "Helm"
+    ]
+   },
    "merged": 6,
    "months": 2,
    "name": "pbillaut",
    "reviewed": 0,
-   "role": "Release Builder"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "CI/CD",
+     5
+    ],
+    [
+     "Code",
+     1
+    ]
+   ]
   },
   "pdggk": {
    "added": 372,
@@ -2832,20 +5237,39 @@
    ],
    "areas": [
     [
-     "Control Plane",
+     "Gateway & Routing",
      1
     ],
     [
-     "Gateway",
+     "Model Management",
      1
     ]
    ],
    "deleted": 10,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Prefix Cache"
+    ],
+    "Model Management": [
+     "Model Adapter"
+    ]
+   },
    "merged": 2,
    "months": 1,
    "name": "PDGGK",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ]
+   ]
   },
   "peakpine": {
    "added": 357,
@@ -2857,16 +5281,32 @@
    ],
    "areas": [
     [
-     "Control Plane",
+     "Workload Orchestration",
      2
     ]
    ],
    "deleted": 49,
+   "features": {
+    "Workload Orchestration": [
+     "PodSet",
+     "RoleSet"
+    ]
+   },
    "merged": 2,
    "months": 1,
    "name": "Peakpine",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Service Orchestrator",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ]
+   ]
   },
   "penfree": {
    "added": 1714,
@@ -2882,20 +5322,41 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      4
     ],
     [
      "KV Cache",
-     4
+     1
     ]
    ],
    "deleted": 123,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Prefix Cache",
+     "Routing"
+    ],
+    "KV Cache": [
+     "KV Cache",
+     "KV Events"
+    ]
+   },
    "merged": 5,
    "months": 3,
    "name": "penfree",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     5
+    ],
+    [
+     "Testing",
+     4
+    ]
+   ]
   },
   "perrylink": {
    "added": 31,
@@ -2905,18 +5366,24 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "KV Cache",
-     2
-    ]
-   ],
+   "areas": [],
    "deleted": 8,
+   "features": {},
    "merged": 2,
    "months": 1,
    "name": "PerryLink",
    "reviewed": 0,
-   "role": "Memory Architect"
+   "role": "Community Builder",
+   "types": [
+    [
+     "Testing",
+     2
+    ],
+    [
+     "Code",
+     1
+    ]
+   ]
   },
   "phakeandy": {
    "added": 366,
@@ -2928,11 +5395,22 @@
    ],
    "areas": [],
    "deleted": 47,
+   "features": {},
    "merged": 1,
    "months": 1,
    "name": "phakeandy",
    "reviewed": 0,
-   "role": "Community Builder"
+   "role": "Community Builder",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "pjdurden": {
    "added": 323,
@@ -2953,11 +5431,27 @@
     ]
    ],
    "deleted": 22,
+   "features": {
+    "KV Cache": [
+     "KV Cache",
+     "KV Events"
+    ]
+   },
    "merged": 2,
    "months": 2,
    "name": "pjdurden",
    "reviewed": 0,
-   "role": "Memory Architect"
+   "role": "Memory Architect",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ]
+   ]
   },
   "pratikgx": {
    "added": 8,
@@ -2969,40 +5463,69 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
+     "Gateway & Routing",
      1
     ],
     [
-     "Gateway",
-     1
-    ],
-    [
-     "Runtime",
+     "KV Cache",
      1
     ]
    ],
    "deleted": 8,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ],
+    "KV Cache": [
+     "KV Events"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "pratikgx",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Documentation",
+     1
+    ]
+   ]
   },
   "ptimizeroracle": {
    "added": 112,
    "approvers": [],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      2
     ]
    ],
    "deleted": 25,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ]
+   },
    "merged": 2,
    "months": 1,
    "name": "ptimizeroracle",
    "reviewed": 6,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ],
+    [
+     "Review",
+     6
+    ]
+   ]
   },
   "pujitha24": {
    "added": 1101,
@@ -3018,24 +5541,45 @@
    ],
    "areas": [
     [
-     "Control Plane",
+     "Gateway & Routing",
      2
     ],
     [
-     "Gateway",
-     2
+     "Autoscaling",
+     1
     ],
     [
-     "Runtime",
+     "Batch Inference",
      1
     ]
    ],
    "deleted": 179,
+   "features": {
+    "Autoscaling": [
+     "PodAutoscaler"
+    ],
+    "Batch Inference": [
+     "Batch Processing"
+    ],
+    "Gateway & Routing": [
+     "Gateway"
+    ]
+   },
    "merged": 6,
    "months": 2,
    "name": "pujitha24",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     6
+    ],
+    [
+     "Testing",
+     6
+    ]
+   ]
   },
   "pyextreme": {
    "added": 284,
@@ -3047,36 +5591,70 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      1
     ]
    ],
    "deleted": 12,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "PyExtreme",
    "reviewed": 0,
-   "role": "Traffic Maestro"
-  },
-  "qi-wutu": {
-   "added": 94,
-   "approvers": [],
-   "areas": [
+   "role": "Traffic Maestro",
+   "types": [
     [
-     "Gateway",
+     "Code",
+     1
+    ],
+    [
+     "Documentation",
      1
     ],
     [
      "Testing",
      1
     ]
+   ]
+  },
+  "qi-wutu": {
+   "added": 94,
+   "approvers": [],
+   "areas": [
+    [
+     "Gateway & Routing",
+     1
+    ]
    ],
    "deleted": 27,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "qi-wutu",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Documentation",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "qidaye": {
    "added": 14687,
@@ -3092,56 +5670,116 @@
    ],
    "areas": [
     [
-     "Gateway",
-     18
+     "Gateway & Routing",
+     19
     ],
     [
-     "Docs & Examples",
-     7
+     "Inference Runtime",
+     8
     ],
     [
-     "Testing",
-     7
+     "Observability",
+     5
     ]
    ],
    "deleted": 1469,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing",
+     "Prefix Cache"
+    ],
+    "Inference Runtime": [
+     "Engine Integration"
+    ],
+    "Observability": [
+     "Metrics"
+    ]
+   },
    "merged": 19,
    "months": 3,
    "name": "qidaye",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     19
+    ],
+    [
+     "Testing",
+     19
+    ],
+    [
+     "Documentation",
+     9
+    ]
+   ]
   },
   "rainiellm": {
    "added": 26,
    "approvers": [],
    "areas": [
     [
-     "Runtime",
+     "Inference Runtime",
      1
     ]
    ],
    "deleted": 5,
+   "features": {
+    "Inference Runtime": [
+     "Runtime"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "RainieLLM",
    "reviewed": 0,
-   "role": "Runtime Engineer"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "raphaelfakhri": {
    "added": 29,
    "approvers": [],
    "areas": [
     [
-     "Runtime",
+     "Inference Runtime",
+     1
+    ],
+    [
+     "Model Management",
      1
     ]
    ],
    "deleted": 4,
+   "features": {
+    "Inference Runtime": [
+     "Runtime"
+    ],
+    "Model Management": [
+     "Model Adapter"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "RaphaelFakhri",
    "reviewed": 0,
-   "role": "Runtime Engineer"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "rayne-li": {
    "added": 6576,
@@ -3161,40 +5799,82 @@
    ],
    "areas": [
     [
-     "Delivery",
-     12
+     "Gateway & Routing",
+     20
     ],
     [
-     "Gateway",
-     12
-    ],
-    [
-     "KV Cache",
+     "Observability",
      4
+    ],
+    [
+     "Infrastructure",
+     3
     ]
    ],
    "deleted": 659,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ],
+    "Infrastructure": [
+     "Helm"
+    ],
+    "Observability": [
+     "Monitoring",
+     "Metrics"
+    ]
+   },
    "merged": 28,
    "months": 9,
    "name": "rayne-Li",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     19
+    ],
+    [
+     "Testing",
+     16
+    ],
+    [
+     "CI/CD",
+     12
+    ],
+    [
+     "Documentation",
+     10
+    ]
+   ]
   },
   "re1lya": {
    "added": 66,
    "approvers": [],
    "areas": [
     [
-     "Control Plane",
+     "Workload Orchestration",
      1
     ]
    ],
    "deleted": 13,
+   "features": {
+    "Workload Orchestration": [
+     "RayCluster"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "Re1lya",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Service Orchestrator",
+   "types": [
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "rishabhsai": {
    "added": 326,
@@ -3204,13 +5884,33 @@
      1
     ]
    ],
-   "areas": [],
+   "areas": [
+    [
+     "Gateway & Routing",
+     1
+    ]
+   ],
    "deleted": 14,
+   "features": {
+    "Gateway & Routing": [
+     "Prefix Cache"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "rishabhsai",
    "reviewed": 0,
-   "role": "Community Builder"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "rishabhsinha17": {
    "added": 897,
@@ -3226,24 +5926,46 @@
    ],
    "areas": [
     [
-     "Control Plane",
+     "Autoscaling",
      1
     ],
     [
-     "Docs & Examples",
+     "Workload Orchestration",
+     1
+    ]
+   ],
+   "deleted": 57,
+   "features": {
+    "Autoscaling": [
+     "PodAutoscaler"
+    ],
+    "Workload Orchestration": [
+     "StormService"
+    ]
+   },
+   "merged": 1,
+   "months": 1,
+   "name": "rishabhsinha17",
+   "reviewed": 0,
+   "role": "Elasticity Engineer",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Documentation",
+     1
+    ],
+    [
+     "Examples",
      1
     ],
     [
      "Testing",
      1
     ]
-   ],
-   "deleted": 57,
-   "merged": 1,
-   "months": 1,
-   "name": "rishabhsinha17",
-   "reviewed": 0,
-   "role": "Control Plane Architect"
+   ]
   },
   "rleungx": {
    "added": 450,
@@ -3255,16 +5977,32 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      1
     ]
    ],
    "deleted": 379,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "rleungx",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "ro10kie": {
    "added": 1202,
@@ -3276,16 +6014,38 @@
    ],
    "areas": [
     [
+     "Observability",
+     2
+    ],
+    [
      "KV Cache",
      1
     ]
    ],
    "deleted": 28,
+   "features": {
+    "KV Cache": [
+     "KV Events"
+    ],
+    "Observability": [
+     "Metrics"
+    ]
+   },
    "merged": 3,
    "months": 1,
    "name": "ro10kie",
    "reviewed": 0,
-   "role": "Memory Architect"
+   "role": "Observability Engineer",
+   "types": [
+    [
+     "Code",
+     3
+    ],
+    [
+     "Testing",
+     3
+    ]
+   ]
   },
   "roshpr": {
    "added": 255,
@@ -3297,24 +6057,39 @@
    ],
    "areas": [
     [
-     "Control Plane",
-     1
-    ],
-    [
-     "Delivery",
-     1
-    ],
-    [
-     "Docs & Examples",
+     "Workload Orchestration",
      1
     ]
    ],
    "deleted": 5,
+   "features": {
+    "Workload Orchestration": [
+     "StormService"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "roshpr",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Service Orchestrator",
+   "types": [
+    [
+     "CI/CD",
+     1
+    ],
+    [
+     "Code",
+     1
+    ],
+    [
+     "Documentation",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "rupertmaiti2005": {
    "added": 89,
@@ -3330,24 +6105,51 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      3
     ],
     [
-     "Docs & Examples",
+     "Model Management",
      2
     ],
     [
-     "Testing",
-     2
+     "Inference Runtime",
+     1
     ]
    ],
    "deleted": 39,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing",
+     "Prefix Cache"
+    ],
+    "Inference Runtime": [
+     "Engine Integration"
+    ],
+    "Model Management": [
+     "ModelClaim"
+    ]
+   },
    "merged": 7,
    "months": 1,
    "name": "RupertMaiti2005",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Documentation",
+     4
+    ],
+    [
+     "Testing",
+     3
+    ],
+    [
+     "Code",
+     1
+    ]
+   ]
   },
   "sanmuny": {
    "added": 974,
@@ -3359,24 +6161,54 @@
    ],
    "areas": [
     [
-     "Delivery",
-     2
-    ],
-    [
-     "Control Plane",
+     "Gateway & Routing",
      1
     ],
     [
-     "Gateway",
+     "Inference Runtime",
+     1
+    ],
+    [
+     "Model Management",
      1
     ]
    ],
    "deleted": 52,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ],
+    "Inference Runtime": [
+     "Engine Integration"
+    ],
+    "Model Management": [
+     "ModelClaim"
+    ]
+   },
    "merged": 2,
    "months": 2,
    "name": "sanmuny",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "CI/CD",
+     2
+    ],
+    [
+     "Code",
+     2
+    ],
+    [
+     "Documentation",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "sarankumar1325": {
    "added": 12,
@@ -3388,20 +6220,43 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
+     "Autoscaling",
      1
     ],
     [
-     "Runtime",
+     "Batch Inference",
+     1
+    ],
+    [
+     "Developer Platform",
      1
     ]
    ],
    "deleted": 11,
+   "features": {
+    "Autoscaling": [],
+    "Batch Inference": [
+     "Batch Processing"
+    ],
+    "Developer Platform": [
+     "Console"
+    ]
+   },
    "merged": 2,
    "months": 2,
    "name": "sarankumar1325",
    "reviewed": 0,
-   "role": "Runtime Engineer"
+   "role": "Elasticity Engineer",
+   "types": [
+    [
+     "Documentation",
+     2
+    ],
+    [
+     "Examples",
+     1
+    ]
+   ]
   },
   "sarnadabhilash": {
    "added": 2278,
@@ -3413,20 +6268,46 @@
    ],
    "areas": [
     [
-     "Control Plane",
-     2
+     "Developer Platform",
+     1
     ],
     [
-     "Testing",
-     2
+     "Gateway & Routing",
+     1
+    ],
+    [
+     "Model Management",
+     1
     ]
    ],
    "deleted": 76,
+   "features": {
+    "Developer Platform": [
+     "Console"
+    ],
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ],
+    "Model Management": [
+     "Model Adapter"
+    ]
+   },
    "merged": 3,
    "months": 1,
    "name": "SarnadAbhilash",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Developer Tools Builder",
+   "types": [
+    [
+     "Code",
+     3
+    ],
+    [
+     "Testing",
+     3
+    ]
+   ]
   },
   "sarthakb11": {
    "added": 109,
@@ -3438,16 +6319,31 @@
    ],
    "areas": [
     [
-     "Runtime",
+     "Inference Runtime",
      1
     ]
    ],
    "deleted": 2,
+   "features": {
+    "Inference Runtime": [
+     "Runtime"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "SarthakB11",
    "reviewed": 0,
-   "role": "Runtime Engineer"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "sasuke39": {
    "added": 714,
@@ -3459,20 +6355,32 @@
    ],
    "areas": [
     [
-     "Gateway",
-     1
-    ],
-    [
-     "KV Cache",
+     "Gateway & Routing",
      1
     ]
    ],
    "deleted": 41,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Prefix Cache"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "sasuke39",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "saylee21": {
    "added": 4828,
@@ -3484,24 +6392,59 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
-     4
+     "Gateway & Routing",
+     5
     ],
     [
-     "Gateway",
-     4
+     "Inference Runtime",
+     3
     ],
     [
-     "Runtime",
-     4
+     "Batch Inference",
+     2
     ]
    ],
    "deleted": 428,
+   "features": {
+    "Batch Inference": [
+     "Batch Processing"
+    ],
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ],
+    "Inference Runtime": [
+     "Runtime",
+     "Engine Integration"
+    ]
+   },
    "merged": 12,
    "months": 3,
    "name": "saylee21",
    "reviewed": 22,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Testing",
+     12
+    ],
+    [
+     "Code",
+     8
+    ],
+    [
+     "Documentation",
+     4
+    ],
+    [
+     "CI/CD",
+     2
+    ],
+    [
+     "Review",
+     22
+    ]
+   ]
   },
   "scarlet25151": {
    "added": 18842,
@@ -3525,40 +6468,93 @@
    ],
    "areas": [
     [
-     "Runtime",
-     8
+     "Developer Platform",
+     10
     ],
     [
-     "KV Cache",
-     6
+     "Batch Inference",
+     7
     ],
     [
-     "Docs & Examples",
-     4
+     "Gateway & Routing",
+     7
     ]
    ],
    "deleted": 1894,
+   "features": {
+    "Batch Inference": [
+     "Batch Processing"
+    ],
+    "Developer Platform": [
+     "Console"
+    ],
+    "Gateway & Routing": [
+     "Gateway"
+    ]
+   },
    "merged": 29,
    "months": 11,
    "name": "scarlet25151",
    "reviewed": 71,
-   "role": "Runtime Engineer"
+   "role": "Developer Tools Builder",
+   "types": [
+    [
+     "Code",
+     24
+    ],
+    [
+     "Testing",
+     20
+    ],
+    [
+     "Documentation",
+     4
+    ],
+    [
+     "CI/CD",
+     3
+    ],
+    [
+     "Examples",
+     1
+    ],
+    [
+     "Review",
+     71
+    ]
+   ]
   },
   "sceneryback": {
    "added": 7,
    "approvers": [],
    "areas": [
     [
-     "Control Plane",
+     "Workload Orchestration",
      1
     ]
    ],
    "deleted": 1,
+   "features": {
+    "Workload Orchestration": [
+     "RoleSet",
+     "StormService"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "sceneryback",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Service Orchestrator",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "sh0116": {
    "added": 2714,
@@ -3574,24 +6570,44 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      4
     ],
     [
-     "KV Cache",
-     3
-    ],
-    [
-     "Docs & Examples",
+     "Observability",
      2
     ]
    ],
    "deleted": 549,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ],
+    "Observability": [
+     "Metrics",
+     "Monitoring"
+    ]
+   },
    "merged": 4,
    "months": 1,
    "name": "sh0116",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     4
+    ],
+    [
+     "Testing",
+     4
+    ],
+    [
+     "Documentation",
+     3
+    ]
+   ]
   },
   "sh4shv4t": {
    "added": 244,
@@ -3603,16 +6619,38 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
+     2
+    ],
+    [
+     "Model Management",
      2
     ]
    ],
    "deleted": 94,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ],
+    "Model Management": [
+     "ModelClaim"
+    ]
+   },
    "merged": 3,
    "months": 2,
    "name": "sh4shv4t",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     3
+    ],
+    [
+     "Testing",
+     2
+    ]
+   ]
   },
   "shaurya2k06": {
    "added": 1407,
@@ -3624,16 +6662,49 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
+     "Inference Runtime",
+     1
+    ],
+    [
+     "Model Management",
+     1
+    ],
+    [
+     "Observability",
      1
     ]
    ],
    "deleted": 4,
+   "features": {
+    "Inference Runtime": [
+     "Runtime"
+    ],
+    "Model Management": [
+     "ModelClaim"
+    ],
+    "Observability": [
+     "Monitoring"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "Shaurya2k06",
    "reviewed": 0,
-   "role": "Knowledge Builder"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Documentation",
+     1
+    ],
+    [
+     "Examples",
+     1
+    ]
+   ]
   },
   "shivangsharma01": {
    "added": 26,
@@ -3649,32 +6720,60 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
+     "Autoscaling",
      1
     ]
    ],
    "deleted": 5,
+   "features": {
+    "Autoscaling": []
+   },
    "merged": 1,
    "months": 1,
    "name": "shivangsharma01",
    "reviewed": 0,
-   "role": "Knowledge Builder"
+   "role": "Elasticity Engineer",
+   "types": [
+    [
+     "Documentation",
+     1
+    ],
+    [
+     "Examples",
+     1
+    ]
+   ]
   },
   "shuaiyafei": {
    "added": 41,
    "approvers": [],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      1
     ]
    ],
    "deleted": 24,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "shuaiyafei",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "shubham-rasal": {
    "added": 458,
@@ -3690,16 +6789,38 @@
    ],
    "areas": [
     [
-     "Control Plane",
+     "Developer Platform",
+     1
+    ],
+    [
+     "Model Management",
      1
     ]
    ],
    "deleted": 32,
+   "features": {
+    "Developer Platform": [
+     "Console"
+    ],
+    "Model Management": [
+     "ModelClaim"
+    ]
+   },
    "merged": 2,
    "months": 2,
    "name": "Shubham-Rasal",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Developer Tools Builder",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ]
+   ]
   },
   "shubhamojha1": {
    "added": 0,
@@ -3711,36 +6832,67 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      1
     ]
    ],
    "deleted": 0,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Prefix Cache",
+     "Routing"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "shubhamojha1",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "shylin26": {
    "added": 130,
    "approvers": [],
    "areas": [
     [
-     "Control Plane",
+     "Gateway & Routing",
      1
     ],
     [
-     "Gateway",
+     "Workload Orchestration",
      1
     ]
    ],
    "deleted": 6,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ],
+    "Workload Orchestration": [
+     "StormService"
+    ]
+   },
    "merged": 2,
    "months": 1,
    "name": "Shylin26",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ]
+   ]
   },
   "sohom-cs": {
    "added": 2720,
@@ -3753,23 +6905,57 @@
    "areas": [
     [
      "KV Cache",
-     7
+     6
     ],
     [
-     "Docs & Examples",
-     3
+     "Autoscaling",
+     2
     ],
     [
-     "Gateway",
-     1
+     "Gateway & Routing",
+     2
     ]
    ],
    "deleted": 123,
+   "features": {
+    "Autoscaling": [],
+    "Gateway & Routing": [
+     "Gateway",
+     "Prefix Cache",
+     "Routing"
+    ],
+    "KV Cache": [
+     "KV Cache",
+     "KV Events"
+    ]
+   },
    "merged": 7,
    "months": 3,
    "name": "sohom-cs",
    "reviewed": 1,
-   "role": "Memory Architect"
+   "role": "Memory Architect",
+   "types": [
+    [
+     "Code",
+     7
+    ],
+    [
+     "Testing",
+     7
+    ],
+    [
+     "Documentation",
+     3
+    ],
+    [
+     "CI/CD",
+     1
+    ],
+    [
+     "Review",
+     1
+    ]
+   ]
   },
   "spicysharkco": {
    "added": 912,
@@ -3785,40 +6971,87 @@
    ],
    "areas": [
     [
-     "Control Plane",
-     7
-    ],
-    [
-     "Runtime",
+     "Inference Runtime",
      5
     ],
     [
-     "Delivery",
-     2
+     "Gateway & Routing",
+     3
+    ],
+    [
+     "Workload Orchestration",
+     3
     ]
    ],
    "deleted": 90,
+   "features": {
+    "Gateway & Routing": [
+     "Routing",
+     "Gateway"
+    ],
+    "Inference Runtime": [
+     "Runtime",
+     "Engine Integration"
+    ],
+    "Workload Orchestration": [
+     "RayCluster",
+     "PodSet"
+    ]
+   },
    "merged": 13,
    "months": 1,
    "name": "spicysharkco",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Code",
+     13
+    ],
+    [
+     "Testing",
+     13
+    ],
+    [
+     "CI/CD",
+     2
+    ],
+    [
+     "Documentation",
+     1
+    ]
+   ]
   },
   "ssfdgsg": {
    "added": 228,
    "approvers": [],
    "areas": [
     [
-     "Runtime",
+     "Inference Runtime",
      1
     ]
    ],
    "deleted": 15,
+   "features": {
+    "Inference Runtime": [
+     "Runtime"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "ssfdgsg",
    "reviewed": 0,
-   "role": "Runtime Engineer"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "stywzn": {
    "added": 759,
@@ -3834,24 +7067,46 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      5
     ],
     [
-     "Runtime",
-     4
+     "Autoscaling",
+     2
     ],
     [
-     "Control Plane",
+     "Batch Inference",
      2
     ]
    ],
    "deleted": 20,
+   "features": {
+    "Autoscaling": [
+     "PodAutoscaler"
+    ],
+    "Batch Inference": [
+     "Batch Processing"
+    ],
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ]
+   },
    "merged": 13,
    "months": 1,
    "name": "stywzn",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Testing",
+     12
+    ],
+    [
+     "Code",
+     5
+    ]
+   ]
   },
   "suntp": {
    "added": 636,
@@ -3863,7 +7118,37 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
+     "Gateway & Routing",
+     3
+    ],
+    [
+     "Autoscaling",
+     1
+    ],
+    [
+     "KV Cache",
+     1
+    ]
+   ],
+   "deleted": 88,
+   "features": {
+    "Autoscaling": [],
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ],
+    "KV Cache": [
+     "KV Events"
+    ]
+   },
+   "merged": 5,
+   "months": 2,
+   "name": "suntp",
+   "reviewed": 0,
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Documentation",
      3
     ],
     [
@@ -3871,16 +7156,10 @@
      3
     ],
     [
-     "Gateway",
+     "Code",
      1
     ]
-   ],
-   "deleted": 88,
-   "merged": 5,
-   "months": 2,
-   "name": "suntp",
-   "reviewed": 0,
-   "role": "Knowledge Builder"
+   ]
   },
   "suyi32": {
    "added": 3659,
@@ -3900,20 +7179,46 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
+     "Inference Runtime",
      2
     ],
     [
-     "Runtime",
+     "Model Management",
      2
     ]
    ],
    "deleted": 110,
+   "features": {
+    "Inference Runtime": [
+     "Runtime"
+    ],
+    "Model Management": [
+     "Model Adapter"
+    ]
+   },
    "merged": 4,
    "months": 4,
    "name": "Suyi32",
    "reviewed": 0,
-   "role": "Runtime Engineer"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Documentation",
+     4
+    ],
+    [
+     "Code",
+     2
+    ],
+    [
+     "Examples",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ]
+   ]
   },
   "theminjunchoi": {
    "added": 3343,
@@ -3929,24 +7234,59 @@
    ],
    "areas": [
     [
-     "Gateway",
-     9
+     "Gateway & Routing",
+     11
     ],
     [
-     "Docs & Examples",
-     4
+     "Inference Runtime",
+     3
     ],
     [
-     "Control Plane",
+     "Observability",
      2
     ]
    ],
    "deleted": 302,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing",
+     "Prefix Cache"
+    ],
+    "Inference Runtime": [
+     "Engine Integration"
+    ],
+    "Observability": [
+     "Metrics"
+    ]
+   },
    "merged": 12,
    "months": 2,
    "name": "theminjunchoi",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     12
+    ],
+    [
+     "Testing",
+     12
+    ],
+    [
+     "Documentation",
+     4
+    ],
+    [
+     "Examples",
+     3
+    ],
+    [
+     "CI/CD",
+     1
+    ]
+   ]
   },
   "thundercloud12": {
    "added": 2120,
@@ -3958,16 +7298,28 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      1
     ]
    ],
    "deleted": 2003,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "Thundercloud12",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "tmchow": {
    "added": 27,
@@ -3983,20 +7335,34 @@
    ],
    "areas": [
     [
-     "Control Plane",
+     "Gateway & Routing",
      2
     ],
     [
-     "Gateway",
-     2
+     "Model Management",
+     1
     ]
    ],
    "deleted": 11,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ],
+    "Model Management": [
+     "Model Adapter"
+    ]
+   },
    "merged": 3,
    "months": 1,
    "name": "tmchow",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     3
+    ]
+   ]
   },
   "tokiospeed": {
    "added": 6,
@@ -4008,16 +7374,27 @@
    ],
    "areas": [
     [
-     "Runtime",
+     "Inference Runtime",
      1
     ]
    ],
    "deleted": 6,
+   "features": {
+    "Inference Runtime": [
+     "Runtime"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "tokiospeed",
    "reviewed": 0,
-   "role": "Runtime Engineer"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Documentation",
+     1
+    ]
+   ]
   },
   "tomhol": {
    "added": 168,
@@ -4029,43 +7406,93 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      1
     ]
    ],
    "deleted": 137,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "tomhol",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "tomsen02": {
    "added": 235,
    "approvers": [],
-   "areas": [],
+   "areas": [
+    [
+     "Developer Platform",
+     1
+    ]
+   ],
    "deleted": 10,
+   "features": {
+    "Developer Platform": [
+     "CLI"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "tomsen02",
    "reviewed": 0,
-   "role": "Community Builder"
+   "role": "Developer Tools Builder",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Documentation",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "trukhinyuri": {
    "added": 220,
    "approvers": [],
    "areas": [
     [
-     "KV Cache",
+     "Model Management",
      1
     ]
    ],
    "deleted": 0,
+   "features": {
+    "Model Management": [
+     "Model Adapter"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "trukhinyuri",
    "reviewed": 0,
-   "role": "Memory Architect"
+   "role": "Control Plane Architect",
+   "types": [
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "v-3604": {
    "added": 916,
@@ -4085,24 +7512,56 @@
    ],
    "areas": [
     [
-     "Runtime",
+     "Batch Inference",
      2
     ],
     [
-     "Control Plane",
+     "Autoscaling",
      1
     ],
     [
-     "Delivery",
+     "Observability",
      1
     ]
    ],
    "deleted": 59,
+   "features": {
+    "Autoscaling": [],
+    "Batch Inference": [
+     "Batch Processing",
+     "Batch API"
+    ],
+    "Observability": [
+     "Metrics"
+    ]
+   },
    "merged": 4,
    "months": 3,
    "name": "V-3604",
    "reviewed": 0,
-   "role": "Runtime Engineer"
+   "role": "Batch Engineer",
+   "types": [
+    [
+     "Code",
+     4
+    ],
+    [
+     "Testing",
+     4
+    ],
+    [
+     "CI/CD",
+     1
+    ],
+    [
+     "Documentation",
+     1
+    ],
+    [
+     "Examples",
+     1
+    ]
+   ]
   },
   "varungup90": {
    "added": 139791,
@@ -4130,24 +7589,67 @@
    ],
    "areas": [
     [
-     "Gateway",
-     88
+     "Gateway & Routing",
+     110
     ],
     [
-     "Docs & Examples",
-     44
-    ],
-    [
-     "Testing",
+     "Inference Runtime",
      30
+    ],
+    [
+     "Observability",
+     24
     ]
    ],
    "deleted": 60266,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing",
+     "Prefix Cache"
+    ],
+    "Inference Runtime": [
+     "Engine Integration",
+     "Model Download",
+     "Runtime"
+    ],
+    "Observability": [
+     "Metrics",
+     "Monitoring",
+     "Tracing"
+    ]
+   },
    "merged": 140,
    "months": 12,
    "name": "varungup90",
    "reviewed": 645,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     107
+    ],
+    [
+     "Testing",
+     100
+    ],
+    [
+     "Documentation",
+     49
+    ],
+    [
+     "CI/CD",
+     34
+    ],
+    [
+     "Examples",
+     20
+    ],
+    [
+     "Review",
+     645
+    ]
+   ]
   },
   "vatsalyatandon": {
    "added": 2014,
@@ -4163,24 +7665,47 @@
    ],
    "areas": [
     [
-     "Gateway",
-     5
+     "Gateway & Routing",
+     7
     ],
     [
-     "Docs & Examples",
-     3
-    ],
-    [
-     "KV Cache",
+     "Observability",
      3
     ]
    ],
    "deleted": 252,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ],
+    "Observability": [
+     "Metrics"
+    ]
+   },
    "merged": 9,
    "months": 2,
    "name": "vatsalyatandon",
    "reviewed": 7,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     8
+    ],
+    [
+     "Testing",
+     8
+    ],
+    [
+     "Documentation",
+     4
+    ],
+    [
+     "Review",
+     7
+    ]
+   ]
   },
   "vidit-lab": {
    "added": 451,
@@ -4196,24 +7721,50 @@
    ],
    "areas": [
     [
-     "Delivery",
+     "Batch Inference",
      1
     ],
     [
-     "Gateway",
+     "Gateway & Routing",
      1
     ],
     [
-     "Runtime",
+     "Infrastructure",
      1
     ]
    ],
    "deleted": 37,
+   "features": {
+    "Batch Inference": [
+     "Batch Processing"
+    ],
+    "Gateway & Routing": [
+     "Gateway"
+    ],
+    "Infrastructure": [
+     "Deployment",
+     "Helm"
+    ]
+   },
    "merged": 3,
    "months": 1,
    "name": "Vidit-lab",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Batch Engineer",
+   "types": [
+    [
+     "Testing",
+     3
+    ],
+    [
+     "Code",
+     2
+    ],
+    [
+     "CI/CD",
+     1
+    ]
+   ]
   },
   "vie-serendipity": {
    "added": 73,
@@ -4225,16 +7776,31 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      1
     ]
    ],
    "deleted": 6,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "vie-serendipity",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "weichenxu923": {
    "added": 492,
@@ -4246,20 +7812,31 @@
    ],
    "areas": [
     [
-     "Control Plane",
+     "KV Cache",
+     1
+    ]
+   ],
+   "deleted": 16,
+   "features": {
+    "KV Cache": [
+     "KV Cache"
+    ]
+   },
+   "merged": 1,
+   "months": 1,
+   "name": "weichenxu923",
+   "reviewed": 0,
+   "role": "Memory Architect",
+   "types": [
+    [
+     "Code",
      1
     ],
     [
      "Testing",
      1
     ]
-   ],
-   "deleted": 16,
-   "merged": 1,
-   "months": 1,
-   "name": "weichenxu923",
-   "reviewed": 0,
-   "role": "Control Plane Architect"
+   ]
   },
   "wguo7": {
    "added": 1291,
@@ -4275,24 +7852,46 @@
    ],
    "areas": [
     [
-     "Runtime",
-     7
+     "Inference Runtime",
+     5
     ],
     [
-     "Control Plane",
-     1
+     "KV Cache",
+     4
     ],
     [
-     "Gateway",
-     1
+     "Batch Inference",
+     2
     ]
    ],
    "deleted": 74,
+   "features": {
+    "Batch Inference": [
+     "Batch Processing"
+    ],
+    "Inference Runtime": [
+     "Runtime",
+     "Model Download"
+    ],
+    "KV Cache": [
+     "KV Cache"
+    ]
+   },
    "merged": 13,
    "months": 2,
    "name": "wguo7",
    "reviewed": 0,
-   "role": "Runtime Engineer"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Code",
+     13
+    ],
+    [
+     "Testing",
+     12
+    ]
+   ]
   },
   "whalepark": {
    "added": 14416,
@@ -4306,13 +7905,54 @@
      1
     ]
    ],
-   "areas": [],
+   "areas": [
+    [
+     "Inference Runtime",
+     3
+    ],
+    [
+     "Gateway & Routing",
+     2
+    ],
+    [
+     "Observability",
+     1
+    ]
+   ],
    "deleted": 1405,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ],
+    "Inference Runtime": [
+     "Engine Integration"
+    ],
+    "Observability": []
+   },
    "merged": 4,
    "months": 3,
    "name": "whalepark",
    "reviewed": 2,
-   "role": "Community Builder"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Code",
+     4
+    ],
+    [
+     "Documentation",
+     3
+    ],
+    [
+     "Testing",
+     3
+    ],
+    [
+     "Review",
+     2
+    ]
+   ]
   },
   "wieghx": {
    "added": 411,
@@ -4324,32 +7964,77 @@
    ],
    "areas": [
     [
-     "Control Plane",
+     "Autoscaling",
      1
     ]
    ],
    "deleted": 18,
+   "features": {
+    "Autoscaling": [
+     "PodAutoscaler"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "wieghx",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Elasticity Engineer",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "wuyan-zs": {
    "added": 746,
    "approvers": [],
    "areas": [
     [
+     "Gateway & Routing",
+     1
+    ],
+    [
+     "Inference Runtime",
+     1
+    ],
+    [
      "KV Cache",
      1
     ]
    ],
    "deleted": 73,
+   "features": {
+    "Gateway & Routing": [
+     "Prefix Cache"
+    ],
+    "Inference Runtime": [
+     "Engine Integration"
+    ],
+    "KV Cache": [
+     "KV Cache",
+     "KV Events"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "wuyan-zs",
    "reviewed": 0,
-   "role": "Memory Architect"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "xiaoyu-xyz": {
    "added": 427,
@@ -4361,20 +8046,29 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
-     2
-    ],
-    [
-     "Runtime",
+     "Autoscaling",
      1
     ]
    ],
    "deleted": 21,
+   "features": {
+    "Autoscaling": []
+   },
    "merged": 3,
    "months": 1,
    "name": "xiaoyu-xyz",
    "reviewed": 0,
-   "role": "Runtime Engineer"
+   "role": "Elasticity Engineer",
+   "types": [
+    [
+     "Documentation",
+     2
+    ],
+    [
+     "Code",
+     1
+    ]
+   ]
   },
   "xiedeyantu": {
    "added": 143,
@@ -4390,16 +8084,36 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      2
     ]
    ],
    "deleted": 104,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Prefix Cache"
+    ]
+   },
    "merged": 2,
    "months": 1,
    "name": "xiedeyantu",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Documentation",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "xieus": {
    "added": 75,
@@ -4411,27 +8125,61 @@
    ],
    "areas": [
     [
-     "Runtime",
+     "Inference Runtime",
+     1
+    ],
+    [
+     "KV Cache",
      1
     ]
    ],
    "deleted": 9,
+   "features": {
+    "Inference Runtime": [
+     "Model Download",
+     "Runtime"
+    ],
+    "KV Cache": [
+     "KV Cache"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "xieus",
    "reviewed": 0,
-   "role": "Runtime Engineer"
+   "role": "Runtime Engineer",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "xvchris": {
    "added": 38,
    "approvers": [],
    "areas": [],
    "deleted": 12,
+   "features": {},
    "merged": 1,
    "months": 1,
    "name": "xvchris",
    "reviewed": 0,
-   "role": "Community Builder"
+   "role": "Community Builder",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "yahavb": {
    "added": 1217,
@@ -4447,24 +8195,47 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
-     2
-    ],
-    [
-     "Gateway",
+     "Gateway & Routing",
      1
     ],
     [
-     "KV Cache",
+     "Infrastructure",
      1
     ]
    ],
    "deleted": 159,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ],
+    "Infrastructure": [
+     "Deployment"
+    ]
+   },
    "merged": 2,
    "months": 2,
    "name": "yahavb",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Documentation",
+     2
+    ],
+    [
+     "Examples",
+     2
+    ],
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "yang1032": {
    "added": 2634,
@@ -4480,24 +8251,43 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      7
     ],
     [
-     "Docs & Examples",
-     3
-    ],
-    [
-     "Testing",
-     2
+     "Inference Runtime",
+     1
     ]
    ],
    "deleted": 205,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ],
+    "Inference Runtime": [
+     "Engine Integration"
+    ]
+   },
    "merged": 7,
    "months": 4,
    "name": "Yang1032",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     7
+    ],
+    [
+     "Testing",
+     7
+    ],
+    [
+     "Documentation",
+     3
+    ]
+   ]
   },
   "yaojiejia": {
    "added": 2939,
@@ -4513,24 +8303,61 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
-     4
-    ],
-    [
-     "Control Plane",
+     "Autoscaling",
      3
     ],
     [
-     "Delivery",
-     3
+     "Inference Runtime",
+     2
+    ],
+    [
+     "KV Cache",
+     2
     ]
    ],
    "deleted": 213,
+   "features": {
+    "Autoscaling": [
+     "KPA",
+     "PodAutoscaler",
+     "Scaling Metrics"
+    ],
+    "Inference Runtime": [
+     "Runtime",
+     "Engine Integration"
+    ],
+    "KV Cache": [
+     "Cache Offloading",
+     "KV Cache"
+    ]
+   },
    "merged": 5,
    "months": 2,
    "name": "yaojiejia",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Elasticity Engineer",
+   "types": [
+    [
+     "CI/CD",
+     3
+    ],
+    [
+     "Code",
+     3
+    ],
+    [
+     "Documentation",
+     3
+    ],
+    [
+     "Testing",
+     3
+    ],
+    [
+     "Examples",
+     2
+    ]
+   ]
   },
   "yaokaiy": {
    "added": 464,
@@ -4542,24 +8369,43 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
+     "Gateway & Routing",
      3
     ],
     [
-     "Gateway",
-     3
-    ],
-    [
-     "Testing",
+     "Infrastructure",
      1
     ]
    ],
    "deleted": 101,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ],
+    "Infrastructure": [
+     "CI/CD"
+    ]
+   },
    "merged": 4,
    "months": 1,
    "name": "yaokaiy",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     4
+    ],
+    [
+     "Documentation",
+     3
+    ],
+    [
+     "Testing",
+     3
+    ]
+   ]
   },
   "yasas-sri": {
    "added": 3027,
@@ -4571,20 +8417,43 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      2
     ],
     [
-     "Docs & Examples",
+     "Observability",
      1
     ]
    ],
    "deleted": 2743,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ],
+    "Observability": [
+     "Tracing"
+    ]
+   },
    "merged": 2,
    "months": 1,
    "name": "Yasas-Sri",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ],
+    [
+     "Documentation",
+     1
+    ]
+   ]
   },
   "yigitcan-ozturk": {
    "added": 299,
@@ -4600,16 +8469,34 @@
    ],
    "areas": [
     [
-     "Testing",
-     2
+     "KV Cache",
+     1
+    ],
+    [
+     "Workload Orchestration",
+     1
     ]
    ],
    "deleted": 2,
+   "features": {
+    "KV Cache": [
+     "KV Cache"
+    ],
+    "Workload Orchestration": [
+     "RayCluster"
+    ]
+   },
    "merged": 2,
    "months": 1,
    "name": "yigitcan-ozturk",
    "reviewed": 0,
-   "role": "Quality Guardian"
+   "role": "Memory Architect",
+   "types": [
+    [
+     "Testing",
+     2
+    ]
+   ]
   },
   "yisususu": {
    "added": 40,
@@ -4625,11 +8512,22 @@
    ],
    "areas": [],
    "deleted": 1,
+   "features": {},
    "merged": 1,
    "months": 1,
    "name": "yisususu",
    "reviewed": 0,
-   "role": "Community Builder"
+   "role": "Community Builder",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "young-1231": {
    "added": 50,
@@ -4639,13 +8537,33 @@
      1
     ]
    ],
-   "areas": [],
+   "areas": [
+    [
+     "Gateway & Routing",
+     1
+    ]
+   ],
    "deleted": 5,
+   "features": {
+    "Gateway & Routing": [
+     "Prefix Cache"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "Young-1231",
    "reviewed": 0,
-   "role": "Community Builder"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "yujun-qian6": {
    "added": 570,
@@ -4657,20 +8575,54 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
-     1
+     "Gateway & Routing",
+     3
     ],
     [
-     "Gateway",
+     "Developer Platform",
+     2
+    ],
+    [
+     "Inference Runtime",
      1
     ]
    ],
    "deleted": 131,
+   "features": {
+    "Developer Platform": [
+     "Chat"
+    ],
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ],
+    "Inference Runtime": [
+     "Engine Integration"
+    ]
+   },
    "merged": 4,
    "months": 2,
    "name": "Yujun-Qian6",
    "reviewed": 1,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     3
+    ],
+    [
+     "CI/CD",
+     1
+    ],
+    [
+     "Examples",
+     1
+    ],
+    [
+     "Review",
+     1
+    ]
+   ]
   },
   "yumestk": {
    "added": 140,
@@ -4686,20 +8638,47 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
-     2
+     "Autoscaling",
+     1
     ],
     [
-     "Control Plane",
+     "Community",
+     1
+    ],
+    [
+     "Observability",
      1
     ]
    ],
    "deleted": 27,
+   "features": {
+    "Autoscaling": [
+     "PodAutoscaler"
+    ],
+    "Community": [],
+    "Observability": [
+     "Metrics"
+    ]
+   },
    "merged": 2,
    "months": 1,
    "name": "yumestk",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Elasticity Engineer",
+   "types": [
+    [
+     "Documentation",
+     2
+    ],
+    [
+     "Code",
+     1
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "zedongh": {
    "added": 221,
@@ -4719,16 +8698,32 @@
    ],
    "areas": [
     [
-     "Control Plane",
+     "Workload Orchestration",
      4
     ]
    ],
    "deleted": 66,
+   "features": {
+    "Workload Orchestration": [
+     "RoleSet",
+     "PodSet"
+    ]
+   },
    "merged": 4,
    "months": 2,
    "name": "zedongh",
    "reviewed": 0,
-   "role": "Control Plane Architect"
+   "role": "Service Orchestrator",
+   "types": [
+    [
+     "Code",
+     4
+    ],
+    [
+     "Testing",
+     2
+    ]
+   ]
   },
   "zeyu-zeyu": {
    "added": 30048,
@@ -4752,24 +8747,62 @@
    ],
    "areas": [
     [
-     "Docs & Examples",
-     22
+     "Model Management",
+     28
     ],
     [
-     "Control Plane",
-     21
-    ],
-    [
-     "Testing",
+     "Inference Runtime",
      12
+    ],
+    [
+     "Gateway & Routing",
+     5
     ]
    ],
    "deleted": 5221,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ],
+    "Inference Runtime": [
+     "Runtime"
+    ],
+    "Model Management": [
+     "ModelClaim",
+     "ModelWarmup"
+    ]
+   },
    "merged": 28,
    "months": 4,
    "name": "Zeyu-ZEYU",
    "reviewed": 9,
-   "role": "Control Plane Architect"
+   "role": "Control Plane Architect",
+   "types": [
+    [
+     "Code",
+     24
+    ],
+    [
+     "Testing",
+     24
+    ],
+    [
+     "Documentation",
+     22
+    ],
+    [
+     "CI/CD",
+     8
+    ],
+    [
+     "Examples",
+     4
+    ],
+    [
+     "Review",
+     9
+    ]
+   ]
   },
   "zhangjyr": {
    "added": 48462,
@@ -4793,20 +8826,60 @@
    ],
    "areas": [
     [
-     "Runtime",
-     31
+     "Batch Inference",
+     26
     ],
     [
-     "Docs & Examples",
-     1
+     "Inference Runtime",
+     15
+    ],
+    [
+     "Observability",
+     3
     ]
    ],
    "deleted": 7859,
+   "features": {
+    "Batch Inference": [
+     "Batch Processing",
+     "Batch API"
+    ],
+    "Inference Runtime": [
+     "Runtime",
+     "Model Download"
+    ],
+    "Observability": [
+     "Metrics",
+     "Monitoring"
+    ]
+   },
    "merged": 31,
    "months": 8,
    "name": "zhangjyr",
    "reviewed": 30,
-   "role": "Runtime Engineer"
+   "role": "Batch Engineer",
+   "types": [
+    [
+     "Code",
+     31
+    ],
+    [
+     "Testing",
+     30
+    ],
+    [
+     "Documentation",
+     5
+    ],
+    [
+     "Examples",
+     1
+    ],
+    [
+     "Review",
+     30
+    ]
+   ]
   },
   "zhutong196": {
    "added": 72,
@@ -4818,27 +8891,49 @@
    ],
    "areas": [
     [
-     "Gateway",
+     "Gateway & Routing",
      2
     ]
    ],
    "deleted": 4,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway"
+    ]
+   },
    "merged": 2,
    "months": 2,
    "name": "zhutong196",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "zhuyanhuazhuyanhua": {
    "added": 0,
    "approvers": [],
    "areas": [],
    "deleted": 0,
+   "features": {},
    "merged": 0,
    "months": 1,
    "name": "zhuyanhuazhuyanhua",
    "reviewed": 1,
-   "role": "Code Guardian"
+   "role": "Code Guardian",
+   "types": [
+    [
+     "Review",
+     1
+    ]
+   ]
   },
   "zilinfg": {
    "added": 45,
@@ -4848,13 +8943,29 @@
      1
     ]
    ],
-   "areas": [],
+   "areas": [
+    [
+     "KV Cache",
+     1
+    ]
+   ],
    "deleted": 22,
+   "features": {
+    "KV Cache": [
+     "KV Cache"
+    ]
+   },
    "merged": 1,
    "months": 1,
    "name": "zilinfg",
    "reviewed": 0,
-   "role": "Community Builder"
+   "role": "Memory Architect",
+   "types": [
+    [
+     "Testing",
+     1
+    ]
+   ]
   },
   "zlg-codes": {
    "added": 271,
@@ -4866,44 +8977,67 @@
    ],
    "areas": [
     [
-     "Gateway",
-     1
-    ],
-    [
-     "KV Cache",
+     "Gateway & Routing",
      1
     ]
    ],
    "deleted": 36,
+   "features": {
+    "Gateway & Routing": [
+     "Gateway",
+     "Routing"
+    ]
+   },
    "merged": 2,
    "months": 1,
    "name": "zlg-codes",
    "reviewed": 0,
-   "role": "Traffic Maestro"
+   "role": "Traffic Maestro",
+   "types": [
+    [
+     "Code",
+     2
+    ],
+    [
+     "Testing",
+     2
+    ]
+   ]
   },
   "zupengwang": {
    "added": 878,
    "approvers": [],
    "areas": [
     [
-     "Control Plane",
+     "Workload Orchestration",
+     1
+    ]
+   ],
+   "deleted": 16,
+   "features": {
+    "Workload Orchestration": [
+     "StormService"
+    ]
+   },
+   "merged": 1,
+   "months": 1,
+   "name": "zupengwang",
+   "reviewed": 0,
+   "role": "Service Orchestrator",
+   "types": [
+    [
+     "CI/CD",
      1
     ],
     [
-     "Delivery",
+     "Code",
      1
     ],
     [
      "Testing",
      1
     ]
-   ],
-   "deleted": 16,
-   "merged": 1,
-   "months": 1,
-   "name": "zupengwang",
-   "reviewed": 0,
-   "role": "Control Plane Architect"
+   ]
   }
  },
  "year": "2026"

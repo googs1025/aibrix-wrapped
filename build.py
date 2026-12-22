@@ -5,21 +5,7 @@ from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
-AREAS = {
-    'Control Plane': ('api/', 'pkg/controller/', 'pkg/webhook/'),
-    'Gateway': ('pkg/plugins/', 'pkg/gateway/', 'cmd/plugins/'),
-    'KV Cache': ('pkg/cache/', 'pkg/kvevent/', 'aibrix_kvcache/'),
-    'Runtime': ('python/aibrix/',),
-    'Docs & Examples': ('docs/', 'samples/'),
-    'Testing': ('test/',),
-    'Delivery': ('.github/workflows/', 'dist/', 'config/'),
-}
-TITLES = {
-    'Control Plane': 'Control Plane Architect', 'Gateway': 'Traffic Maestro',
-    'KV Cache': 'Memory Architect', 'Runtime': 'Runtime Engineer',
-    'Docs & Examples': 'Knowledge Builder', 'Testing': 'Quality Guardian',
-    'Delivery': 'Release Builder',
-}
+from components import TITLES, classify
 
 
 def login(actor):
@@ -32,7 +18,7 @@ def login(actor):
 def aggregate(prs, year):
     def profile():
         return dict(merged=0, reviewed=set(), months=set(), added=0, deleted=0,
-                    approvers=Counter(), areas=Counter())
+                    approvers=Counter(), areas=Counter(), features=defaultdict(Counter), types=Counter())
 
     people = defaultdict(profile)
     for pr in prs:
@@ -60,9 +46,12 @@ def aggregate(prs, year):
         files = pr['files']
         if not files or len(files['nodes']) != files['totalCount']:
             raise ValueError(f"Incomplete files for PR {pr['number']}")
-        for area, prefixes in AREAS.items():
-            if any(f['path'].startswith(prefixes) for f in files['nodes']):
-                person['areas'][area] += 1
+        matches, formats = classify(pr)
+        person['areas'].update({area for area, _ in matches})
+        person['types'].update(formats)
+        for area, feature in matches:
+            if feature:
+                person['features'][area][feature] += 1
 
     def top(counts, limit):
         return sorted(counts.items(), key=lambda kv: (-kv[1], kv[0].lower()))[:limit]
@@ -73,15 +62,14 @@ def aggregate(prs, year):
         row['reviewed'] = len(row['reviewed'])
         row['approvers'] = top(row['approvers'], 5)
         row['areas'] = top(row['areas'], 3)
+        row['features'] = {area: [feature for feature, _ in top(row['features'][area], 3)]
+                           for area, _ in row['areas']}
+        row['types'] = top(row['types'], len(row['types']))
+        if row['reviewed']:
+            row['types'].append(('Review', row['reviewed']))
         role = 'Community Builder' if row['merged'] else 'Code Guardian'
         if row['areas']:
-            primary, count = row['areas'][0]
-            # Prefer engineering work when it appears in at least half as many PRs.
-            for area, n in row['areas']:
-                if area in ('Control Plane', 'Gateway', 'KV Cache', 'Runtime') and n * 2 >= count:
-                    primary = area
-                    break
-            role = TITLES[primary]
+            role = TITLES[row['areas'][0][0]]
         row.update(name=name, role=role)
         result[name.lower()] = row
     return result

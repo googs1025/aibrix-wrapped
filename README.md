@@ -35,7 +35,9 @@ Only publish the site directory. Raw responses stay in the ignored .cache direct
 - Merged PRs count by merge date. Additions and deletions sum GitHub's per-PR diff totals including docs, generated files and tests.
 - Reviews count distinct PRs by other authors with a submitted review during the year, including comment reviews. Ordinary issue comments do not count. An active month contains at least one merge or submitted review.
 - Up to five approvers appear by distinct merged PRs with a recorded approval by merge time. Multiple people may approve one PR. GitHub may later dismiss or remove reviews.
-- Up to three components appear by distinct merged PRs touching their paths. See AREAS in build.py for mappings. Multiple components may count one PR. Roles are informal. Among the top three, an engineering area with at least half the leading count takes priority. Review-only contributors receive Code Guardian.
+- Top Components ranks up to three functional areas by distinct merged PRs. Each PR counts once per area, even when both a guide and tests mention the feature. Up to three subfeatures appear per area. Ties sort alphabetically. The leading area gives the informal title.
+- [Feature rules](components.py) recognize named components across implementation, documentation, samples, tests and workflows. Generated client and CRD paths are skipped. PR titles and area labels help with generic paths. For otherwise unmatched documentation and samples, the collector checks added headings and YAML resource kinds when GitHub supplies a patch. Shared infrastructure and community paths are fallbacks. Unmatched changes still count toward totals. File names are evidence of a topic, not a measure of effort or ownership.
+- Contribution Types lists the formats touched by merged PRs plus Review for submitted reviews of other authors' work. Review-only contributors receive Code Guardian.
 - Data reflects public records available at collection time. Names, approvals and totals may change. Report discrepancies in this repository with a public PR link and year.
 
 ## Smoke test

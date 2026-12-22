@@ -5,8 +5,10 @@ import sys
 import time
 from pathlib import Path
 
+from components import classify, patch_topics
+
 CACHE = Path('.cache')
-FIELDS = """number updatedAt author { login __typename } mergedAt additions deletions
+FIELDS = """number title labels(first:100){nodes{name}} updatedAt author { login __typename } mergedAt additions deletions
  files(first:100){totalCount nodes{path} pageInfo{hasNextPage endCursor}}
  reviews(first:100){nodes{state submittedAt author{login __typename}} pageInfo{hasNextPage endCursor}}"""
 REPO = 'repository(owner:"vllm-project",name:"aibrix")'
@@ -31,6 +33,21 @@ def complete(pr, key, fields):
                      (pr['number'],key,after(page),fields))['pullRequest'][key]
         pr[key]['nodes'].extend(page['nodes'])
 
+def supplement(pr):
+    hits, formats = classify(pr)
+    if hits or not formats.intersection({'Documentation', 'Examples'}):
+        return
+    endpoint = f"repos/vllm-project/aibrix/pulls/{pr['number']}/files?per_page=100"
+    try:
+        result = subprocess.run(['gh', 'api', '--paginate', '--slurp', endpoint],
+                                capture_output=True, text=True, timeout=90, check=True)
+    except (subprocess.CalledProcessError, subprocess.TimeoutExpired):
+        print(f"Optional patch unavailable for #{pr['number']}", file=sys.stderr)
+        return
+    pr['topics'] = [topic for page in json.loads(result.stdout) for file in page
+                    for topic in patch_topics(file['filename'], file.get('patch') or '')]
+
+
 def collect(year):
     CACHE.mkdir(exist_ok=True)
     cursor = ''
@@ -44,6 +61,7 @@ def collect(year):
             complete(pr,'reviews','state submittedAt author{login __typename}')
             if (pr['mergedAt'] or '')[:4] == year:
                 complete(pr,'files','path')
+                supplement(pr)
             prs[pr['number']] = pr
         print(len(prs), page['nodes'][-1]['updatedAt'], flush=True)
         if not page['pageInfo']['hasNextPage'] or page['nodes'][-1]['updatedAt'][:4] < year:

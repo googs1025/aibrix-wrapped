@@ -112,7 +112,9 @@ async function drawCard(canvas, row, snapshot) {
     "right",
     "monospace",
   );
-  heading("AIBRIX COMMUNITY", 200);
+
+  ctx.save();
+  ctx.translate(0, -72);
   const handle = "@" + row.name;
   ctx.font = "700 80px Arial";
   const width = Math.min(ctx.measureText(handle).width, 790);
@@ -132,12 +134,14 @@ async function drawCard(canvas, row, snapshot) {
     if (i) rule(452, x - 155, x - 155, 571);
   });
   rule(598);
+  ctx.translate(0, -20);
   rule(630, 540, 540, 758);
   text("+" + fmt(row.added), 307, 683, 65, "#65e8b1", 700, 435);
   text("−" + fmt(row.deleted), 773, 683, 65, "#ff8996", 700, 435);
   text("Lines added", 307, 741, 28, muted);
   text("Lines deleted", 773, 741, 28, muted);
   rule(793);
+  ctx.translate(0, -18);
   heading("MY PR APPROVERS", 851);
   if (!approvers.length)
     text("No recorded approvals for merged PRs", 540, 961, 30, muted);
@@ -151,19 +155,50 @@ async function drawCard(canvas, row, snapshot) {
     text("@" + name, x, 1020, 23, white, 500, step - 12);
     text(fmt(n) + (n === 1 ? " PR" : " PRs"), x, 1053, 21, blue);
   });
-  heading("TOP COMPONENTS", 1125);
+  ctx.restore();
+  rule(969);
+  heading("TOP COMPONENTS", 1006);
   if (!row.areas.length)
-    text("No mapped changes in merged PRs", 540, 1195, 28, muted);
+    text(
+      row.merged
+        ? "No feature match for these paths"
+        : "Review contributions only",
+      540,
+      1102,
+      26,
+      muted,
+    );
   row.areas.forEach(([area, n], i) => {
-    const x = 540 + (i - (row.areas.length - 1) / 2) * 320;
-    text(area, x, 1176, 28, white, 600, 310);
-    text(fmt(n) + (n === 1 ? " PR" : " PRs"), x, 1214, 22, blue);
+    const y = 1054 + i * 55;
+    text(area, 74, y, 25, white, 600, 300, "left");
+    const features = row.features[area].filter((name) => name !== area);
+    text(features.join(" · "), 395, y, 22, muted, 480, 467, "left");
+    text(
+      fmt(n) + (n === 1 ? " PR" : " PRs"),
+      1006,
+      y,
+      23,
+      blue,
+      500,
+      125,
+      "right",
+    );
   });
-  rule(1263);
+  heading("CONTRIBUTION TYPES", 1219);
+  text(
+    row.types.map(([kind]) => kind).join("   ·   ") || "Community",
+    540,
+    1261,
+    24,
+    white,
+    500,
+    920,
+  );
+  rule(1291);
   text(
     "Through " + snapshot.date,
     74,
-    1309,
+    1321,
     22,
     muted,
     400,
@@ -171,5 +206,5 @@ async function drawCard(canvas, row, snapshot) {
     "left",
     "monospace",
   );
-  text("#AIBrixWrapped", 1006, 1309, 22, blue, 400, 430, "right", "monospace");
+  text("#AIBrixWrapped", 1006, 1321, 22, blue, 400, 430, "right", "monospace");
 }
