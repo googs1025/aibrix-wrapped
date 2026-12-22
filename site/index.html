@@ -5,72 +5,40 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>AIBrix Wrapped · Community yearbook</title>
     <link rel="icon" href="./brand.jpg" />
-    <link rel="stylesheet" href="./style.css?v=2" />
+    <link rel="stylesheet" href="./style.css?v=3" />
     <script defer src="./card.js"></script>
-    <script defer src="./app.js?v=2"></script>
+    <script defer src="./app.js?v=3"></script>
   </head>
   <body>
     <header>
-      <div><img src="./brand.jpg" alt="" />AIBrix <span>Wrapped</span></div>
-      <a href="https://github.com/googs1025/aibrix-wrapped">View source ↗</a>
+      <b><img src="./brand.jpg" alt="" />AIBrix</b
+      ><a href="https://github.com/vllm-project/aibrix"
+        >vllm-project / aibrix ↗</a
+      >
     </header>
     <main>
-      <section>
-        <p class="label">COMMUNITY YEARBOOK</p>
-        <h1>Your year <br />in <em>AIBrix.</em></h1>
-        <p>
-          See what you built, who approved your pull requests and how you helped
-          others ship.
-        </p>
-        <form>
-          <label for="user">GitHub username</label>
-          <div class="fields">
-            <div class="handle">
-              @<input
-                id="user"
-                list="names"
-                required
-                placeholder="username"
-                maxlength="40"
-                autocomplete="off"
-                spellcheck="false"
-                autocapitalize="none"
-              />
-            </div>
-            <select id="year" aria-label="Year">
-              <option>2026</option>
-              <option>2025</option>
-            </select>
-          </div>
-          <datalist id="names"></datalist>
-          <button id="generate">Generate my card →</button>
-        </form>
-        <p id="notice" role="status"></p>
-        <details>
-          <summary>How we count contributions</summary>
-          <p>
-            Public activity in
-            <a href="https://github.com/vllm-project/aibrix"
-              >vllm-project/aibrix</a
-            >, by UTC year. Merged PRs count by merge date. Line totals include
-            documentation, tests and generated files.
-          </p>
-          <p>
-            Reviews count distinct PRs by others with a submitted review,
-            including comment reviews. Active months include merges and reviews.
-            Approvers are ranked by distinct merged PRs with an approval by
-            merge time.
-          </p>
-          <p>
-            Components use changed paths. A PR can touch multiple areas. Titles
-            are playful descriptions, not official roles. This is an independent
-            community project.
-          </p>
-        </details>
-      </section>
+      <h1>AIBrix Wrapped <em>2026</em></h1>
+      <form>
+        @<input
+          id="user"
+          maxlength="40"
+          spellcheck="false"
+          placeholder="GitHub username"
+          aria-label="GitHub username"
+          autocomplete="off"
+          required
+          autocapitalize="none"
+          list="names"
+        /><datalist id="names"></datalist
+        ><select id="year" aria-label="Year">
+          <option>2026</option>
+          <option>2025</option></select
+        ><button id="generate" class="primary">View card →</button>
+      </form>
+      <output id="notice" role="status"></output>
       <article hidden>
         <div class="caption">
-          <span>YOUR CARD</span><span id="stamp"></span>
+          <button id="close">← Back to search</button>
         </div>
         <canvas
           width="1080"
@@ -85,6 +53,48 @@
         </div>
         <p id="feedback" role="status"></p>
       </article>
+      <section hidden>
+        <div class="stats">
+          <div><strong></strong>Contributors</div>
+          <div><strong></strong>PRs merged</div>
+          <div><strong></strong>Reviewers</div>
+        </div>
+        <div class="row">
+          <h2>Contributor wall</h2>
+          <div class="legend" title="Color shows active months">
+            1 month <i style="background: #244666"></i
+            ><i style="background: #2d739c"></i
+            ><i style="background: #42b0ce"></i
+            ><i style="background: #77e6d2"></i> 12 months
+          </div>
+        </div>
+        <div class="grid" aria-label="Contributors"></div>
+        <div class="who" aria-live="polite"></div>
+      </section>
+      <footer>
+        <span>Public GitHub activity</span><span id="stamp"></span>
+      </footer>
+      <details>
+        <summary>How we count contributions</summary>
+        <p>
+          Public activity in
+          <a href="https://github.com/vllm-project/aibrix"
+            >vllm-project/aibrix</a
+          >, by UTC year. Merged PRs count by merge date. Line totals include
+          documentation, tests and generated files.
+        </p>
+        <p>
+          Reviews count distinct PRs by others with a submitted review,
+          including comment reviews. Active months include merges and reviews.
+          Approvers are ranked by distinct merged PRs with an approval by merge
+          time.
+        </p>
+        <p>
+          Components use changed paths. A PR can touch multiple areas. Titles
+          are playful descriptions, not official roles. This is an independent
+          community project.
+        </p>
+      </details>
     </main>
   </body>
 </html>

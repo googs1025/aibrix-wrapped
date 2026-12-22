@@ -4,6 +4,8 @@
 
 An independent community project for contributors to [vllm-project/aibrix](https://github.com/vllm-project/aibrix). Enter a GitHub username, choose 2025 or 2026, then download a 1080 × 1350 PNG or copy the card link. Touch devices with Web Share can share an image or link directly.
 
+Each square on the contributor wall represents one person. Brighter colors mean more months with a merge or review. Hover to explore, click or tap to pin a profile, then select **View card**. Typing an exact username highlights its square. Clearing the input resets the selection.
+
 ## Run locally
 
 With Python 3.10 or newer, run the following from the repository root and open http://127.0.0.1:8834/.

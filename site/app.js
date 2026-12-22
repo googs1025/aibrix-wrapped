@@ -17,7 +17,7 @@ function resetCard() {
   $("#save").disabled = $("#share").disabled = true;
   $("#native").hidden = true;
   $("#feedback").textContent = "";
-  $("#notice").textContent = "Public GitHub activity · No sign-in";
+  $("#notice").textContent = "";
   $("canvas").removeAttribute("aria-label");
   $("canvas").getContext("2d").clearRect(0, 0, 1080, 1350);
   const year = $("#year").value;
@@ -37,19 +37,137 @@ async function loadYear(year) {
   }
 }
 
-async function show() {
+const wall = $(".grid");
+const info = $(".who");
+const tiles = new Map();
+let selected, locked;
+
+function clearSelection() {
+  selected?.classList.remove("chosen");
+  selected = null;
+  locked = false;
+  wall.classList.remove("has-match");
+  info.textContent =
+    "One square per contributor. Select one to see their card.";
+}
+
+function selectTile(tile, row, pin = false) {
+  if (tile !== selected) {
+    clearSelection();
+    selected = tile;
+    tile.classList.add("chosen");
+    const img = new Image(32, 32);
+    img.alt = "";
+    img.onerror = () => {
+      img.hidden = true;
+    };
+    img.src =
+      "https://avatars.githubusercontent.com/" +
+      encodeURIComponent(row.name) +
+      "?s=80";
+    const name = document.createElement("b");
+    name.textContent = "@" + row.name;
+    const open = document.createElement("button");
+    open.textContent = "View card →";
+    open.onclick = () => {
+      $("#user").value = row.name;
+      show();
+    };
+    info.replaceChildren(
+      img,
+      name,
+      row.merged + " merged · " + row.reviewed + " reviewed",
+      open,
+    );
+  }
+  if (pin) {
+    locked = true;
+    wall.classList.add("has-match");
+  }
+}
+
+function renderWall(snapshot) {
+  if (wall.dataset.year === snapshot.year) return;
+  const rows = Object.values(snapshot.people);
+  const totals = [
+    rows.length,
+    rows.reduce((n, r) => n + r.merged, 0),
+    rows.filter((r) => r.reviewed > 0).length,
+  ];
+  document
+    .querySelectorAll(".stats strong")
+    .forEach((el, i) => (el.textContent = totals[i].toLocaleString("en-US")));
+  $("#stamp").textContent = "Through " + snapshot.date;
+  clearSelection();
+  wall.replaceChildren();
+  tiles.clear();
+  const colors = [
+    "#244666",
+    "#2d739c",
+    "#358bab",
+    "#42b0ce",
+    "#52c6d0",
+    "#77e6d2",
+  ];
+  for (const row of rows) {
+    const button = document.createElement("button");
+    button.setAttribute(
+      "aria-label",
+      row.name + ", active months: " + row.months,
+    );
+    button.style.background =
+      colors[Math.floor(Math.sqrt(row.months - 1) * 1.6)];
+    button.onpointermove = (e) => {
+      if (!locked && e.pointerType === "mouse") selectTile(button, row);
+    };
+    button.onfocus = () => selectTile(button, row);
+    button.onclick = () => {
+      selectTile(button, row, true);
+      if (matchMedia("(pointer:coarse)").matches)
+        info.scrollIntoView({ block: "nearest" });
+    };
+    button.onkeydown = (e) => {
+      if (e.key === "Escape") clearSelection();
+      if (e.key === "Enter") {
+        e.preventDefault();
+        $("#user").value = row.name;
+        show();
+      }
+    };
+    tiles.set(row.name.toLowerCase(), button);
+    wall.append(button);
+  }
+  wall.dataset.year = snapshot.year;
+  $("section").hidden = false;
+}
+
+function highlight(snapshot, key) {
+  clearSelection();
+  if (tiles.has(key)) selectTile(tiles.get(key), snapshot.people[key], true);
+}
+
+async function show(suggestions = false) {
   resetCard();
   const id = version;
   const year = $("#year").value;
   const key = username();
-  if (!key) return;
-  $("#notice").textContent = "Loading yearbook…";
+  $("h1 em").textContent = year;
+  if (wall.dataset.year !== year) $("section").hidden = true;
+  $("#names").replaceChildren();
   try {
     await loadYear(year);
     if (id !== version) return;
     const snapshot = cache.get(year);
-    const names = Object.keys(snapshot.people);
-
+    renderWall(snapshot);
+    highlight(snapshot, key);
+    if (!key) return;
+    if (suggestions) {
+      const names = Object.keys(snapshot.people).filter((n) =>
+        n.startsWith(key),
+      );
+      $("#names").replaceChildren(...names.map((n) => new Option(n, n)));
+      return;
+    }
     if (!Object.hasOwn(snapshot.people, key)) {
       $("#notice").textContent =
         "No merged PR or submitted review found for this ID in " +
@@ -57,6 +175,7 @@ async function show() {
         ". Check the spelling or try another year.";
       return;
     }
+    $("#notice").textContent = "Loading card…";
     const row = snapshot.people[key];
     const url = new URL(location.pathname, location.origin);
     url.searchParams.set("year", year);
@@ -108,12 +227,10 @@ async function show() {
         $("#native").hidden = false;
       });
     }
-    $("#stamp").textContent = snapshot.date;
-    $("#notice").textContent =
-      names.length + " contributors · Public GitHub activity · No sign-in";
+    $("#notice").textContent = "";
     $("article").hidden = false;
     $("#save").disabled = $("#share").disabled = false;
-    if (innerWidth <= 780) $("article").scrollIntoView({ behavior: "smooth" });
+    $("article").scrollIntoView({ block: "nearest" });
   } catch (error) {
     if (id === version)
       $("#notice").textContent =
@@ -126,29 +243,12 @@ $("form").onsubmit = (e) => {
   $("#user").blur();
   show();
 };
-$("#year").onchange = () => {
-  $("#names").replaceChildren();
+$("#year").onchange = () => show();
+$("#user").oninput = () => show(true);
+$("#close").onclick = () => {
+  $("#user").value = "";
   show();
-};
-$("#user").oninput = async () => {
-  resetCard();
-  $("#names").replaceChildren();
-  const key = username();
-  if (!key) return;
-  const year = $("#year").value;
-  const id = version;
-  try {
-    await loadYear(year);
-    if (version !== id) return;
-    const matches = Object.keys(cache.get(year).people).filter((name) =>
-      name.startsWith(key),
-    );
-    $("#names").replaceChildren(
-      ...matches.map((name) => new Option(name, name)),
-    );
-  } catch {
-    // Suggestions are optional. Submitting retries the request.
-  }
+  $("#user").focus();
 };
 $("#save").onclick = () => {
   if (!current) return;
