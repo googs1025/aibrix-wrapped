@@ -1,7 +1,7 @@
 import json
 import unittest
 from pathlib import Path
-from build import aggregate, badges
+from build import aggregate, badges, BADGE_RULES, longest_streak
 
 
 def pr(number, month, review_months):
@@ -35,11 +35,14 @@ class Yearbook(unittest.TestCase):
         self.assertEqual(list(aggregate([item], '2026')), ['author'])
 
     def test_badges(self):
-        self.assertEqual(badges(50, 100, {1,2,3,5,6,7}, 9), ['First Brick'])
+        self.assertEqual(badges(50, 100, {1,2,3,5,6,7}, 9), ['First Brick', 'First Review'])
         self.assertEqual(badges(51, 101, set(range(7,13)), 10),
-                         ['Code Guardian','Ship It','On Fire'])
+                         ['Code Guardian','Ship It','On Fire','Team Player','First Brick','First Review'])
         self.assertEqual(badges(0, 12, set(range(1,13)), 10),
-                         ['Year-Round Builder','Team Player','First Review'])
+                         ['Year-Round Builder','On Fire','Team Player','First Review'])
+        self.assertEqual(badges(51,101,set(range(1,13)),10),list(BADGE_RULES))
+        self.assertEqual(longest_streak({1,2,3,6,7,8,9,10,11,12}),7)
+        self.assertEqual(longest_streak({1,2,3,10,11,12}),3)
 
     def test_snapshots(self):
         for year in ('2025','2026'):
@@ -49,7 +52,10 @@ class Yearbook(unittest.TestCase):
             for key, p in data['people'].items():
                 self.assertEqual(key, p['name'].lower())
                 self.assertTrue(1 <= p['months'] <= 12)
-                self.assertTrue(1 <= len(p['badges']) <= 3)
+                self.assertTrue(1 <= len(p['badges']) <= 7)
+                self.assertTrue(set(p['badges']) <= data['rules'].keys())
+                self.assertTrue(1 <= p['streak'] <= p['months'])
+                self.assertTrue(p['authors'] <= p['reviewed'])
                 self.assertTrue(p['first']['date'].startswith(year+'-'))
                 self.assertGreater(p['first']['number'], 0)
                 for field in ('merged','reviewed'):

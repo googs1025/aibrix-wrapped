@@ -13,6 +13,25 @@ def login(actor):
     return None if name.endswith('[bot]') or name == 'ghost' else name
 
 
+BADGE_RULES = {
+    'Year-Round Builder': 'Be active in all 12 months.',
+    'Code Guardian': 'Review more than 100 distinct PRs by others.',
+    'Ship It': 'Have more than 50 of your PRs merged.',
+    'On Fire': 'Be active for at least 6 consecutive months.',
+    'Team Player': 'Review PRs by at least 10 different authors.',
+    'First Brick': 'Have at least one PR merged this year.',
+    'First Review': 'Submit a review on someone else’s PR this year.',
+}
+
+
+def longest_streak(months):
+    longest = current = 0
+    for month in range(1, 13):
+        current = current + 1 if month in months else 0
+        longest = max(current, longest)
+    return longest
+
+
 def badges(merged, reviewed, months, authors):
     earned = []
     if len(months) == 12:
@@ -21,15 +40,15 @@ def badges(merged, reviewed, months, authors):
         earned.append('Code Guardian')
     if merged > 50:
         earned.append('Ship It')
-    if len(months) < 12 and any(set(range(i, i + 6)) <= months for i in range(1, 8)):
+    if longest_streak(months) >= 6:
         earned.append('On Fire')
     if authors >= 10:
         earned.append('Team Player')
     if merged:
         earned.append('First Brick')
-    elif reviewed:
+    if reviewed:
         earned.append('First Review')
-    return earned[:3]
+    return earned
 
 
 def aggregate(prs, year):
@@ -77,7 +96,9 @@ def aggregate(prs, year):
         months = row.pop('months')
         date, number, title = min(merges or reviews)
         row['first'] = dict(date=date[:10], number=number, title=title)
-        row['badges'] = badges(len(merges), len(reviews), months, len(row.pop('authors')))
+        row['authors'] = len(row['authors'])
+        row['streak'] = longest_streak(months)
+        row['badges'] = badges(len(merges), len(reviews), months, row['authors'])
         row['monthly'] = dict(merged=monthly(merges), reviewed=monthly(reviews))
         row['approvers'] = sorted(row['approvers'].items(),
                                   key=lambda item: (-item[1], item[0].lower()))[:5]
@@ -94,6 +115,6 @@ if __name__ == '__main__':
         raise ValueError('Empty snapshot')
     stamp = datetime.fromtimestamp(source.stat().st_mtime, timezone.utc)
     date = min(stamp.date().isoformat(), year + '-12-31')
-    data = dict(date=date, year=year, people=people)
+    data = dict(date=date, year=year, people=people, rules=BADGE_RULES)
     Path('site', year + '.json').write_text(json.dumps(data, sort_keys=True, indent=1)+'\n')
     print(year, len(people), 'contributors')

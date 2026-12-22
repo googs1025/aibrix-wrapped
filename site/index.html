@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>AIBrix Wrapped · Community yearbook</title>
     <link rel="icon" href="./brand.jpg" />
-    <link rel="stylesheet" href="./style.css?v=5" />
-    <script defer src="./card.js?v=5"></script>
-    <script defer src="./app.js?v=5"></script>
+    <link rel="stylesheet" href="./style.css?v=6" />
+    <script defer src="./card.js?v=6"></script>
+    <script defer src="./app.js?v=6"></script>
   </head>
   <body>
     <header>
@@ -43,12 +43,33 @@
         <div class="caption">
           <button id="close">← Back to search</button><a id="milestone"></a>
         </div>
-        <canvas
-          width="1080"
-          height="1730"
-          role="img"
-          aria-label="Contribution card"
-        ></canvas>
+        <div class="card-frame">
+          <canvas
+            width="1080"
+            height="1730"
+            role="img"
+            aria-label="Contribution card"
+          ></canvas>
+          <button
+            id="achievements"
+            aria-label="View achievement details"
+            aria-haspopup="dialog"
+          >
+            <span>i</span>
+          </button>
+        </div>
+        <dialog id="guide" aria-labelledby="guide-title">
+          <div class="guide-header">
+            <h2 id="guide-title">Achievements</h2>
+            <button id="dismiss" aria-label="Close achievements">×</button>
+          </div>
+          <p id="score"></p>
+          <ul id="badge-list"></ul>
+          <small
+            >Up to three badges appear on the card. An active month includes a
+            merge or a submitted review.</small
+          >
+        </dialog>
         <div class="actions">
           <button hidden id="native">Share</button
           ><button id="save" disabled>Download PNG ↓</button
@@ -99,11 +120,8 @@
           review instead.
         </p>
         <p>
-          Up to three badges are shown in order. Year-Round Builder means 12
-          active months, Code Guardian over 100 reviewed PRs, Ship It over 50
-          merges, On Fire six consecutive active months short of the full year,
-          and Team Player reviews for at least ten authors. First Brick or First
-          Review fills a remaining spot.
+          Select Achievements on your card to see all seven badges, their
+          requirements and your progress. The card highlights up to three.
         </p>
         <p>This is an independent community project.</p>
       </details>

@@ -27,6 +27,20 @@ function avatar(name) {
   return images.get(url);
 }
 
+function achievementStats(row) {
+  const prs = (n) => n + (n === 1 ? " PR" : " PRs");
+  return {
+    "Year-Round Builder": row.months + " active months",
+    "Code Guardian": prs(row.reviewed) + " reviewed",
+    "Ship It": prs(row.merged) + " merged",
+    "On Fire":
+      row.streak + (row.streak === 1 ? " month" : " months") + " in a row",
+    "Team Player": row.authors + (row.authors === 1 ? " author" : " authors"),
+    "First Brick": prs(row.merged) + " merged",
+    "First Review": prs(row.reviewed) + " reviewed",
+  };
+}
+
 async function drawCard(canvas, row, snapshot) {
   const [brand, face, ...approvers] = await Promise.all([
     avatar(),
@@ -182,17 +196,26 @@ async function drawCard(canvas, row, snapshot) {
     });
     rule(1210);
   } else ctx.translate(0, -266);
-  heading("ACHIEVEMENTS", 1254);
-  row.badges.forEach((badge, i) => {
-    const x = 540 + (i - (row.badges.length - 1) / 2) * 318;
+  heading(
+    "ACHIEVEMENTS  ·  " +
+      row.badges.length +
+      " / " +
+      Object.keys(snapshot.rules).length,
+    1243,
+  );
+  const statsByBadge = achievementStats(row);
+  const shown = row.badges.slice(0, 3);
+  shown.forEach((badge, i) => {
+    const x = 540 + (i - (shown.length - 1) / 2) * 318;
     const color = [blue, green, "#c8bcff"][i];
     ctx.fillStyle = color + "12";
     ctx.strokeStyle = color + "78";
     ctx.beginPath();
-    ctx.roundRect(x - 149, 1284, 298, 60, 30);
+    ctx.roundRect(x - 149, 1269, 298, 54, 27);
     ctx.fill();
     ctx.stroke();
-    text("✦  " + badge, x, 1316, 25, color, 600, 270);
+    text("✦  " + badge, x, 1297, 25, color, 600, 270);
+    text(statsByBadge[badge], x, 1350, 23, muted, 500, 300);
   });
   const first = row.first;
   rule(1379);

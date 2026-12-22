@@ -9,6 +9,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -51,7 +52,8 @@
    },
    "months": 2,
    "name": "1fanwang",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "6riemann9": {
    "added": 1064,
@@ -61,6 +63,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -103,7 +106,8 @@
    },
    "months": 1,
    "name": "6Riemann9",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "aarnavnoble": {
    "added": 8084,
@@ -117,6 +121,7 @@
      4
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -159,7 +164,8 @@
    },
    "months": 3,
    "name": "AarnavNoble",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 3
   },
   "abe-servescale": {
    "added": 4094,
@@ -169,6 +175,7 @@
      6
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -211,7 +218,8 @@
    },
    "months": 3,
    "name": "abe-servescale",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 3
   },
   "addielaruee": {
    "added": 139,
@@ -221,6 +229,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -263,7 +272,8 @@
    },
    "months": 1,
    "name": "addielaruee",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "agilealpha1": {
    "added": 11,
@@ -277,6 +287,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -319,7 +330,8 @@
    },
    "months": 1,
    "name": "agilealpha1",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "alpe": {
    "added": 232,
@@ -329,6 +341,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -371,7 +384,8 @@
    },
    "months": 1,
    "name": "alpe",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "alsh007": {
    "added": 996,
@@ -385,6 +399,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -427,11 +442,13 @@
    },
    "months": 3,
    "name": "AlSh007",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 3
   },
   "alvarobalbin": {
    "added": 6,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -474,7 +491,8 @@
    },
    "months": 1,
    "name": "AlvaroBalbin",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "amirf194": {
    "added": 188,
@@ -484,6 +502,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -526,7 +545,8 @@
    },
    "months": 1,
    "name": "AmirF194",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "anai-guo": {
    "added": 184,
@@ -544,6 +564,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -586,7 +607,8 @@
    },
    "months": 2,
    "name": "Anai-Guo",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "anencore94": {
    "added": 1283,
@@ -596,6 +618,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -638,11 +661,13 @@
    },
    "months": 1,
    "name": "anencore94",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "ankit373": {
    "added": 877,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -685,7 +710,8 @@
    },
    "months": 2,
    "name": "ankit373",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "anonymouszed-beep": {
    "added": 182,
@@ -695,6 +721,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -737,7 +764,8 @@
    },
    "months": 2,
    "name": "ANONYMOUSZED-beep",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "arijitroy003": {
    "added": 11,
@@ -751,6 +779,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -793,7 +822,8 @@
    },
    "months": 1,
    "name": "arijitroy003",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "arnavnagzirkar": {
    "added": 270,
@@ -803,6 +833,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -845,7 +876,8 @@
    },
    "months": 1,
    "name": "arnavnagzirkar",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "ashrafahmed9": {
    "added": 108,
@@ -855,6 +887,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -897,11 +930,13 @@
    },
    "months": 1,
    "name": "AshrafAhmed9",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "ashsmith": {
    "added": 899,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -944,7 +979,8 @@
    },
    "months": 1,
    "name": "ashsmith",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "askarshabdanov1-collab": {
    "added": 557,
@@ -954,6 +990,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -996,7 +1033,8 @@
    },
    "months": 2,
    "name": "askarshabdanov1-collab",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "atao2004": {
    "added": 922,
@@ -1006,6 +1044,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -1048,7 +1087,8 @@
    },
    "months": 1,
    "name": "atao2004",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "autopear": {
    "added": 785,
@@ -1058,6 +1098,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -1100,7 +1141,8 @@
    },
    "months": 1,
    "name": "autopear",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "beastgotfried": {
    "added": 299,
@@ -1110,6 +1152,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -1152,11 +1195,13 @@
    },
    "months": 1,
    "name": "beastgotfried",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "begcdn": {
    "added": 10,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -1199,7 +1244,8 @@
    },
    "months": 1,
    "name": "begcdn",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "bolubo": {
    "added": 13616,
@@ -1221,8 +1267,10 @@
      1
     ]
    ],
+   "authors": 6,
    "badges": [
-    "First Brick"
+    "First Brick",
+    "First Review"
    ],
    "deleted": 889,
    "first": {
@@ -1263,7 +1311,8 @@
    },
    "months": 4,
    "name": "bolubo",
-   "reviewed": 7
+   "reviewed": 7,
+   "streak": 4
   },
   "bryandero98": {
    "added": 106,
@@ -1273,6 +1322,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -1315,7 +1365,8 @@
    },
    "months": 1,
    "name": "Bryandero98",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "btxu-db": {
    "added": 1427,
@@ -1325,6 +1376,7 @@
      4
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -1367,7 +1419,8 @@
    },
    "months": 2,
    "name": "btxu-db",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "c-c-hao": {
    "added": 88,
@@ -1377,6 +1430,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -1419,7 +1473,8 @@
    },
    "months": 1,
    "name": "C-C-Hao",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "carolwinddd": {
    "added": 2185,
@@ -1429,8 +1484,10 @@
      2
     ]
    ],
+   "authors": 1,
    "badges": [
-    "First Brick"
+    "First Brick",
+    "First Review"
    ],
    "deleted": 27,
    "first": {
@@ -1471,7 +1528,8 @@
    },
    "months": 3,
    "name": "CarolWinddd",
-   "reviewed": 1
+   "reviewed": 1,
+   "streak": 2
   },
   "catyans": {
    "added": 863,
@@ -1485,6 +1543,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -1527,7 +1586,8 @@
    },
    "months": 2,
    "name": "catyans",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "chaitu860": {
    "added": 52,
@@ -1537,6 +1597,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -1579,11 +1640,13 @@
    },
    "months": 1,
    "name": "chaitu860",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "chiiydd": {
    "added": 109,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -1626,11 +1689,13 @@
    },
    "months": 1,
    "name": "chiiydd",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "chrikrah": {
    "added": 0,
    "approvers": [],
+   "authors": 4,
    "badges": [
     "First Review"
    ],
@@ -1673,7 +1738,8 @@
    },
    "months": 2,
    "name": "chrikrah",
-   "reviewed": 4
+   "reviewed": 4,
+   "streak": 2
   },
   "czczycz": {
    "added": 7543,
@@ -1687,6 +1753,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -1729,11 +1796,13 @@
    },
    "months": 2,
    "name": "czczycz",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "daixinwang": {
    "added": 90,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -1776,7 +1845,8 @@
    },
    "months": 1,
    "name": "daixinwang",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "daveli8086": {
    "added": 3016,
@@ -1786,8 +1856,10 @@
      2
     ]
    ],
+   "authors": 1,
    "badges": [
-    "First Brick"
+    "First Brick",
+    "First Review"
    ],
    "deleted": 122,
    "first": {
@@ -1828,7 +1900,8 @@
    },
    "months": 2,
    "name": "DaveLi8086",
-   "reviewed": 1
+   "reviewed": 1,
+   "streak": 2
   },
   "dczhu": {
    "added": 2167,
@@ -1838,6 +1911,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -1880,11 +1954,13 @@
    },
    "months": 1,
    "name": "dczhu",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "debugsy": {
    "added": 686,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -1927,7 +2003,8 @@
    },
    "months": 1,
    "name": "DebugSy",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "denghom": {
    "added": 237,
@@ -1937,6 +2014,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -1979,7 +2057,8 @@
    },
    "months": 1,
    "name": "DengHom",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "devinhuang2001": {
    "added": 957,
@@ -1993,6 +2072,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -2035,11 +2115,13 @@
    },
    "months": 2,
    "name": "devinhuang2001",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "dhyeytr": {
    "added": 10,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -2082,7 +2164,8 @@
    },
    "months": 1,
    "name": "DhyeyTr",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "dilipna": {
    "added": 735,
@@ -2092,6 +2175,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -2134,7 +2218,8 @@
    },
    "months": 1,
    "name": "dilipna",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "dittops": {
    "added": 657,
@@ -2144,6 +2229,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -2186,7 +2272,8 @@
    },
    "months": 2,
    "name": "dittops",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "dogeone-bit": {
    "added": 1233,
@@ -2196,6 +2283,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -2238,7 +2326,8 @@
    },
    "months": 1,
    "name": "dogeONE-bit",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "dongjiang1989": {
    "added": 742,
@@ -2252,6 +2341,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -2294,7 +2384,8 @@
    },
    "months": 2,
    "name": "dongjiang1989",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "dongmin0204": {
    "added": 256,
@@ -2304,6 +2395,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -2346,7 +2438,8 @@
    },
    "months": 1,
    "name": "dongmin0204",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "dsthakurrawat": {
    "added": 2575,
@@ -2360,8 +2453,10 @@
      1
     ]
    ],
+   "authors": 1,
    "badges": [
-    "First Brick"
+    "First Brick",
+    "First Review"
    ],
    "deleted": 392,
    "first": {
@@ -2402,7 +2497,8 @@
    },
    "months": 5,
    "name": "DsThakurRawat",
-   "reviewed": 1
+   "reviewed": 1,
+   "streak": 5
   },
   "dwyaneshi": {
    "added": 65348,
@@ -2428,10 +2524,13 @@
      1
     ]
    ],
+   "authors": 12,
    "badges": [
     "Ship It",
     "On Fire",
-    "Team Player"
+    "Team Player",
+    "First Brick",
+    "First Review"
    ],
    "deleted": 8769,
    "first": {
@@ -2472,7 +2571,8 @@
    },
    "months": 11,
    "name": "DwyaneShi",
-   "reviewed": 33
+   "reviewed": 33,
+   "streak": 8
   },
   "ecgang": {
    "added": 97,
@@ -2482,6 +2582,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -2524,13 +2625,16 @@
    },
    "months": 1,
    "name": "ecgang",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "erenata16": {
    "added": 4,
    "approvers": [],
+   "authors": 4,
    "badges": [
-    "First Brick"
+    "First Brick",
+    "First Review"
    ],
    "deleted": 1,
    "first": {
@@ -2571,7 +2675,8 @@
    },
    "months": 2,
    "name": "ErenAta16",
-   "reviewed": 5
+   "reviewed": 5,
+   "streak": 2
   },
   "erictanjn": {
    "added": 183,
@@ -2581,6 +2686,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -2623,7 +2729,8 @@
    },
    "months": 2,
    "name": "erictanjn",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "faust-benchou": {
    "added": 27011,
@@ -2633,6 +2740,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -2675,7 +2783,8 @@
    },
    "months": 2,
    "name": "FAUST-BENCHOU",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "fjvbn2003": {
    "added": 4,
@@ -2685,6 +2794,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -2727,7 +2837,8 @@
    },
    "months": 1,
    "name": "fjvbn2003",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "fleqing": {
    "added": 706,
@@ -2737,6 +2848,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -2779,7 +2891,8 @@
    },
    "months": 1,
    "name": "fleqing",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "franzego": {
    "added": 54,
@@ -2789,6 +2902,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -2831,7 +2945,8 @@
    },
    "months": 1,
    "name": "franzego",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "fungaren": {
    "added": 53,
@@ -2841,6 +2956,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -2883,7 +2999,8 @@
    },
    "months": 1,
    "name": "fungaren",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "g1en-114": {
    "added": 48,
@@ -2893,6 +3010,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -2935,7 +3053,8 @@
    },
    "months": 1,
    "name": "G1en-114",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "gabrnavarro": {
    "added": 164,
@@ -2945,6 +3064,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -2987,7 +3107,8 @@
    },
    "months": 1,
    "name": "gabrnavarro",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "gegemeimingzi": {
    "added": 162,
@@ -2997,6 +3118,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -3039,7 +3161,8 @@
    },
    "months": 1,
    "name": "gegemeimingzi",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "genmin": {
    "added": 33,
@@ -3049,6 +3172,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -3091,11 +3215,13 @@
    },
    "months": 1,
    "name": "Genmin",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "georgiapreda": {
    "added": 122,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -3138,7 +3264,8 @@
    },
    "months": 1,
    "name": "GeorgiaPreda",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "goguzgungor": {
    "added": 66,
@@ -3152,6 +3279,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -3194,7 +3322,8 @@
    },
    "months": 1,
    "name": "Goguzgungor",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "googs1025": {
    "added": 75208,
@@ -3216,10 +3345,14 @@
      1
     ]
    ],
+   "authors": 85,
    "badges": [
     "Code Guardian",
     "Ship It",
-    "On Fire"
+    "On Fire",
+    "Team Player",
+    "First Brick",
+    "First Review"
    ],
    "deleted": 3029,
    "first": {
@@ -3260,7 +3393,8 @@
    },
    "months": 11,
    "name": "googs1025",
-   "reviewed": 212
+   "reviewed": 212,
+   "streak": 7
   },
   "hamacekh": {
    "added": 273,
@@ -3270,6 +3404,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -3312,7 +3447,8 @@
    },
    "months": 2,
    "name": "hamacekh",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "hansburg183": {
    "added": 203,
@@ -3326,6 +3462,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -3368,7 +3505,8 @@
    },
    "months": 1,
    "name": "Hansburg183",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "hengguangcui11-cyber": {
    "added": 3825,
@@ -3382,6 +3520,7 @@
      3
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -3424,7 +3563,8 @@
    },
    "months": 2,
    "name": "hengguangcui11-cyber",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "henrichter": {
    "added": 4,
@@ -3434,6 +3574,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -3476,7 +3617,8 @@
    },
    "months": 1,
    "name": "henrichter",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "henriquejsza": {
    "added": 159,
@@ -3486,6 +3628,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -3528,7 +3671,8 @@
    },
    "months": 1,
    "name": "henriquejsza",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "heyzackwang": {
    "added": 16,
@@ -3538,6 +3682,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -3580,7 +3725,8 @@
    },
    "months": 1,
    "name": "HeyZackWang",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "hiro208": {
    "added": 156,
@@ -3594,6 +3740,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -3636,7 +3783,8 @@
    },
    "months": 1,
    "name": "Hiro208",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "hmdsefi": {
    "added": 1210,
@@ -3650,6 +3798,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -3692,7 +3841,8 @@
    },
    "months": 2,
    "name": "hmdsefi",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "huadeng408": {
    "added": 294,
@@ -3702,6 +3852,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -3744,7 +3895,8 @@
    },
    "months": 1,
    "name": "huadeng408",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "ianliuy": {
    "added": 260,
@@ -3754,6 +3906,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -3796,7 +3949,8 @@
    },
    "months": 1,
    "name": "ianliuy",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "ijayer": {
    "added": 8,
@@ -3810,6 +3964,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -3852,7 +4007,8 @@
    },
    "months": 1,
    "name": "ijayer",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "io-wy": {
    "added": 21,
@@ -3866,6 +4022,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -3908,7 +4065,8 @@
    },
    "months": 1,
    "name": "io-wy",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "jackmeson1": {
    "added": 7080,
@@ -3930,6 +4088,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -3972,7 +4131,8 @@
    },
    "months": 3,
    "name": "Jackmeson1",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 3
   },
   "jaeminbird": {
    "added": 77,
@@ -3982,6 +4142,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -4024,7 +4185,8 @@
    },
    "months": 1,
    "name": "jaeminbird",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "jan-stanek": {
    "added": 378,
@@ -4034,6 +4196,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -4076,13 +4239,16 @@
    },
    "months": 1,
    "name": "jan-stanek",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "jasonlee-1024": {
    "added": 4,
    "approvers": [],
+   "authors": 1,
    "badges": [
-    "First Brick"
+    "First Brick",
+    "First Review"
    ],
    "deleted": 0,
    "first": {
@@ -4123,7 +4289,8 @@
    },
    "months": 2,
    "name": "jasonlee-1024",
-   "reviewed": 2
+   "reviewed": 2,
+   "streak": 1
   },
   "jeffwan": {
    "added": 135440,
@@ -4149,10 +4316,15 @@
      4
     ]
    ],
+   "authors": 61,
    "badges": [
     "Year-Round Builder",
     "Code Guardian",
-    "Ship It"
+    "Ship It",
+    "On Fire",
+    "Team Player",
+    "First Brick",
+    "First Review"
    ],
    "deleted": 30933,
    "first": {
@@ -4193,7 +4365,8 @@
    },
    "months": 12,
    "name": "Jeffwan",
-   "reviewed": 202
+   "reviewed": 202,
+   "streak": 12
   },
   "jiangxiaobin96": {
    "added": 347,
@@ -4207,6 +4380,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -4249,7 +4423,8 @@
    },
    "months": 3,
    "name": "jiangxiaobin96",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "jimmywang0417": {
    "added": 81,
@@ -4259,6 +4434,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -4301,7 +4477,8 @@
    },
    "months": 1,
    "name": "JimmyWang0417",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "jing-ze": {
    "added": 133,
@@ -4311,6 +4488,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -4353,7 +4531,8 @@
    },
    "months": 1,
    "name": "Jing-ze",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "jinkim48": {
    "added": 10993,
@@ -4371,8 +4550,10 @@
      1
     ]
    ],
+   "authors": 1,
    "badges": [
-    "First Brick"
+    "First Brick",
+    "First Review"
    ],
    "deleted": 287,
    "first": {
@@ -4413,7 +4594,8 @@
    },
    "months": 3,
    "name": "JinKim48",
-   "reviewed": 1
+   "reviewed": 1,
+   "streak": 3
   },
   "johnsonshi": {
    "added": 3212,
@@ -4427,6 +4609,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -4469,7 +4652,8 @@
    },
    "months": 1,
    "name": "johnsonshi",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "jonglee999": {
    "added": 61,
@@ -4483,6 +4667,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -4525,11 +4710,13 @@
    },
    "months": 1,
    "name": "Jonglee999",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "justanotherdevv": {
    "added": 238,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -4572,7 +4759,8 @@
    },
    "months": 1,
    "name": "JustAnotherDevv",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "justinchen033": {
    "added": 13,
@@ -4582,6 +4770,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -4624,7 +4813,8 @@
    },
    "months": 1,
    "name": "justinchen033",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "kcodess2807": {
    "added": 409,
@@ -4634,6 +4824,7 @@
      6
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -4676,7 +4867,8 @@
    },
    "months": 2,
    "name": "Kcodess2807",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "kirep-06": {
    "added": 533,
@@ -4694,6 +4886,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -4736,7 +4929,8 @@
    },
    "months": 2,
    "name": "Kirep-06",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "lettycat": {
    "added": 665,
@@ -4746,6 +4940,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -4788,7 +4983,8 @@
    },
    "months": 1,
    "name": "lettycat",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "liangdong1201": {
    "added": 132,
@@ -4798,6 +4994,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -4840,7 +5037,8 @@
    },
    "months": 1,
    "name": "liangdong1201",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "lingyi-liang": {
    "added": 4437,
@@ -4862,8 +5060,10 @@
      1
     ]
    ],
+   "authors": 1,
    "badges": [
-    "First Brick"
+    "First Brick",
+    "First Review"
    ],
    "deleted": 364,
    "first": {
@@ -4904,7 +5104,8 @@
    },
    "months": 3,
    "name": "LingYi-Liang",
-   "reviewed": 1
+   "reviewed": 1,
+   "streak": 3
   },
   "linolayani": {
    "added": 81,
@@ -4914,6 +5115,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -4956,7 +5158,8 @@
    },
    "months": 2,
    "name": "linolayani",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "lllleolin-max": {
    "added": 317,
@@ -4966,6 +5169,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -5008,7 +5212,8 @@
    },
    "months": 1,
    "name": "lllleolin-max",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "logicalguy77": {
    "added": 37,
@@ -5018,6 +5223,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -5060,7 +5266,8 @@
    },
    "months": 1,
    "name": "LogicalGuy77",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "manibajpai22": {
    "added": 2126,
@@ -5078,6 +5285,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -5120,11 +5328,13 @@
    },
    "months": 2,
    "name": "ManiBAJPAI22",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "mannxo": {
    "added": 1207,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -5167,7 +5377,8 @@
    },
    "months": 1,
    "name": "MannXo",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "mikemikimike": {
    "added": 71,
@@ -5177,6 +5388,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -5219,7 +5431,8 @@
    },
    "months": 1,
    "name": "mikemikimike",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "mrsibe": {
    "added": 1762,
@@ -5229,6 +5442,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -5271,11 +5485,13 @@
    },
    "months": 1,
    "name": "mrsibe",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "muonchaser": {
    "added": 307,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -5318,7 +5534,8 @@
    },
    "months": 1,
    "name": "MuonChaser",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "my-git9": {
    "added": 9,
@@ -5328,6 +5545,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -5370,7 +5588,8 @@
    },
    "months": 1,
    "name": "my-git9",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "naroam1": {
    "added": 770,
@@ -5380,6 +5599,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -5422,7 +5642,8 @@
    },
    "months": 1,
    "name": "naroam1",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "nelzyhh": {
    "added": 1186,
@@ -5432,6 +5653,7 @@
      4
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -5474,11 +5696,13 @@
    },
    "months": 4,
    "name": "NelZyhh",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "nirajan1111": {
    "added": 610,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -5521,7 +5745,8 @@
    },
    "months": 1,
    "name": "nirajan1111",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "njx-njx": {
    "added": 748,
@@ -5531,6 +5756,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -5573,7 +5799,8 @@
    },
    "months": 1,
    "name": "NJX-njx",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "nurali-techie": {
    "added": 735,
@@ -5583,8 +5810,10 @@
      1
     ]
    ],
+   "authors": 2,
    "badges": [
-    "First Brick"
+    "First Brick",
+    "First Review"
    ],
    "deleted": 368,
    "first": {
@@ -5625,7 +5854,8 @@
    },
    "months": 2,
    "name": "nurali-techie",
-   "reviewed": 2
+   "reviewed": 2,
+   "streak": 1
   },
   "nwangfw": {
    "added": 3092,
@@ -5639,8 +5869,10 @@
      1
     ]
    ],
+   "authors": 1,
    "badges": [
-    "First Brick"
+    "First Brick",
+    "First Review"
    ],
    "deleted": 688,
    "first": {
@@ -5681,7 +5913,8 @@
    },
    "months": 3,
    "name": "nwangfw",
-   "reviewed": 2
+   "reviewed": 2,
+   "streak": 3
   },
   "omerap12": {
    "added": 216,
@@ -5695,6 +5928,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -5737,7 +5971,8 @@
    },
    "months": 2,
    "name": "omerap12",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "original4422": {
    "added": 246,
@@ -5747,6 +5982,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -5789,7 +6025,8 @@
    },
    "months": 1,
    "name": "original4422",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "pandacooming": {
    "added": 40247,
@@ -5799,8 +6036,10 @@
      39
     ]
    ],
+   "authors": 4,
    "badges": [
-    "First Brick"
+    "First Brick",
+    "First Review"
    ],
    "deleted": 2266,
    "first": {
@@ -5841,7 +6080,8 @@
    },
    "months": 3,
    "name": "pandacooming",
-   "reviewed": 16
+   "reviewed": 16,
+   "streak": 3
   },
   "paramveersingh-s": {
    "added": 1194,
@@ -5855,6 +6095,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -5897,11 +6138,13 @@
    },
    "months": 2,
    "name": "Paramveersingh-S",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "paranoidrick": {
    "added": 295,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -5944,7 +6187,8 @@
    },
    "months": 1,
    "name": "paranoidRick",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "pbillaut": {
    "added": 133,
@@ -5962,6 +6206,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -6004,7 +6249,8 @@
    },
    "months": 2,
    "name": "pbillaut",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "pdggk": {
    "added": 372,
@@ -6014,6 +6260,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -6056,7 +6303,8 @@
    },
    "months": 1,
    "name": "PDGGK",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "peakpine": {
    "added": 357,
@@ -6066,6 +6314,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -6108,7 +6357,8 @@
    },
    "months": 1,
    "name": "Peakpine",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "penfree": {
    "added": 1714,
@@ -6122,6 +6372,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -6164,7 +6415,8 @@
    },
    "months": 3,
    "name": "penfree",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "perrylink": {
    "added": 31,
@@ -6174,6 +6426,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -6216,7 +6469,8 @@
    },
    "months": 1,
    "name": "PerryLink",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "phakeandy": {
    "added": 366,
@@ -6226,6 +6480,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -6268,7 +6523,8 @@
    },
    "months": 1,
    "name": "phakeandy",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "pjdurden": {
    "added": 323,
@@ -6282,6 +6538,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -6324,7 +6581,8 @@
    },
    "months": 2,
    "name": "pjdurden",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "pratikgx": {
    "added": 8,
@@ -6334,6 +6592,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -6376,13 +6635,16 @@
    },
    "months": 1,
    "name": "pratikgx",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "ptimizeroracle": {
    "added": 112,
    "approvers": [],
+   "authors": 6,
    "badges": [
-    "First Brick"
+    "First Brick",
+    "First Review"
    ],
    "deleted": 25,
    "first": {
@@ -6423,7 +6685,8 @@
    },
    "months": 1,
    "name": "ptimizeroracle",
-   "reviewed": 6
+   "reviewed": 6,
+   "streak": 1
   },
   "pujitha24": {
    "added": 1101,
@@ -6437,6 +6700,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -6479,7 +6743,8 @@
    },
    "months": 2,
    "name": "pujitha24",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "pyextreme": {
    "added": 284,
@@ -6489,6 +6754,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -6531,11 +6797,13 @@
    },
    "months": 1,
    "name": "PyExtreme",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "qi-wutu": {
    "added": 94,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -6578,7 +6846,8 @@
    },
    "months": 1,
    "name": "qi-wutu",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "qidaye": {
    "added": 14687,
@@ -6592,6 +6861,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -6634,11 +6904,13 @@
    },
    "months": 3,
    "name": "qidaye",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "rainiellm": {
    "added": 26,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -6681,11 +6953,13 @@
    },
    "months": 1,
    "name": "RainieLLM",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "raphaelfakhri": {
    "added": 29,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -6728,7 +7002,8 @@
    },
    "months": 1,
    "name": "RaphaelFakhri",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "rayne-li": {
    "added": 6576,
@@ -6746,6 +7021,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -6788,11 +7064,13 @@
    },
    "months": 9,
    "name": "rayne-Li",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 3
   },
   "re1lya": {
    "added": 66,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -6835,7 +7113,8 @@
    },
    "months": 1,
    "name": "Re1lya",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "rishabhsai": {
    "added": 326,
@@ -6845,6 +7124,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -6887,7 +7167,8 @@
    },
    "months": 1,
    "name": "rishabhsai",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "rishabhsinha17": {
    "added": 897,
@@ -6901,6 +7182,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -6943,7 +7225,8 @@
    },
    "months": 1,
    "name": "rishabhsinha17",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "rleungx": {
    "added": 450,
@@ -6953,6 +7236,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -6995,7 +7279,8 @@
    },
    "months": 1,
    "name": "rleungx",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "ro10kie": {
    "added": 1202,
@@ -7005,6 +7290,7 @@
      3
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -7047,7 +7333,8 @@
    },
    "months": 1,
    "name": "ro10kie",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "roshpr": {
    "added": 255,
@@ -7057,6 +7344,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -7099,7 +7387,8 @@
    },
    "months": 1,
    "name": "roshpr",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "rupertmaiti2005": {
    "added": 89,
@@ -7113,6 +7402,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -7155,7 +7445,8 @@
    },
    "months": 1,
    "name": "RupertMaiti2005",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "sanmuny": {
    "added": 974,
@@ -7165,6 +7456,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -7207,7 +7499,8 @@
    },
    "months": 2,
    "name": "sanmuny",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "sarankumar1325": {
    "added": 12,
@@ -7217,6 +7510,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -7259,7 +7553,8 @@
    },
    "months": 2,
    "name": "sarankumar1325",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "sarnadabhilash": {
    "added": 2278,
@@ -7269,6 +7564,7 @@
      3
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -7311,7 +7607,8 @@
    },
    "months": 1,
    "name": "SarnadAbhilash",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "sarthakb11": {
    "added": 109,
@@ -7321,6 +7618,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -7363,7 +7661,8 @@
    },
    "months": 1,
    "name": "SarthakB11",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "sasuke39": {
    "added": 714,
@@ -7373,6 +7672,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -7415,7 +7715,8 @@
    },
    "months": 1,
    "name": "sasuke39",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "saylee21": {
    "added": 4828,
@@ -7425,9 +7726,11 @@
      7
     ]
    ],
+   "authors": 16,
    "badges": [
     "Team Player",
-    "First Brick"
+    "First Brick",
+    "First Review"
    ],
    "deleted": 428,
    "first": {
@@ -7468,7 +7771,8 @@
    },
    "months": 3,
    "name": "saylee21",
-   "reviewed": 22
+   "reviewed": 22,
+   "streak": 3
   },
   "scarlet25151": {
    "added": 18842,
@@ -7490,9 +7794,11 @@
      1
     ]
    ],
+   "authors": 6,
    "badges": [
     "On Fire",
-    "First Brick"
+    "First Brick",
+    "First Review"
    ],
    "deleted": 1894,
    "first": {
@@ -7533,11 +7839,13 @@
    },
    "months": 11,
    "name": "scarlet25151",
-   "reviewed": 71
+   "reviewed": 71,
+   "streak": 7
   },
   "sceneryback": {
    "added": 7,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -7580,7 +7888,8 @@
    },
    "months": 1,
    "name": "sceneryback",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "sh0116": {
    "added": 2714,
@@ -7594,6 +7903,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -7636,7 +7946,8 @@
    },
    "months": 1,
    "name": "sh0116",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "sh4shv4t": {
    "added": 244,
@@ -7646,6 +7957,7 @@
      3
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -7688,7 +8000,8 @@
    },
    "months": 2,
    "name": "sh4shv4t",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "shaurya2k06": {
    "added": 1407,
@@ -7698,6 +8011,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -7740,7 +8054,8 @@
    },
    "months": 1,
    "name": "Shaurya2k06",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "shivangsharma01": {
    "added": 26,
@@ -7754,6 +8069,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -7796,11 +8112,13 @@
    },
    "months": 1,
    "name": "shivangsharma01",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "shuaiyafei": {
    "added": 41,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -7843,7 +8161,8 @@
    },
    "months": 1,
    "name": "shuaiyafei",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "shubham-rasal": {
    "added": 458,
@@ -7857,6 +8176,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -7899,7 +8219,8 @@
    },
    "months": 2,
    "name": "Shubham-Rasal",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "shubhamojha1": {
    "added": 0,
@@ -7909,6 +8230,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -7951,11 +8273,13 @@
    },
    "months": 1,
    "name": "shubhamojha1",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "shylin26": {
    "added": 130,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -7998,7 +8322,8 @@
    },
    "months": 1,
    "name": "Shylin26",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "sohom-cs": {
    "added": 2720,
@@ -8008,8 +8333,10 @@
      6
     ]
    ],
+   "authors": 1,
    "badges": [
-    "First Brick"
+    "First Brick",
+    "First Review"
    ],
    "deleted": 123,
    "first": {
@@ -8050,7 +8377,8 @@
    },
    "months": 3,
    "name": "sohom-cs",
-   "reviewed": 1
+   "reviewed": 1,
+   "streak": 3
   },
   "spicysharkco": {
    "added": 912,
@@ -8064,6 +8392,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -8106,11 +8435,13 @@
    },
    "months": 1,
    "name": "spicysharkco",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "ssfdgsg": {
    "added": 228,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -8153,7 +8484,8 @@
    },
    "months": 1,
    "name": "ssfdgsg",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "stywzn": {
    "added": 759,
@@ -8167,6 +8499,7 @@
      3
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -8209,7 +8542,8 @@
    },
    "months": 1,
    "name": "stywzn",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "suntp": {
    "added": 636,
@@ -8219,6 +8553,7 @@
      5
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -8261,7 +8596,8 @@
    },
    "months": 2,
    "name": "suntp",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "suyi32": {
    "added": 3659,
@@ -8279,6 +8615,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -8321,7 +8658,8 @@
    },
    "months": 4,
    "name": "Suyi32",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "theminjunchoi": {
    "added": 3343,
@@ -8335,6 +8673,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -8377,7 +8716,8 @@
    },
    "months": 2,
    "name": "theminjunchoi",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "thundercloud12": {
    "added": 2120,
@@ -8387,6 +8727,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -8429,7 +8770,8 @@
    },
    "months": 1,
    "name": "Thundercloud12",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "tmchow": {
    "added": 27,
@@ -8443,6 +8785,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -8485,7 +8828,8 @@
    },
    "months": 1,
    "name": "tmchow",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "tokiospeed": {
    "added": 6,
@@ -8495,6 +8839,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -8537,7 +8882,8 @@
    },
    "months": 1,
    "name": "tokiospeed",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "tomhol": {
    "added": 168,
@@ -8547,6 +8893,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -8589,11 +8936,13 @@
    },
    "months": 1,
    "name": "tomhol",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "tomsen02": {
    "added": 235,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -8636,11 +8985,13 @@
    },
    "months": 1,
    "name": "tomsen02",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "trukhinyuri": {
    "added": 220,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -8683,7 +9034,8 @@
    },
    "months": 1,
    "name": "trukhinyuri",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "v-3604": {
    "added": 916,
@@ -8701,6 +9053,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -8743,7 +9096,8 @@
    },
    "months": 3,
    "name": "V-3604",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 3
   },
   "varungup90": {
    "added": 139791,
@@ -8769,10 +9123,15 @@
      3
     ]
    ],
+   "authors": 153,
    "badges": [
     "Year-Round Builder",
     "Code Guardian",
-    "Ship It"
+    "Ship It",
+    "On Fire",
+    "Team Player",
+    "First Brick",
+    "First Review"
    ],
    "deleted": 60266,
    "first": {
@@ -8813,7 +9172,8 @@
    },
    "months": 12,
    "name": "varungup90",
-   "reviewed": 645
+   "reviewed": 645,
+   "streak": 12
   },
   "vatsalyatandon": {
    "added": 2014,
@@ -8827,8 +9187,10 @@
      1
     ]
    ],
+   "authors": 7,
    "badges": [
-    "First Brick"
+    "First Brick",
+    "First Review"
    ],
    "deleted": 252,
    "first": {
@@ -8869,7 +9231,8 @@
    },
    "months": 2,
    "name": "vatsalyatandon",
-   "reviewed": 7
+   "reviewed": 7,
+   "streak": 2
   },
   "vidit-lab": {
    "added": 451,
@@ -8883,6 +9246,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -8925,7 +9289,8 @@
    },
    "months": 1,
    "name": "Vidit-lab",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "vie-serendipity": {
    "added": 73,
@@ -8935,6 +9300,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -8977,7 +9343,8 @@
    },
    "months": 1,
    "name": "vie-serendipity",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "weichenxu923": {
    "added": 492,
@@ -8987,6 +9354,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -9029,7 +9397,8 @@
    },
    "months": 1,
    "name": "weichenxu923",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "wguo7": {
    "added": 1291,
@@ -9043,6 +9412,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -9085,7 +9455,8 @@
    },
    "months": 2,
    "name": "wguo7",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "whalepark": {
    "added": 14416,
@@ -9099,8 +9470,10 @@
      1
     ]
    ],
+   "authors": 1,
    "badges": [
-    "First Brick"
+    "First Brick",
+    "First Review"
    ],
    "deleted": 1405,
    "first": {
@@ -9141,7 +9514,8 @@
    },
    "months": 3,
    "name": "whalepark",
-   "reviewed": 2
+   "reviewed": 2,
+   "streak": 3
   },
   "wieghx": {
    "added": 411,
@@ -9151,6 +9525,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -9193,11 +9568,13 @@
    },
    "months": 1,
    "name": "wieghx",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "wuyan-zs": {
    "added": 746,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -9240,7 +9617,8 @@
    },
    "months": 1,
    "name": "wuyan-zs",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "xiaoyu-xyz": {
    "added": 427,
@@ -9250,6 +9628,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -9292,7 +9671,8 @@
    },
    "months": 1,
    "name": "xiaoyu-xyz",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "xiedeyantu": {
    "added": 143,
@@ -9306,6 +9686,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -9348,7 +9729,8 @@
    },
    "months": 1,
    "name": "xiedeyantu",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "xieus": {
    "added": 75,
@@ -9358,6 +9740,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -9400,11 +9783,13 @@
    },
    "months": 1,
    "name": "xieus",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "xvchris": {
    "added": 38,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -9447,7 +9832,8 @@
    },
    "months": 1,
    "name": "xvchris",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "yahavb": {
    "added": 1217,
@@ -9461,6 +9847,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -9503,7 +9890,8 @@
    },
    "months": 2,
    "name": "yahavb",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "yang1032": {
    "added": 2634,
@@ -9517,6 +9905,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -9559,7 +9948,8 @@
    },
    "months": 4,
    "name": "Yang1032",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "yaojiejia": {
    "added": 2939,
@@ -9573,6 +9963,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -9615,7 +10006,8 @@
    },
    "months": 2,
    "name": "yaojiejia",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "yaokaiy": {
    "added": 464,
@@ -9625,6 +10017,7 @@
      4
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -9667,7 +10060,8 @@
    },
    "months": 1,
    "name": "yaokaiy",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "yasas-sri": {
    "added": 3027,
@@ -9677,6 +10071,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -9719,7 +10114,8 @@
    },
    "months": 1,
    "name": "Yasas-Sri",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "yigitcan-ozturk": {
    "added": 299,
@@ -9733,6 +10129,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -9775,7 +10172,8 @@
    },
    "months": 1,
    "name": "yigitcan-ozturk",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "yisususu": {
    "added": 40,
@@ -9789,6 +10187,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -9831,7 +10230,8 @@
    },
    "months": 1,
    "name": "yisususu",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "young-1231": {
    "added": 50,
@@ -9841,6 +10241,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -9883,7 +10284,8 @@
    },
    "months": 1,
    "name": "Young-1231",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "yujun-qian6": {
    "added": 570,
@@ -9893,8 +10295,10 @@
      2
     ]
    ],
+   "authors": 1,
    "badges": [
-    "First Brick"
+    "First Brick",
+    "First Review"
    ],
    "deleted": 131,
    "first": {
@@ -9935,7 +10339,8 @@
    },
    "months": 2,
    "name": "Yujun-Qian6",
-   "reviewed": 1
+   "reviewed": 1,
+   "streak": 1
   },
   "yumestk": {
    "added": 140,
@@ -9949,6 +10354,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -9991,7 +10397,8 @@
    },
    "months": 1,
    "name": "yumestk",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "zedongh": {
    "added": 221,
@@ -10009,6 +10416,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -10051,7 +10459,8 @@
    },
    "months": 2,
    "name": "zedongh",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "zeyu-zeyu": {
    "added": 30048,
@@ -10073,8 +10482,10 @@
      1
     ]
    ],
+   "authors": 3,
    "badges": [
-    "First Brick"
+    "First Brick",
+    "First Review"
    ],
    "deleted": 5221,
    "first": {
@@ -10115,7 +10526,8 @@
    },
    "months": 4,
    "name": "Zeyu-ZEYU",
-   "reviewed": 9
+   "reviewed": 9,
+   "streak": 4
   },
   "zhangjyr": {
    "added": 48462,
@@ -10137,9 +10549,11 @@
      1
     ]
    ],
+   "authors": 14,
    "badges": [
     "Team Player",
-    "First Brick"
+    "First Brick",
+    "First Review"
    ],
    "deleted": 7859,
    "first": {
@@ -10180,7 +10594,8 @@
    },
    "months": 8,
    "name": "zhangjyr",
-   "reviewed": 30
+   "reviewed": 30,
+   "streak": 5
   },
   "zhutong196": {
    "added": 72,
@@ -10190,6 +10605,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -10232,11 +10648,13 @@
    },
    "months": 2,
    "name": "zhutong196",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 2
   },
   "zhuyanhuazhuyanhua": {
    "added": 0,
    "approvers": [],
+   "authors": 1,
    "badges": [
     "First Review"
    ],
@@ -10279,7 +10697,8 @@
    },
    "months": 1,
    "name": "zhuyanhuazhuyanhua",
-   "reviewed": 1
+   "reviewed": 1,
+   "streak": 1
   },
   "zilinfg": {
    "added": 45,
@@ -10289,6 +10708,7 @@
      1
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -10331,7 +10751,8 @@
    },
    "months": 1,
    "name": "zilinfg",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "zlg-codes": {
    "added": 271,
@@ -10341,6 +10762,7 @@
      2
     ]
    ],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -10383,11 +10805,13 @@
    },
    "months": 1,
    "name": "zlg-codes",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   },
   "zupengwang": {
    "added": 878,
    "approvers": [],
+   "authors": 0,
    "badges": [
     "First Brick"
    ],
@@ -10430,8 +10854,18 @@
    },
    "months": 1,
    "name": "zupengwang",
-   "reviewed": 0
+   "reviewed": 0,
+   "streak": 1
   }
+ },
+ "rules": {
+  "Code Guardian": "Review more than 100 distinct PRs by others.",
+  "First Brick": "Have at least one PR merged this year.",
+  "First Review": "Submit a review on someone else\u2019s PR this year.",
+  "On Fire": "Be active for at least 6 consecutive months.",
+  "Ship It": "Have more than 50 of your PRs merged.",
+  "Team Player": "Review PRs by at least 10 different authors.",
+  "Year-Round Builder": "Be active in all 12 months."
  },
  "year": "2026"
 }

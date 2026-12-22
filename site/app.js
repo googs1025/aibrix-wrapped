@@ -6,6 +6,56 @@ const query = new URLSearchParams(location.search);
 if (query.get("year") === "2025") $("#year").value = "2025";
 $("#user").value = query.get("user") || "";
 
+function updateAchievements(row, snapshot) {
+  const values = achievementStats(row);
+  const rules = [
+    ...row.badges,
+    ...Object.keys(snapshot.rules).filter((name) => !row.badges.includes(name)),
+  ];
+  const score = row.badges.length + " of " + rules.length + " unlocked";
+  $("#score").textContent =
+    "@" + row.name + " · " + snapshot.year + " · " + score;
+  $("#badge-list").replaceChildren(
+    ...rules.map((badge) => {
+      const li = document.createElement("li");
+      const earned = row.badges.includes(badge);
+      li.classList.toggle("earned", earned);
+      const title = document.createElement("b");
+      title.textContent = (earned ? "✓ " : "○ ") + badge;
+      title.setAttribute(
+        "aria-label",
+        badge + (earned ? ", unlocked" : ", locked"),
+      );
+      const stat = document.createElement("span");
+      stat.textContent = values[badge];
+      const detail = document.createElement("small");
+      detail.textContent = snapshot.rules[badge];
+      li.append(title, stat, detail);
+      return li;
+    }),
+  );
+  $("#achievements").setAttribute(
+    "aria-label",
+    "Achievements: " + score + ". View details",
+  );
+  $("#achievements").style.top =
+    ((row.approvers.length ? 1243 : 977) / $("canvas").height) * 100 + "%";
+}
+$("#achievements").onclick = () => $("#guide").showModal();
+$("#dismiss").onclick = () => $("#guide").close();
+$("#guide").onclick = (e) => {
+  const dialog = e.currentTarget;
+  if (e.target !== dialog) return;
+  const { left, right, top, bottom } = dialog.getBoundingClientRect();
+  if (
+    e.clientX < left ||
+    e.clientX > right ||
+    e.clientY < top ||
+    e.clientY > bottom
+  )
+    dialog.close();
+};
+
 function username() {
   return $("#user").value.trim().replace(/^@/, "").trim().toLowerCase();
 }
@@ -31,7 +81,7 @@ function resetCard() {
 
 async function loadYear(year) {
   if (!cache.has(year)) {
-    const response = await fetch("./" + year + ".json?v=5");
+    const response = await fetch("./" + year + ".json?v=6");
     if (!response.ok) throw new Error("snapshot unavailable");
     cache.set(year, await response.json());
   }
@@ -187,6 +237,7 @@ async function show(suggestions = false) {
     if (id !== version) return;
     const preview = $("canvas");
     preview.height = canvas.height;
+    updateAchievements(row, snapshot);
     preview.getContext("2d").drawImage(canvas, 0, 0);
     const first = row.first;
     const kind = row.merged ? "First brick" : "First review";
