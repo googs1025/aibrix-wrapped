@@ -1,11 +1,9 @@
-"""Turn the local GitHub response into a compact public snapshot."""
+"""Build the public yearbook from merge and review events in UTC."""
 import json
 import sys
 from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
-
-from components import TITLES, classify
 
 
 def login(actor):
@@ -15,62 +13,75 @@ def login(actor):
     return None if name.endswith('[bot]') or name == 'ghost' else name
 
 
+def badges(merged, reviewed, months, authors):
+    earned = []
+    if len(months) == 12:
+        earned.append('Year-Round Builder')
+    if reviewed > 100:
+        earned.append('Code Guardian')
+    if merged > 50:
+        earned.append('Ship It')
+    if len(months) < 12 and any(set(range(i, i + 6)) <= months for i in range(1, 8)):
+        earned.append('On Fire')
+    if authors >= 10:
+        earned.append('Team Player')
+    if merged:
+        earned.append('First Brick')
+    elif reviewed:
+        earned.append('First Review')
+    return earned[:3]
+
+
 def aggregate(prs, year):
     def profile():
-        return dict(merged=0, reviewed=set(), months=set(), added=0, deleted=0,
-                    approvers=Counter(), areas=Counter(), features=defaultdict(Counter), types=Counter())
+        return dict(merges=[], reviews=[], months=set(), authors=set(),
+                    added=0, deleted=0, approvers=Counter())
 
     people = defaultdict(profile)
     for pr in prs:
         author = login(pr['author'])
         merged = pr['mergedAt'] or ''
         approved = set()
+        first_reviews = {}
         for review in pr['reviews']['nodes']:
             reviewer = login(review['author'])
             when = review['submittedAt']
             if not reviewer or reviewer == author or not when:
                 continue
             if when[:4] == year:
-                people[reviewer]['reviewed'].add(pr['number'])
-                people[reviewer]['months'].add(when[:7])
+                people[reviewer]['months'].add(int(when[5:7]))
+                first_reviews[reviewer] = min(when, first_reviews.get(reviewer, when))
             if review['state'] == 'APPROVED' and when <= merged:
                 approved.add(reviewer)
+        for reviewer, when in first_reviews.items():
+            people[reviewer]['reviews'].append((when, pr['number'], pr['title']))
+            if author:
+                people[reviewer]['authors'].add(author)
         if not author or merged[:4] != year:
             continue
         person = people[author]
-        person['merged'] += 1
+        person['merges'].append((merged, pr['number'], pr['title']))
         person['added'] += pr['additions']
         person['deleted'] += pr['deletions']
-        person['months'].add(merged[:7])
+        person['months'].add(int(merged[5:7]))
         person['approvers'].update(approved)
-        files = pr['files']
-        if not files or len(files['nodes']) != files['totalCount']:
-            raise ValueError(f"Incomplete files for PR {pr['number']}")
-        matches, formats = classify(pr)
-        person['areas'].update({area for area, _ in matches})
-        person['types'].update(formats)
-        for area, feature in matches:
-            if feature:
-                person['features'][area][feature] += 1
 
-    def top(counts, limit):
-        return sorted(counts.items(), key=lambda kv: (-kv[1], kv[0].lower()))[:limit]
+    def monthly(events):
+        counts = Counter(int(timestamp[5:7]) for timestamp, _, _ in events)
+        return [counts[i] for i in range(1, 13)]
 
     result = {}
     for name, row in people.items():
-        row['months'] = len(row['months'])
-        row['reviewed'] = len(row['reviewed'])
-        row['approvers'] = top(row['approvers'], 5)
-        row['areas'] = top(row['areas'], 3)
-        row['features'] = {area: [feature for feature, _ in top(row['features'][area], 3)]
-                           for area, _ in row['areas']}
-        row['types'] = top(row['types'], len(row['types']))
-        if row['reviewed']:
-            row['types'].append(('Review', row['reviewed']))
-        role = 'Community Builder' if row['merged'] else 'Code Guardian'
-        if row['areas']:
-            role = TITLES[row['areas'][0][0]]
-        row.update(name=name, role=role)
+        merges = row.pop('merges')
+        reviews = row.pop('reviews')
+        months = row.pop('months')
+        date, number, title = min(merges or reviews)
+        row['first'] = dict(date=date[:10], number=number, title=title)
+        row['badges'] = badges(len(merges), len(reviews), months, len(row.pop('authors')))
+        row['monthly'] = dict(merged=monthly(merges), reviewed=monthly(reviews))
+        row['approvers'] = sorted(row['approvers'].items(),
+                                  key=lambda item: (-item[1], item[0].lower()))[:5]
+        row.update(name=name, months=len(months), merged=len(merges), reviewed=len(reviews))
         result[name.lower()] = row
     return result
 
@@ -85,4 +96,4 @@ if __name__ == '__main__':
     date = min(stamp.date().isoformat(), year + '-12-31')
     data = dict(date=date, year=year, people=people)
     Path('site', year + '.json').write_text(json.dumps(data, sort_keys=True, indent=1)+'\n')
-    print(year, len(people), people.get('googs1025'))
+    print(year, len(people), 'contributors')

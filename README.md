@@ -2,7 +2,7 @@
 
 [Open the yearbook](https://googs1025.github.io/aibrix-wrapped/) · [Example card](https://googs1025.github.io/aibrix-wrapped/?year=2026&user=googs1025)
 
-An independent community project for contributors to [vllm-project/aibrix](https://github.com/vllm-project/aibrix). Enter a GitHub username, choose 2025 or 2026, then download a 1080 × 1350 PNG or copy the card link. Touch devices with Web Share can share an image or link directly.
+An independent community project for contributors to [vllm-project/aibrix](https://github.com/vllm-project/aibrix). Enter a GitHub username, choose 2025 or 2026, then download a 1080 px wide PNG or copy the card link. Touch devices with Web Share can share an image or link directly.
 
 Each square on the contributor wall represents one person. Brighter colors mean more months with a merge or review. Hover to explore, click or tap to pin a profile, then select **View card**. Typing an exact username highlights its square. Clearing the input resets the selection.
 
@@ -31,13 +31,12 @@ Only publish the site directory. Raw responses stay in the ignored .cache direct
 
 ## What counts
 
-- UTC calendar years. We scan public PRs ordered by last update and paginate their reviews and changed paths. Missing identities, bot accounts identified by GitHub and self-reviews are excluded.
+- UTC calendar years. We scan public PRs ordered by last update and paginate their reviews. Missing identities, bot accounts identified by GitHub and self-reviews are excluded.
 - Merged PRs count by merge date. Additions and deletions sum GitHub's per-PR diff totals including docs, generated files and tests.
 - Reviews count distinct PRs by other authors with a submitted review during the year, including comment reviews. Ordinary issue comments do not count. An active month contains at least one merge or submitted review.
 - Up to five approvers appear by distinct merged PRs with a recorded approval by merge time. Multiple people may approve one PR. GitHub may later dismiss or remove reviews.
-- Top Components ranks up to three functional areas by distinct merged PRs. Each PR counts once per area, even when both a guide and tests mention the feature. Up to three subfeatures appear per area. Ties sort alphabetically. The leading area gives the informal title.
-- [Feature rules](components.py) recognize named components across implementation, documentation, samples, tests and workflows. Generated client and CRD paths are skipped. PR titles and area labels help with generic paths. For otherwise unmatched documentation and samples, the collector checks added headings and YAML resource kinds when GitHub supplies a patch. Shared infrastructure and community paths are fallbacks. Unmatched changes still count toward totals. File names are evidence of a topic, not a measure of effort or ownership.
-- Contribution Types lists the formats touched by merged PRs plus Review for submitted reviews of other authors' work. Review-only contributors receive Code Guardian.
+- Monthly activity counts a reviewed PR once in the month of the first submitted review that year. Later reviews still count for active months. First Brick links to the earliest merge in the selected year. People with no merges get their earliest review instead.
+- Cards show at most three badges, in priority order. Year-Round Builder requires all 12 active months, Code Guardian more than 100 distinct PRs reviewed, Ship It more than 50 merges, On Fire six consecutive active months short of the full year, and Team Player reviews for at least ten distinct authors. First Brick or First Review fills a remaining spot.
 - Data reflects public records available at collection time. Names, approvals and totals may change. Report discrepancies in this repository with a public PR link and year.
 
 ## Smoke test

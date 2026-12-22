@@ -9,43 +9,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Autoscaling",
-     1
-    ],
-    [
-     "Gateway & Routing",
-     1
-    ],
-    [
-     "Model Management",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 29,
-   "features": {
-    "Autoscaling": [
-     "PodAutoscaler"
-    ],
-    "Gateway & Routing": [
-     "Gateway"
-    ],
-    "Model Management": [
-     "Model Adapter"
-    ]
+   "first": {
+    "date": "2025-02-28",
+    "number": 763,
+    "title": "[Bug] fix: correct non-inherited context"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "Abirdcfly",
-   "reviewed": 0,
-   "role": "Elasticity Engineer",
-   "types": [
-    [
-     "Code",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "ae86zhizhi": {
    "added": 17869,
@@ -67,98 +73,96 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Gateway & Routing",
-     6
-    ],
-    [
-     "Inference Runtime",
-     3
-    ],
-    [
-     "KV Cache",
-     2
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 1652,
-   "features": {
-    "Gateway & Routing": [
-     "Prefix Cache",
-     "Gateway"
-    ],
-    "Inference Runtime": [
-     "Engine Integration"
-    ],
-    "KV Cache": [
-     "KV Events",
-     "KV Cache"
-    ]
+   "first": {
+    "date": "2025-07-08",
+    "number": 1262,
+    "title": "[Bug] Optimize prefix cache hashing to O(N) via block-hash same as vllm"
    },
    "merged": 6,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 2,
    "name": "ae86zhizhi",
-   "reviewed": 0,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "Code",
-     6
-    ],
-    [
-     "Testing",
-     5
-    ],
-    [
-     "Documentation",
-     4
-    ],
-    [
-     "CI/CD",
-     2
-    ]
-   ]
+   "reviewed": 0
   },
   "aspirin96": {
    "added": 1005,
    "approvers": [],
-   "areas": [
-    [
-     "Gateway & Routing",
-     1
-    ],
-    [
-     "KV Cache",
-     1
-    ],
-    [
-     "Model Management",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 162,
-   "features": {
-    "Gateway & Routing": [
-     "Gateway"
-    ],
-    "KV Cache": [
-     "KV Cache"
-    ],
-    "Model Management": [
-     "Model Adapter"
-    ]
+   "first": {
+    "date": "2025-01-03",
+    "number": 544,
+    "title": "add lora schedulers - bin pack, least latency, least throughput, random"
    },
    "merged": 2,
+   "monthly": {
+    "merged": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "Aspirin96",
-   "reviewed": 0,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "Code",
-     2
-    ]
-   ]
+   "reviewed": 0
   },
   "atakli": {
    "added": 1,
@@ -168,27 +172,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Autoscaling",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 1,
-   "features": {
-    "Autoscaling": []
+   "first": {
+    "date": "2025-09-16",
+    "number": 1574,
+    "title": "Update the broken link related to vllm metrics"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "atakli",
-   "reviewed": 0,
-   "role": "Elasticity Engineer",
-   "types": [
-    [
-     "Documentation",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "autopear": {
    "added": 113,
@@ -198,58 +224,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Gateway & Routing",
-     2
-    ],
-    [
-     "KV Cache",
-     1
-    ],
-    [
-     "Model Management",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 94,
-   "features": {
-    "Gateway & Routing": [
-     "Gateway",
-     "Prefix Cache",
-     "Routing"
-    ],
-    "KV Cache": [
-     "KV Cache",
-     "KV Events"
-    ],
-    "Model Management": [
-     "Model Adapter"
-    ]
+   "first": {
+    "date": "2025-08-02",
+    "number": 1362,
+    "title": "Replace some hard-coded strings with pkg/constants/model.go "
    },
    "merged": 2,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 3,
    "name": "autopear",
-   "reviewed": 6,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "Code",
-     2
-    ],
-    [
-     "CI/CD",
-     1
-    ],
-    [
-     "Testing",
-     1
-    ],
-    [
-     "Review",
-     6
-    ]
-   ]
+   "reviewed": 6
   },
   "baozixiaoxixi": {
    "added": 51,
@@ -259,43 +276,49 @@
      3
     ]
    ],
-   "areas": [
-    [
-     "Autoscaling",
-     1
-    ],
-    [
-     "KV Cache",
-     1
-    ],
-    [
-     "Observability",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 59,
-   "features": {
-    "Autoscaling": [
-     "PodAutoscaler"
-    ],
-    "KV Cache": [
-     "KV Cache"
-    ],
-    "Observability": [
-     "Metrics"
-    ]
+   "first": {
+    "date": "2025-09-29",
+    "number": 1608,
+    "title": "Use EnqueueRequestsFromMapFunc for KVCache controller"
    },
    "merged": 3,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 2,
    "name": "baozixiaoxixi",
-   "reviewed": 0,
-   "role": "Elasticity Engineer",
-   "types": [
-    [
-     "Code",
-     3
-    ]
-   ]
+   "reviewed": 0
   },
   "bigerous": {
    "added": 46,
@@ -309,85 +332,143 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Workload Orchestration",
-     2
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 4,
-   "features": {
-    "Workload Orchestration": [
-     "StormService"
-    ]
+   "first": {
+    "date": "2025-08-14",
+    "number": 1442,
+    "title": "[Bug] stormservice's headless service not set ownerRef"
    },
    "merged": 2,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "bigerous",
-   "reviewed": 0,
-   "role": "Service Orchestrator",
-   "types": [
-    [
-     "Code",
-     2
-    ],
-    [
-     "Testing",
-     2
-    ]
-   ]
+   "reviewed": 0
   },
   "brosoul": {
    "added": 0,
    "approvers": [],
-   "areas": [],
+   "badges": [
+    "First Review"
+   ],
    "deleted": 0,
-   "features": {},
+   "first": {
+    "date": "2025-01-02",
+    "number": 544,
+    "title": "add lora schedulers - bin pack, least latency, least throughput, random"
+   },
    "merged": 0,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "brosoul",
-   "reviewed": 2,
-   "role": "Code Guardian",
-   "types": [
-    [
-     "Review",
-     2
-    ]
-   ]
+   "reviewed": 2
   },
   "cabrinha": {
    "added": 292,
    "approvers": [],
-   "areas": [
-    [
-     "Gateway & Routing",
-     1
-    ],
-    [
-     "Observability",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 237,
-   "features": {
-    "Gateway & Routing": [
-     "Gateway"
-    ],
-    "Observability": [
-     "Metrics"
-    ]
+   "first": {
+    "date": "2025-12-10",
+    "number": 1828,
+    "title": "[helm]: Include default helpers, rename using fullname"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "cabrinha",
-   "reviewed": 0,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "CI/CD",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "chentaoyu-sjtu": {
    "added": 0,
@@ -397,29 +478,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Developer Platform",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 1,
-   "features": {
-    "Developer Platform": [
-     "CLI"
-    ]
+   "first": {
+    "date": "2025-10-17",
+    "number": 1672,
+    "title": "[CLI] Fix replicate args assignment in main.go"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "ChenTaoyu-SJTU",
-   "reviewed": 0,
-   "role": "Developer Tools Builder",
-   "types": [
-    [
-     "Code",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "chethanuk": {
    "added": 1644,
@@ -433,31 +534,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Gateway & Routing",
-     2
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 173,
-   "features": {
-    "Gateway & Routing": [
-     "Gateway",
-     "Prefix Cache",
-     "Routing"
-    ]
+   "first": {
+    "date": "2025-09-22",
+    "number": 1558,
+    "title": "[Misc] Add tests for FallbackRouter"
    },
    "merged": 2,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "chethanuk",
-   "reviewed": 0,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "Testing",
-     2
-    ]
-   ]
+   "reviewed": 0
   },
   "cr7258": {
    "added": 1,
@@ -467,27 +586,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Infrastructure",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 0,
-   "features": {
-    "Infrastructure": []
+   "first": {
+    "date": "2025-03-21",
+    "number": 893,
+    "title": "[Bug] fix install script PATH environment variable"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "cr7258",
-   "reviewed": 0,
-   "role": "Infrastructure Builder",
-   "types": [
-    [
-     "Code",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "dczhu": {
    "added": 496,
@@ -501,48 +642,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Inference Runtime",
-     2
-    ],
-    [
-     "Gateway & Routing",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 5,
-   "features": {
-    "Gateway & Routing": [
-     "Gateway"
-    ],
-    "Inference Runtime": [
-     "Engine Integration"
-    ]
+   "first": {
+    "date": "2025-11-21",
+    "number": 1783,
+    "title": "Fix sglang/vllm NIXL RDMA issues with PD disaggregation"
    },
    "merged": 3,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     1
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     2,
+     0
+    ]
+   },
    "months": 3,
    "name": "dczhu",
-   "reviewed": 6,
-   "role": "Runtime Engineer",
-   "types": [
-    [
-     "CI/CD",
-     2
-    ],
-    [
-     "Examples",
-     1
-    ],
-    [
-     "Testing",
-     1
-    ],
-    [
-     "Review",
-     6
-    ]
-   ]
+   "reviewed": 6
   },
   "deepam02": {
    "added": 68,
@@ -552,34 +694,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Workload Orchestration",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 11,
-   "features": {
-    "Workload Orchestration": [
-     "RayCluster",
-     "StormService"
-    ]
+   "first": {
+    "date": "2025-11-28",
+    "number": 1789,
+    "title": "[Misc] Shorten hash length from 10 to 6 chars to mitigate 63-char name limit"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "Deepam02",
-   "reviewed": 0,
-   "role": "Service Orchestrator",
-   "types": [
-    [
-     "Code",
-     1
-    ],
-    [
-     "Testing",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "denghom": {
    "added": 449,
@@ -593,33 +750,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Gateway & Routing",
-     2
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 18,
-   "features": {
-    "Gateway & Routing": [
-     "Gateway"
-    ]
+   "first": {
+    "date": "2025-10-31",
+    "number": 1716,
+    "title": "[Misc]Add unit tests related to gateway server"
    },
    "merged": 3,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 3,
    "name": "DengHom",
-   "reviewed": 0,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "Testing",
-     3
-    ],
-    [
-     "Code",
-     2
-    ]
-   ]
+   "reviewed": 0
   },
   "didier-durand": {
    "added": 14,
@@ -629,40 +802,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Batch Inference",
-     1
-    ],
-    [
-     "KV Cache",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 14,
-   "features": {
-    "Batch Inference": [
-     "Batch Processing"
-    ],
-    "KV Cache": [
-     "KV Cache"
-    ]
+   "first": {
+    "date": "2025-06-13",
+    "number": 1190,
+    "title": "Docs: fixing various text issues"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "didier-durand",
-   "reviewed": 0,
-   "role": "Batch Engineer",
-   "types": [
-    [
-     "Documentation",
-     1
-    ],
-    [
-     "Examples",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "dittops": {
    "added": 292,
@@ -676,71 +858,96 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Model Management",
-     2
-    ],
-    [
-     "Community",
-     1
-    ],
-    [
-     "Gateway & Routing",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 255,
-   "features": {
-    "Community": [],
-    "Gateway & Routing": [
-     "Gateway"
-    ],
-    "Model Management": [
-     "Model Adapter"
-    ]
+   "first": {
+    "date": "2025-05-23",
+    "number": 1128,
+    "title": "[Docs] Update typo for installation command"
    },
    "merged": 3,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 2,
    "name": "dittops",
-   "reviewed": 0,
-   "role": "Control Plane Architect",
-   "types": [
-    [
-     "Code",
-     2
-    ],
-    [
-     "Documentation",
-     1
-    ],
-    [
-     "Examples",
-     1
-    ],
-    [
-     "Testing",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "duli2012": {
    "added": 0,
    "approvers": [],
-   "areas": [],
+   "badges": [
+    "First Review"
+   ],
    "deleted": 0,
-   "features": {},
+   "first": {
+    "date": "2025-04-18",
+    "number": 947,
+    "title": "End-to-end script for workload runnning process"
+   },
    "merged": 0,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     3,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 2,
    "name": "duli2012",
-   "reviewed": 5,
-   "role": "Code Guardian",
-   "types": [
-    [
-     "Review",
-     5
-    ]
-   ]
+   "reviewed": 5
   },
   "dwyaneshi": {
    "added": 51059,
@@ -758,63 +965,51 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "KV Cache",
-     59
-    ],
-    [
-     "Inference Runtime",
-     20
-    ],
-    [
-     "Infrastructure",
-     1
-    ]
+   "badges": [
+    "Ship It",
+    "On Fire",
+    "Team Player"
    ],
    "deleted": 6189,
-   "features": {
-    "Inference Runtime": [
-     "Engine Integration",
-     "Runtime"
-    ],
-    "Infrastructure": [],
-    "KV Cache": [
-     "KV Cache",
-     "Cache Offloading"
-    ]
+   "first": {
+    "date": "2025-01-31",
+    "number": 623,
+    "title": "[Doc] feature description for distributed kv cache"
    },
    "merged": 63,
+   "monthly": {
+    "merged": [
+     1,
+     2,
+     0,
+     0,
+     14,
+     2,
+     17,
+     13,
+     3,
+     7,
+     4,
+     0
+    ],
+    "reviewed": [
+     0,
+     1,
+     0,
+     1,
+     6,
+     1,
+     2,
+     2,
+     0,
+     2,
+     3,
+     2
+    ]
+   },
    "months": 11,
    "name": "DwyaneShi",
-   "reviewed": 20,
-   "role": "Memory Architect",
-   "types": [
-    [
-     "Code",
-     51
-    ],
-    [
-     "Testing",
-     16
-    ],
-    [
-     "Documentation",
-     15
-    ],
-    [
-     "CI/CD",
-     9
-    ],
-    [
-     "Examples",
-     5
-    ],
-    [
-     "Review",
-     20
-    ]
-   ]
+   "reviewed": 20
   },
   "elizabetht": {
    "added": 107,
@@ -824,27 +1019,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Community",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 116,
-   "features": {
-    "Community": []
+   "first": {
+    "date": "2025-07-28",
+    "number": 1339,
+    "title": "[Docs] Refactor local development from quick start"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "elizabetht",
-   "reviewed": 0,
-   "role": "Community Builder",
-   "types": [
-    [
-     "Documentation",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "eltociear": {
    "added": 2,
@@ -854,29 +1071,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Batch Inference",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 2,
-   "features": {
-    "Batch Inference": [
-     "Batch Processing"
-    ]
+   "first": {
+    "date": "2025-02-24",
+    "number": 736,
+    "title": "[Misc] update scheduler.py"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "eltociear",
-   "reviewed": 0,
-   "role": "Batch Engineer",
-   "types": [
-    [
-     "Code",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "emmanuel-ferdman": {
    "added": 10,
@@ -886,20 +1123,49 @@
      1
     ]
    ],
-   "areas": [],
+   "badges": [
+    "First Brick"
+   ],
    "deleted": 10,
-   "features": {},
+   "first": {
+    "date": "2025-05-30",
+    "number": 1161,
+    "title": "Modernize logger interface"
+   },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "emmanuel-ferdman",
-   "reviewed": 0,
-   "role": "Community Builder",
-   "types": [
-    [
-     "Code",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "epsilon314": {
    "added": 1993,
@@ -913,75 +1179,96 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Workload Orchestration",
-     3
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 96,
-   "features": {
-    "Workload Orchestration": [
-     "RoleSet",
-     "PodSet",
-     "StormService"
-    ]
+   "first": {
+    "date": "2025-08-05",
+    "number": 1402,
+    "title": "[Bug] ensure retry not ready roleset"
    },
    "merged": 3,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     1,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 3,
    "name": "Epsilon314",
-   "reviewed": 2,
-   "role": "Service Orchestrator",
-   "types": [
-    [
-     "Code",
-     3
-    ],
-    [
-     "CI/CD",
-     1
-    ],
-    [
-     "Testing",
-     1
-    ],
-    [
-     "Review",
-     2
-    ]
-   ]
+   "reviewed": 2
   },
   "firebook": {
    "added": 116,
    "approvers": [],
-   "areas": [
-    [
-     "Gateway & Routing",
-     3
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 32,
-   "features": {
-    "Gateway & Routing": [
-     "Gateway",
-     "Routing"
-    ]
+   "first": {
+    "date": "2025-05-28",
+    "number": 1145,
+    "title": "[Bug] fix: error when parse stop param in completion body"
    },
    "merged": 3,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 3,
    "name": "firebook",
-   "reviewed": 0,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "Code",
-     3
-    ],
-    [
-     "Testing",
-     3
-    ]
-   ]
+   "reviewed": 0
   },
   "gangmuk": {
    "added": 11709,
@@ -999,63 +1286,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Autoscaling",
-     5
-    ],
-    [
-     "Gateway & Routing",
-     5
-    ],
-    [
-     "Infrastructure",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 1516,
-   "features": {
-    "Autoscaling": [
-     "APA",
-     "KPA",
-     "PodAutoscaler"
-    ],
-    "Gateway & Routing": [
-     "Gateway",
-     "Prefix Cache",
-     "Routing"
-    ],
-    "Infrastructure": [
-     "Deployment"
-    ]
+   "first": {
+    "date": "2025-02-04",
+    "number": 625,
+    "title": "[Docs] Updated autoscaling doc"
    },
    "merged": 15,
+   "monthly": {
+    "merged": [
+     0,
+     9,
+     5,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     1,
+     2,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 4,
    "name": "gangmuk",
-   "reviewed": 5,
-   "role": "Elasticity Engineer",
-   "types": [
-    [
-     "Code",
-     12
-    ],
-    [
-     "Documentation",
-     6
-    ],
-    [
-     "Examples",
-     2
-    ],
-    [
-     "Testing",
-     2
-    ],
-    [
-     "Review",
-     5
-    ]
-   ]
+   "reviewed": 5
   },
   "gaocegege": {
    "added": 3,
@@ -1065,33 +1338,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Community",
-     2
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 3,
-   "features": {
-    "Community": [
-     "Governance"
-    ]
+   "first": {
+    "date": "2025-02-24",
+    "number": 731,
+    "title": "[readme] Fix wrong link"
    },
    "merged": 2,
+   "monthly": {
+    "merged": [
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 2,
    "name": "gaocegege",
-   "reviewed": 2,
-   "role": "Community Builder",
-   "types": [
-    [
-     "Documentation",
-     2
-    ],
-    [
-     "Review",
-     2
-    ]
-   ]
+   "reviewed": 2
   },
   "gcalmettes": {
    "added": 13,
@@ -1101,40 +1390,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Autoscaling",
-     1
-    ],
-    [
-     "Gateway & Routing",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 13,
-   "features": {
-    "Autoscaling": [
-     "PodAutoscaler"
-    ],
-    "Gateway & Routing": [
-     "Gateway"
-    ]
+   "first": {
+    "date": "2025-06-14",
+    "number": 1193,
+    "title": "[Docs] update development instructions to new make commands"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "gcalmettes",
-   "reviewed": 0,
-   "role": "Elasticity Engineer",
-   "types": [
-    [
-     "CI/CD",
-     1
-    ],
-    [
-     "Documentation",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "googs1025": {
    "added": 9194,
@@ -1152,69 +1450,51 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Gateway & Routing",
-     20
-    ],
-    [
-     "Workload Orchestration",
-     19
-    ],
-    [
-     "Autoscaling",
-     12
-    ]
+   "badges": [
+    "Ship It",
+    "On Fire",
+    "Team Player"
    ],
    "deleted": 1217,
-   "features": {
-    "Autoscaling": [
-     "PodAutoscaler",
-     "APA",
-     "KPA"
-    ],
-    "Gateway & Routing": [
-     "Gateway",
-     "Routing",
-     "Prefix Cache"
-    ],
-    "Workload Orchestration": [
-     "StormService",
-     "RoleSet",
-     "PodSet"
-    ]
+   "first": {
+    "date": "2025-03-27",
+    "number": 908,
+    "title": "[Misc] chore: remove unnecessary check for pod is zero"
    },
    "merged": 69,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     3,
+     8,
+     9,
+     5,
+     3,
+     12,
+     10,
+     10,
+     6,
+     3
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     3,
+     4,
+     1,
+     3,
+     14,
+     17,
+     14,
+     15,
+     10
+    ]
+   },
    "months": 10,
    "name": "googs1025",
-   "reviewed": 81,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "Code",
-     50
-    ],
-    [
-     "Testing",
-     23
-    ],
-    [
-     "CI/CD",
-     16
-    ],
-    [
-     "Documentation",
-     7
-    ],
-    [
-     "Examples",
-     4
-    ],
-    [
-     "Review",
-     81
-    ]
-   ]
+   "reviewed": 81
   },
   "haitwang-cloud": {
    "added": 229,
@@ -1224,37 +1504,49 @@
      2
     ]
    ],
-   "areas": [
-    [
-     "Gateway & Routing",
-     1
-    ],
-    [
-     "Infrastructure",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 34,
-   "features": {
-    "Gateway & Routing": [
-     "Gateway"
-    ],
-    "Infrastructure": [
-     "Deployment",
-     "Helm"
-    ]
+   "first": {
+    "date": "2025-06-26",
+    "number": 1230,
+    "title": "[Docs]: add advanced kubernetes deployment examples"
    },
    "merged": 2,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 2,
    "name": "haitwang-cloud",
-   "reviewed": 0,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "Documentation",
-     2
-    ]
-   ]
+   "reviewed": 0
   },
   "happyandslow": {
    "added": 10886,
@@ -1280,62 +1572,50 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Inference Runtime",
-     4
-    ],
-    [
-     "Gateway & Routing",
-     3
-    ],
-    [
-     "Observability",
-     3
-    ]
+   "badges": [
+    "On Fire",
+    "First Brick"
    ],
    "deleted": 4472,
-   "features": {
-    "Gateway & Routing": [
-     "Gateway",
-     "Routing"
-    ],
-    "Inference Runtime": [
-     "Engine Integration",
-     "Model Download"
-    ],
-    "Observability": [
-     "Monitoring",
-     "Metrics"
-    ]
+   "first": {
+    "date": "2025-01-21",
+    "number": 569,
+    "title": "Add request length for traces"
    },
    "merged": 50,
+   "monthly": {
+    "merged": [
+     1,
+     3,
+     9,
+     16,
+     8,
+     4,
+     4,
+     2,
+     1,
+     2,
+     0,
+     0
+    ],
+    "reviewed": [
+     1,
+     0,
+     3,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0
+    ]
+   },
    "months": 10,
    "name": "happyandslow",
-   "reviewed": 7,
-   "role": "Runtime Engineer",
-   "types": [
-    [
-     "Code",
-     48
-    ],
-    [
-     "Documentation",
-     22
-    ],
-    [
-     "Examples",
-     2
-    ],
-    [
-     "Testing",
-     2
-    ],
-    [
-     "Review",
-     7
-    ]
-   ]
+   "reviewed": 7
   },
   "iceber": {
    "added": 159,
@@ -1349,52 +1629,49 @@
      2
     ]
    ],
-   "areas": [
-    [
-     "Autoscaling",
-     3
-    ],
-    [
-     "Gateway & Routing",
-     3
-    ],
-    [
-     "Model Management",
-     3
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 127,
-   "features": {
-    "Autoscaling": [
-     "PodAutoscaler"
-    ],
-    "Gateway & Routing": [
-     "Routing",
-     "Gateway"
-    ],
-    "Model Management": [
-     "Model Adapter"
-    ]
+   "first": {
+    "date": "2025-04-02",
+    "number": 926,
+    "title": "[BUG] cache: handle DeletedFinalStateUnknown by the delete func"
    },
    "merged": 10,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     10,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "Iceber",
-   "reviewed": 0,
-   "role": "Elasticity Engineer",
-   "types": [
-    [
-     "Code",
-     9
-    ],
-    [
-     "Testing",
-     3
-    ],
-    [
-     "CI/CD",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "jeffwan": {
    "added": 136646,
@@ -1420,69 +1697,51 @@
      2
     ]
    ],
-   "areas": [
-    [
-     "Gateway & Routing",
-     45
-    ],
-    [
-     "KV Cache",
-     44
-    ],
-    [
-     "Autoscaling",
-     40
-    ]
+   "badges": [
+    "Year-Round Builder",
+    "Code Guardian",
+    "Ship It"
    ],
    "deleted": 14888,
-   "features": {
-    "Autoscaling": [
-     "PodAutoscaler",
-     "APA",
-     "KPA"
-    ],
-    "Gateway & Routing": [
-     "Gateway",
-     "Routing",
-     "Prefix Cache"
-    ],
-    "KV Cache": [
-     "KV Cache",
-     "Cache Offloading",
-     "KV Events"
-    ]
+   "first": {
+    "date": "2025-01-08",
+    "number": 556,
+    "title": "Support absolute path as lora adapter artifact path"
    },
    "merged": 190,
+   "monthly": {
+    "merged": [
+     16,
+     23,
+     17,
+     11,
+     19,
+     6,
+     27,
+     31,
+     12,
+     17,
+     9,
+     2
+    ],
+    "reviewed": [
+     26,
+     40,
+     34,
+     27,
+     41,
+     26,
+     44,
+     45,
+     21,
+     25,
+     19,
+     14
+    ]
+   },
    "months": 12,
    "name": "Jeffwan",
-   "reviewed": 362,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "Code",
-     119
-    ],
-    [
-     "CI/CD",
-     75
-    ],
-    [
-     "Documentation",
-     66
-    ],
-    [
-     "Testing",
-     59
-    ],
-    [
-     "Examples",
-     28
-    ],
-    [
-     "Review",
-     362
-    ]
-   ]
+   "reviewed": 362
   },
   "jiahuipaung": {
    "added": 112,
@@ -1496,29 +1755,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Inference Runtime",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 5,
-   "features": {
-    "Inference Runtime": [
-     "Engine Integration"
-    ]
+   "first": {
+    "date": "2025-06-05",
+    "number": 1172,
+    "title": "[Docs] Add vllm-cpu local deployment guide to Quickstart"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "jiahuipaung",
-   "reviewed": 0,
-   "role": "Runtime Engineer",
-   "types": [
-    [
-     "Documentation",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "jiangxiaobin96": {
    "added": 342,
@@ -1532,40 +1811,49 @@
      3
     ]
    ],
-   "areas": [
-    [
-     "Gateway & Routing",
-     3
-    ],
-    [
-     "Autoscaling",
-     2
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 25,
-   "features": {
-    "Autoscaling": [
-     "PodAutoscaler"
-    ],
-    "Gateway & Routing": [
-     "Gateway"
-    ]
+   "first": {
+    "date": "2025-08-17",
+    "number": 1431,
+    "title": "Refactor to use single loop for least request pod selection"
    },
    "merged": 5,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     4,
+     1,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 2,
    "name": "jiangxiaobin96",
-   "reviewed": 0,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "Code",
-     3
-    ],
-    [
-     "Testing",
-     3
-    ]
-   ]
+   "reviewed": 0
   },
   "jolfr": {
    "added": 1561,
@@ -1575,46 +1863,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Infrastructure",
-     2
-    ],
-    [
-     "Community",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 7,
-   "features": {
-    "Community": [],
-    "Infrastructure": [
-     "Deployment"
-    ]
+   "first": {
+    "date": "2025-02-26",
+    "number": 744,
+    "title": "[Docs]: Fixed kubectl commands for install of components"
    },
    "merged": 3,
+   "monthly": {
+    "merged": [
+     0,
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 2,
    "name": "jolfr",
-   "reviewed": 0,
-   "role": "Infrastructure Builder",
-   "types": [
-    [
-     "Documentation",
-     2
-    ],
-    [
-     "CI/CD",
-     1
-    ],
-    [
-     "Examples",
-     1
-    ],
-    [
-     "Testing",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "jonathonshea": {
    "added": 2,
@@ -1624,24 +1915,49 @@
      1
     ]
    ],
-   "areas": [],
+   "badges": [
+    "First Brick"
+   ],
    "deleted": 2,
-   "features": {},
+   "first": {
+    "date": "2025-08-10",
+    "number": 1427,
+    "title": "[Bug] Corrected naming convention for AIBRIX_MODEL_GPU_PROFILE_CACHING_FLAG"
+   },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "JonathonShea",
-   "reviewed": 0,
-   "role": "Community Builder",
-   "types": [
-    [
-     "Code",
-     1
-    ],
-    [
-     "Documentation",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "justadogistaken": {
    "added": 6,
@@ -1651,51 +1967,96 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Gateway & Routing",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 1,
-   "features": {
-    "Gateway & Routing": [
-     "Prefix Cache"
-    ]
+   "first": {
+    "date": "2025-06-22",
+    "number": 1218,
+    "title": "fix prefix hash incorrect sometimes"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "justadogistaken",
-   "reviewed": 0,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "Code",
-     1
-    ],
-    [
-     "Testing",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "jwjwjw3": {
    "added": 7,
    "approvers": [],
-   "areas": [],
+   "badges": [
+    "First Brick"
+   ],
    "deleted": 3,
-   "features": {},
+   "first": {
+    "date": "2025-09-19",
+    "number": 1573,
+    "title": "[Bug] fix: unexpectedly high TTFT in benchmarks results of reasoning (Chain-of-Thought) LLMs"
+   },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "jwjwjw3",
-   "reviewed": 0,
-   "role": "Community Builder",
-   "types": [
-    [
-     "Code",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "kerthcet": {
    "added": 1303,
@@ -1705,60 +2066,49 @@
      8
     ]
    ],
-   "areas": [
-    [
-     "Model Management",
-     3
-    ],
-    [
-     "Autoscaling",
-     2
-    ],
-    [
-     "Infrastructure",
-     2
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 1396,
-   "features": {
-    "Autoscaling": [
-     "PodAutoscaler"
-    ],
-    "Infrastructure": [
-     "Build",
-     "CI/CD"
-    ],
-    "Model Management": [
-     "Model Adapter"
-    ]
+   "first": {
+    "date": "2025-02-17",
+    "number": 674,
+    "title": "fix api scheme"
    },
    "merged": 8,
+   "monthly": {
+    "merged": [
+     0,
+     7,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     2,
+     4,
+     4,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 5,
    "name": "kerthcet",
-   "reviewed": 12,
-   "role": "Control Plane Architect",
-   "types": [
-    [
-     "CI/CD",
-     5
-    ],
-    [
-     "Code",
-     5
-    ],
-    [
-     "Testing",
-     3
-    ],
-    [
-     "Documentation",
-     2
-    ],
-    [
-     "Review",
-     12
-    ]
-   ]
+   "reviewed": 12
   },
   "leafykn": {
    "added": 558,
@@ -1772,33 +2122,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "KV Cache",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 0,
-   "features": {
-    "KV Cache": [
-     "KV Cache"
-    ]
+   "first": {
+    "date": "2025-11-06",
+    "number": 1718,
+    "title": "feat: add EIC connector"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "Leafykn",
-   "reviewed": 0,
-   "role": "Memory Architect",
-   "types": [
-    [
-     "Code",
-     1
-    ],
-    [
-     "Documentation",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "learner0810": {
    "added": 8,
@@ -1808,20 +2174,49 @@
      1
     ]
    ],
-   "areas": [],
+   "badges": [
+    "First Brick"
+   ],
    "deleted": 12,
-   "features": {},
+   "first": {
+    "date": "2025-06-04",
+    "number": 1170,
+    "title": "Enhance the CRD existence check"
+   },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "learner0810",
-   "reviewed": 0,
-   "role": "Community Builder",
-   "types": [
-    [
-     "Code",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "legendtkl": {
    "added": 1,
@@ -1831,29 +2226,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Inference Runtime",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 1,
-   "features": {
-    "Inference Runtime": [
-     "Runtime"
-    ]
+   "first": {
+    "date": "2025-03-18",
+    "number": 870,
+    "title": "[Docs] fix typo in runtime feature page"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "legendtkl",
-   "reviewed": 0,
-   "role": "Runtime Engineer",
-   "types": [
-    [
-     "Documentation",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "lex1ng": {
    "added": 439,
@@ -1863,31 +2278,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Workload Orchestration",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 523,
-   "features": {
-    "Workload Orchestration": [
-     "PodSet",
-     "RoleSet",
-     "StormService"
-    ]
+   "first": {
+    "date": "2025-10-15",
+    "number": 1658,
+    "title": "[Misc] refactor roleSet test validation to use validation Package"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "lex1ng",
-   "reviewed": 0,
-   "role": "Service Orchestrator",
-   "types": [
-    [
-     "Testing",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "lx1036": {
    "added": 48,
@@ -1897,29 +2330,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Gateway & Routing",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 2,
-   "features": {
-    "Gateway & Routing": [
-     "Gateway"
-    ]
+   "first": {
+    "date": "2025-09-21",
+    "number": 1586,
+    "title": "[Feat] Enable redis password in helm chart"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "lx1036",
-   "reviewed": 0,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "CI/CD",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "mayooot": {
    "added": 230,
@@ -1933,40 +2386,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Gateway & Routing",
-     1
-    ],
-    [
-     "Workload Orchestration",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 35,
-   "features": {
-    "Gateway & Routing": [
-     "Gateway"
-    ],
-    "Workload Orchestration": [
-     "PodSet"
-    ]
+   "first": {
+    "date": "2025-08-25",
+    "number": 1496,
+    "title": "[Docs] Add `Using NodePort to Expose the Gateway API` section"
    },
    "merged": 2,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 2,
    "name": "mayooot",
-   "reviewed": 0,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "Code",
-     1
-    ],
-    [
-     "Documentation",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "modicodecraftsman": {
    "added": 972,
@@ -1976,34 +2438,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Gateway & Routing",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 12,
-   "features": {
-    "Gateway & Routing": [
-     "Gateway",
-     "Routing"
-    ]
+   "first": {
+    "date": "2025-06-26",
+    "number": 1217,
+    "title": "Add new test cases for gateway server"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "ModiCodeCraftsman",
-   "reviewed": 0,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "Code",
-     1
-    ],
-    [
-     "Testing",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "modiintel": {
    "added": 143,
@@ -2013,36 +2490,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Inference Runtime",
-     1
-    ],
-    [
-     "Workload Orchestration",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 11,
-   "features": {
-    "Inference Runtime": [
-     "Engine Integration"
-    ],
-    "Workload Orchestration": [
-     "RayCluster"
-    ]
+   "first": {
+    "date": "2025-04-08",
+    "number": 954,
+    "title": "fix: complete RayClusterFleet example for multi-node vLLM inference"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "ModiIntel",
-   "reviewed": 0,
-   "role": "Runtime Engineer",
-   "types": [
-    [
-     "Examples",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "mondaycha": {
    "added": 14,
@@ -2056,29 +2546,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Infrastructure",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 0,
-   "features": {
-    "Infrastructure": [
-     "Deployment"
-    ]
+   "first": {
+    "date": "2025-06-02",
+    "number": 1165,
+    "title": "[Bug] Fix image replacements in Kustomize files to support installation"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "MondayCha",
-   "reviewed": 0,
-   "role": "Infrastructure Builder",
-   "types": [
-    [
-     "CI/CD",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "my-git9": {
    "added": 151,
@@ -2088,51 +2598,49 @@
      5
     ]
    ],
-   "areas": [
-    [
-     "Gateway & Routing",
-     3
-    ],
-    [
-     "KV Cache",
-     1
-    ],
-    [
-     "Model Management",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 53,
-   "features": {
-    "Gateway & Routing": [
-     "Gateway"
-    ],
-    "KV Cache": [
-     "KV Cache"
-    ],
-    "Model Management": [
-     "Model Adapter"
-    ]
+   "first": {
+    "date": "2025-03-24",
+    "number": 895,
+    "title": "[Misc] Remove unused function in pkg/utils"
    },
    "merged": 5,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     1,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 4,
    "name": "my-git9",
-   "reviewed": 0,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "CI/CD",
-     3
-    ],
-    [
-     "Code",
-     2
-    ],
-    [
-     "Testing",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "n0gu-furiosa": {
    "added": 1,
@@ -2142,88 +2650,143 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Inference Runtime",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 1,
-   "features": {
-    "Inference Runtime": [
-     "Engine Integration"
-    ]
+   "first": {
+    "date": "2025-12-05",
+    "number": 1821,
+    "title": "[Docs] Fix typo at samples/disaggregation/vllm/README.md"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "n0gu-furiosa",
-   "reviewed": 0,
-   "role": "Runtime Engineer",
-   "types": [
-    [
-     "Examples",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "nadongjun": {
    "added": 1,
    "approvers": [],
-   "areas": [
-    [
-     "Community",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 1,
-   "features": {
-    "Community": [
-     "Contributor Guide"
-    ]
+   "first": {
+    "date": "2025-03-21",
+    "number": 890,
+    "title": "[Docs] Fix broken contributing guidelines link in README"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "nadongjun",
-   "reviewed": 0,
-   "role": "Community Builder",
-   "types": [
-    [
-     "Documentation",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "nicole-lihui": {
    "added": 12,
    "approvers": [],
-   "areas": [
-    [
-     "Autoscaling",
-     1
-    ],
-    [
-     "Observability",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 12,
-   "features": {
-    "Autoscaling": [
-     "PodAutoscaler"
-    ],
-    "Observability": []
+   "first": {
+    "date": "2025-07-09",
+    "number": 1270,
+    "title": "[Docs]fix: observability docs dashboard link 404"
    },
    "merged": 2,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "nicole-lihui",
-   "reviewed": 0,
-   "role": "Elasticity Engineer",
-   "types": [
-    [
-     "Documentation",
-     2
-    ]
-   ]
+   "reviewed": 0
   },
   "nurali-techie": {
    "added": 2357,
@@ -2241,62 +2804,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Autoscaling",
-     6
-    ],
-    [
-     "Community",
-     3
-    ],
-    [
-     "Model Management",
-     3
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 840,
-   "features": {
-    "Autoscaling": [
-     "PodAutoscaler",
-     "APA"
-    ],
-    "Community": [],
-    "Model Management": [
-     "Model Adapter"
-    ]
+   "first": {
+    "date": "2025-03-17",
+    "number": 867,
+    "title": "[Misc] support linux for vllm cpu local development"
    },
    "merged": 17,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     4,
+     6,
+     2
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
    "months": 6,
    "name": "nurali-techie",
-   "reviewed": 1,
-   "role": "Elasticity Engineer",
-   "types": [
-    [
-     "Testing",
-     10
-    ],
-    [
-     "Documentation",
-     6
-    ],
-    [
-     "Code",
-     5
-    ],
-    [
-     "CI/CD",
-     1
-    ],
-    [
-     "Examples",
-     1
-    ],
-    [
-     "Review",
-     1
-    ]
-   ]
+   "reviewed": 1
   },
   "nwangfw": {
    "added": 2550,
@@ -2314,63 +2864,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Gateway & Routing",
-     4
-    ],
-    [
-     "Inference Runtime",
-     4
-    ],
-    [
-     "Community",
-     3
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 103,
-   "features": {
-    "Community": [],
-    "Gateway & Routing": [
-     "Routing",
-     "Gateway"
-    ],
-    "Inference Runtime": [
-     "Engine Integration",
-     "Runtime"
-    ]
+   "first": {
+    "date": "2025-01-03",
+    "number": 545,
+    "title": "[Docs] heterogenous gpu docs added"
    },
    "merged": 12,
+   "monthly": {
+    "merged": [
+     4,
+     3,
+     1,
+     0,
+     0,
+     0,
+     3,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     1,
+     2,
+     0,
+     0,
+     0,
+     0,
+     3,
+     3,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 5,
    "name": "nwangfw",
-   "reviewed": 9,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "Documentation",
-     6
-    ],
-    [
-     "Code",
-     3
-    ],
-    [
-     "Examples",
-     3
-    ],
-    [
-     "Testing",
-     3
-    ],
-    [
-     "CI/CD",
-     2
-    ],
-    [
-     "Review",
-     9
-    ]
-   ]
+   "reviewed": 9
   },
   "omerap12": {
    "added": 3764,
@@ -2384,61 +2920,49 @@
      9
     ]
    ],
-   "areas": [
-    [
-     "Autoscaling",
-     7
-    ],
-    [
-     "Gateway & Routing",
-     6
-    ],
-    [
-     "Workload Orchestration",
-     4
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 808,
-   "features": {
-    "Autoscaling": [
-     "PodAutoscaler",
-     "KPA"
-    ],
-    "Gateway & Routing": [
-     "Gateway"
-    ],
-    "Workload Orchestration": [
-     "StormService",
-     "RoleSet"
-    ]
+   "first": {
+    "date": "2025-07-14",
+    "number": 1282,
+    "title": "[Misc] Improve the unit test coverage of stormservice controller"
    },
    "merged": 22,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     3,
+     10,
+     4,
+     5,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     2,
+     4,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 4,
    "name": "omerap12",
-   "reviewed": 7,
-   "role": "Elasticity Engineer",
-   "types": [
-    [
-     "Code",
-     11
-    ],
-    [
-     "Testing",
-     9
-    ],
-    [
-     "CI/CD",
-     5
-    ],
-    [
-     "Documentation",
-     2
-    ],
-    [
-     "Review",
-     7
-    ]
-   ]
+   "reviewed": 7
   },
   "omrishiv": {
    "added": 12,
@@ -2448,29 +2972,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Infrastructure",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 3,
-   "features": {
-    "Infrastructure": [
-     "Deployment"
-    ]
+   "first": {
+    "date": "2025-10-02",
+    "number": 1626,
+    "title": "[Docs] update aws documentation to include AI on EKS AIBrix deployment"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "omrishiv",
-   "reviewed": 0,
-   "role": "Infrastructure Builder",
-   "types": [
-    [
-     "Documentation",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "pierdipi": {
    "added": 13,
@@ -2480,29 +3024,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Inference Runtime",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 4,
-   "features": {
-    "Inference Runtime": [
-     "Engine Integration"
-    ]
+   "first": {
+    "date": "2025-03-01",
+    "number": 764,
+    "title": "[Misc] Parametrize Makefile for mocked vLLM apps"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "pierDipi",
-   "reviewed": 0,
-   "role": "Runtime Engineer",
-   "types": [
-    [
-     "Code",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "rayne-li": {
    "added": 770,
@@ -2516,69 +3080,96 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Gateway & Routing",
-     3
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 13,
-   "features": {
-    "Gateway & Routing": [
-     "Gateway",
-     "Routing"
-    ]
+   "first": {
+    "date": "2025-12-01",
+    "number": 1804,
+    "title": "[Feature]: Add external-filter in Header for advanced routing"
    },
    "merged": 3,
-   "months": 1,
-   "name": "rayne-Li",
-   "reviewed": 0,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "Documentation",
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
      3
     ],
-    [
-     "Code",
-     2
-    ],
-    [
-     "Testing",
-     2
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
     ]
-   ]
+   },
+   "months": 1,
+   "name": "rayne-Li",
+   "reviewed": 0
   },
   "rngzhi": {
    "added": 61,
    "approvers": [],
-   "areas": [
-    [
-     "Workload Orchestration",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 0,
-   "features": {
-    "Workload Orchestration": [
-     "StormService"
-    ]
+   "first": {
+    "date": "2025-07-15",
+    "number": 1285,
+    "title": "[Docs] Add documentation for StormService"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "rngzhi",
-   "reviewed": 1,
-   "role": "Service Orchestrator",
-   "types": [
-    [
-     "Documentation",
-     1
-    ],
-    [
-     "Review",
-     1
-    ]
-   ]
+   "reviewed": 1
   },
   "ronaldosaheki": {
    "added": 473,
@@ -2592,33 +3183,49 @@
      2
     ]
    ],
-   "areas": [
-    [
-     "Inference Runtime",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 115,
-   "features": {
-    "Inference Runtime": [
-     "Model Download"
-    ]
+   "first": {
+    "date": "2025-03-20",
+    "number": 886,
+    "title": "[Misc] Fix plot_workload to pass dirname to makedirs"
    },
    "merged": 4,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 3,
    "name": "ronaldosaheki",
-   "reviewed": 0,
-   "role": "Runtime Engineer",
-   "types": [
-    [
-     "Code",
-     4
-    ],
-    [
-     "Testing",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "rudeigerc": {
    "added": 4,
@@ -2628,47 +3235,49 @@
      2
     ]
    ],
-   "areas": [
-    [
-     "Inference Runtime",
-     1
-    ],
-    [
-     "Infrastructure",
-     1
-    ],
-    [
-     "Observability",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 3,
-   "features": {
-    "Inference Runtime": [
-     "Engine Integration"
-    ],
-    "Infrastructure": [
-     "CI/CD"
-    ],
-    "Observability": [
-     "Monitoring"
-    ]
+   "first": {
+    "date": "2025-07-18",
+    "number": 1301,
+    "title": "[CI] Disable docker push images workflow in forked repositories"
    },
    "merged": 2,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 2,
    "name": "rudeigerc",
-   "reviewed": 0,
-   "role": "Runtime Engineer",
-   "types": [
-    [
-     "CI/CD",
-     1
-    ],
-    [
-     "Code",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "runzhen": {
    "added": 16,
@@ -2682,107 +3291,143 @@
      2
     ]
    ],
-   "areas": [
-    [
-     "Gateway & Routing",
-     3
-    ],
-    [
-     "KV Cache",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 6,
-   "features": {
-    "Gateway & Routing": [
-     "Gateway",
-     "Prefix Cache",
-     "Routing"
-    ],
-    "KV Cache": [
-     "KV Cache"
-    ]
+   "first": {
+    "date": "2025-03-24",
+    "number": 896,
+    "title": "[Docs] Fix tpm and rpm typo in gateway-plugins.rst"
    },
    "merged": 4,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     2,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 3,
    "name": "runzhen",
-   "reviewed": 0,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "Code",
-     3
-    ],
-    [
-     "Documentation",
-     1
-    ],
-    [
-     "Testing",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "rzwei": {
    "added": 0,
    "approvers": [],
-   "areas": [],
+   "badges": [
+    "First Review"
+   ],
    "deleted": 0,
-   "features": {},
+   "first": {
+    "date": "2025-11-04",
+    "number": 1718,
+    "title": "feat: add EIC connector"
+   },
    "merged": 0,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
    "months": 1,
    "name": "rzwei",
-   "reviewed": 1,
-   "role": "Code Guardian",
-   "types": [
-    [
-     "Review",
-     1
-    ]
-   ]
+   "reviewed": 1
   },
   "sanmuny": {
    "added": 141,
    "approvers": [],
-   "areas": [
-    [
-     "Batch Inference",
-     1
-    ],
-    [
-     "Gateway & Routing",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 50,
-   "features": {
-    "Batch Inference": [
-     "Batch Processing"
-    ],
-    "Gateway & Routing": [
-     "Gateway",
-     "Routing"
-    ]
+   "first": {
+    "date": "2025-12-12",
+    "number": 1837,
+    "title": "[feat]: support rerank models"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "sanmuny",
-   "reviewed": 0,
-   "role": "Batch Engineer",
-   "types": [
-    [
-     "CI/CD",
-     1
-    ],
-    [
-     "Code",
-     1
-    ],
-    [
-     "Testing",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "scarlet25151": {
    "added": 358,
@@ -2792,44 +3437,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Autoscaling",
-     1
-    ],
-    [
-     "Observability",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 3,
-   "features": {
-    "Autoscaling": [
-     "PodAutoscaler"
-    ],
-    "Observability": [
-     "Metrics"
-    ]
+   "first": {
+    "date": "2025-01-02",
+    "number": 548,
+    "title": "[Docs] fix: update the parameters instruction in readme"
    },
    "merged": 3,
+   "monthly": {
+    "merged": [
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 3,
    "name": "scarlet25151",
-   "reviewed": 0,
-   "role": "Elasticity Engineer",
-   "types": [
-    [
-     "Code",
-     2
-    ],
-    [
-     "Documentation",
-     1
-    ],
-    [
-     "Testing",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "sceneryback": {
    "added": 21,
@@ -2839,47 +3489,96 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Gateway & Routing",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 4,
-   "features": {
-    "Gateway & Routing": [
-     "Gateway"
-    ]
+   "first": {
+    "date": "2025-11-27",
+    "number": 1806,
+    "title": "[Bug] use redis auth in helm chart if redis pwd is enabled"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "sceneryback",
-   "reviewed": 0,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "CI/CD",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "scwgoire": {
    "added": 0,
    "approvers": [],
-   "areas": [],
+   "badges": [
+    "First Review"
+   ],
    "deleted": 0,
-   "features": {},
+   "first": {
+    "date": "2025-06-19",
+    "number": 1208,
+    "title": "[API] add support for embeddings api"
+   },
    "merged": 0,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "scwgoire",
-   "reviewed": 1,
-   "role": "Code Guardian",
-   "types": [
-    [
-     "Review",
-     1
-    ]
-   ]
+   "reviewed": 1
   },
   "sherlockkenan": {
    "added": 10,
@@ -2889,29 +3588,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "KV Cache",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 3,
-   "features": {
-    "KV Cache": [
-     "KV Cache"
-    ]
+   "first": {
+    "date": "2025-11-12",
+    "number": 1748,
+    "title": "[Bug]: fix infinistore(rdma) exists/delete to avoid TCP interleaving"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "sherlockkenan",
-   "reviewed": 0,
-   "role": "Memory Architect",
-   "types": [
-    [
-     "Code",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "sleepylgod": {
    "added": 1123,
@@ -2921,33 +3640,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Gateway & Routing",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 0,
-   "features": {
-    "Gateway & Routing": [
-     "Gateway"
-    ]
+   "first": {
+    "date": "2025-10-31",
+    "number": 1353,
+    "title": "[feat] Add Session-Aware Scheduling Logic"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "SleepyLGod",
-   "reviewed": 0,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "Code",
-     1
-    ],
-    [
-     "Testing",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "songguyang": {
    "added": 4,
@@ -2957,47 +3692,96 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Infrastructure",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 1,
-   "features": {
-    "Infrastructure": [
-     "Deployment"
-    ]
+   "first": {
+    "date": "2025-03-12",
+    "number": 850,
+    "title": "Bump AIBrix version to v0.2.1 for standalone distributed inference"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "SongGuyang",
-   "reviewed": 0,
-   "role": "Infrastructure Builder",
-   "types": [
-    [
-     "CI/CD",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "sovmatrixac": {
    "added": 0,
    "approvers": [],
-   "areas": [],
+   "badges": [
+    "First Review"
+   ],
    "deleted": 0,
-   "features": {},
+   "first": {
+    "date": "2025-07-18",
+    "number": 1303,
+    "title": "[Feature] KVCache: add Pris connector"
+   },
    "merged": 0,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "sovmatrixac",
-   "reviewed": 1,
-   "role": "Code Guardian",
-   "types": [
-    [
-     "Review",
-     1
-    ]
-   ]
+   "reviewed": 1
   },
   "supermohit": {
    "added": 1,
@@ -3007,72 +3791,143 @@
      1
     ]
    ],
-   "areas": [],
+   "badges": [
+    "First Brick"
+   ],
    "deleted": 1,
-   "features": {},
+   "first": {
+    "date": "2025-04-22",
+    "number": 992,
+    "title": "[Docs]: Fixed Broken link for tutorials"
+   },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "SuperMohit",
-   "reviewed": 0,
-   "role": "Community Builder",
-   "types": [
-    [
-     "Documentation",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "terrytangyuan": {
    "added": 1,
    "approvers": [],
-   "areas": [
-    [
-     "Community",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 1,
-   "features": {
-    "Community": []
+   "first": {
+    "date": "2025-02-26",
+    "number": 746,
+    "title": "docs: Fix link to license"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "terrytangyuan",
-   "reviewed": 0,
-   "role": "Community Builder",
-   "types": [
-    [
-     "Documentation",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "thomasjpfan": {
    "added": 1,
    "approvers": [],
-   "areas": [
-    [
-     "Model Management",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 1,
-   "features": {
-    "Model Management": [
-     "Model Adapter"
-    ]
+   "first": {
+    "date": "2025-03-21",
+    "number": 883,
+    "title": "[Docs] Link to dynamic lora from docs"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "thomasjpfan",
-   "reviewed": 0,
-   "role": "Control Plane Architect",
-   "types": [
-    [
-     "Documentation",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "tianzhiqiang3": {
    "added": 49,
@@ -3082,29 +3937,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Autoscaling",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 46,
-   "features": {
-    "Autoscaling": [
-     "PodAutoscaler"
-    ]
+   "first": {
+    "date": "2025-09-15",
+    "number": 1566,
+    "title": "Add multi-metrics-source-support for hpa"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "tianzhiqiang3",
-   "reviewed": 0,
-   "role": "Elasticity Engineer",
-   "types": [
-    [
-     "Code",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "tylergillson": {
    "added": 0,
@@ -3114,29 +3989,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Gateway & Routing",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 2,
-   "features": {
-    "Gateway & Routing": [
-     "Gateway"
-    ]
+   "first": {
+    "date": "2025-10-01",
+    "number": 1615,
+    "title": "Bug: remove duplicate labels that prevent flux helm-controller from deploying the aibrix chart"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "TylerGillson",
-   "reviewed": 0,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "CI/CD",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "vaaandark": {
    "added": 3,
@@ -3146,27 +4041,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Infrastructure",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 0,
-   "features": {
-    "Infrastructure": []
+   "first": {
+    "date": "2025-03-12",
+    "number": 856,
+    "title": "[Misc] Resolve symlink ambiguity when generating codes"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "vaaandark",
-   "reviewed": 0,
-   "role": "Infrastructure Builder",
-   "types": [
-    [
-     "Code",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "varungup90": {
    "added": 8882,
@@ -3184,67 +4101,51 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Gateway & Routing",
-     43
-    ],
-    [
-     "Infrastructure",
-     16
-    ],
-    [
-     "Model Management",
-     6
-    ]
+   "badges": [
+    "Year-Round Builder",
+    "Ship It",
+    "Team Player"
    ],
    "deleted": 2565,
-   "features": {
-    "Gateway & Routing": [
-     "Gateway",
-     "Routing",
-     "Prefix Cache"
-    ],
-    "Infrastructure": [
-     "CI/CD",
-     "Build",
-     "Deployment"
-    ],
-    "Model Management": [
-     "Model Adapter"
-    ]
+   "first": {
+    "date": "2025-01-03",
+    "number": 550,
+    "title": "Fix race condition in cache"
    },
    "merged": 68,
+   "monthly": {
+    "merged": [
+     16,
+     11,
+     12,
+     7,
+     8,
+     3,
+     4,
+     4,
+     2,
+     1,
+     0,
+     0
+    ],
+    "reviewed": [
+     9,
+     5,
+     16,
+     16,
+     12,
+     15,
+     8,
+     2,
+     6,
+     0,
+     1,
+     5
+    ]
+   },
    "months": 12,
    "name": "varungup90",
-   "reviewed": 95,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "Code",
-     49
-    ],
-    [
-     "CI/CD",
-     35
-    ],
-    [
-     "Testing",
-     26
-    ],
-    [
-     "Documentation",
-     10
-    ],
-    [
-     "Examples",
-     2
-    ],
-    [
-     "Review",
-     95
-    ]
-   ]
+   "reviewed": 95
   },
   "venkat2811": {
    "added": 5498,
@@ -3258,58 +4159,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Gateway & Routing",
-     5
-    ],
-    [
-     "Observability",
-     2
-    ],
-    [
-     "Infrastructure",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 931,
-   "features": {
-    "Gateway & Routing": [
-     "Gateway",
-     "Routing",
-     "Prefix Cache"
-    ],
-    "Infrastructure": [
-     "Build"
-    ],
-    "Observability": [
-     "Metrics",
-     "Monitoring"
-    ]
+   "first": {
+    "date": "2025-04-20",
+    "number": 964,
+    "title": "[Feature]: introducing a basic VTC router in gateway plugin to start supporting fairness based routing"
    },
    "merged": 6,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     2,
+     1,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 3,
    "name": "Venkat2811",
-   "reviewed": 0,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "Code",
-     6
-    ],
-    [
-     "CI/CD",
-     5
-    ],
-    [
-     "Testing",
-     4
-    ],
-    [
-     "Documentation",
-     3
-    ]
-   ]
+   "reviewed": 0
   },
   "vie-serendipity": {
    "added": 882,
@@ -3319,52 +4211,49 @@
      3
     ]
    ],
-   "areas": [
-    [
-     "Workload Orchestration",
-     2
-    ],
-    [
-     "Autoscaling",
-     1
-    ],
-    [
-     "Gateway & Routing",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 102,
-   "features": {
-    "Autoscaling": [
-     "PodAutoscaler"
-    ],
-    "Gateway & Routing": [
-     "Gateway",
-     "Prefix Cache"
-    ],
-    "Workload Orchestration": [
-     "RoleSet"
-    ]
+   "first": {
+    "date": "2025-03-14",
+    "number": 860,
+    "title": "[Misc]: sync hpa status to podAutoScaler"
    },
    "merged": 4,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 4,
    "name": "vie-serendipity",
-   "reviewed": 2,
-   "role": "Service Orchestrator",
-   "types": [
-    [
-     "Code",
-     3
-    ],
-    [
-     "Testing",
-     2
-    ],
-    [
-     "Review",
-     2
-    ]
-   ]
+   "reviewed": 2
   },
   "weapons97": {
    "added": 10,
@@ -3374,29 +4263,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Inference Runtime",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 5,
-   "features": {
-    "Inference Runtime": [
-     "Runtime"
-    ]
+   "first": {
+    "date": "2025-04-24",
+    "number": 990,
+    "title": "Update add redis pass for client"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "weapons97",
-   "reviewed": 0,
-   "role": "Runtime Engineer",
-   "types": [
-    [
-     "Code",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "windsonsea": {
    "added": 69,
@@ -3406,24 +4315,49 @@
      1
     ]
    ],
-   "areas": [],
+   "badges": [
+    "First Brick"
+   ],
    "deleted": 43,
-   "features": {},
+   "first": {
+    "date": "2025-05-29",
+    "number": 1150,
+    "title": "[Doc] Improve samples/volcano-engine/README.md"
+   },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 2,
    "name": "windsonsea",
-   "reviewed": 1,
-   "role": "Community Builder",
-   "types": [
-    [
-     "Examples",
-     1
-    ],
-    [
-     "Review",
-     1
-    ]
-   ]
+   "reviewed": 1
   },
   "xieus": {
    "added": 22,
@@ -3433,51 +4367,96 @@
      2
     ]
    ],
-   "areas": [
-    [
-     "Community",
-     2
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 3,
-   "features": {
-    "Community": [
-     "Governance"
-    ]
+   "first": {
+    "date": "2025-02-21",
+    "number": 725,
+    "title": "[Docs] Update Readme with new links and blog post, and update white paper"
    },
    "merged": 2,
+   "monthly": {
+    "merged": [
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     2,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0,
+     1,
+     0
+    ]
+   },
    "months": 5,
    "name": "xieus",
-   "reviewed": 5,
-   "role": "Community Builder",
-   "types": [
-    [
-     "Documentation",
-     2
-    ],
-    [
-     "Review",
-     5
-    ]
-   ]
+   "reviewed": 5
   },
   "xuanjinlong": {
    "added": 0,
    "approvers": [],
-   "areas": [],
+   "badges": [
+    "First Review"
+   ],
    "deleted": 0,
-   "features": {},
+   "first": {
+    "date": "2025-07-18",
+    "number": 1303,
+    "title": "[Feature] KVCache: add Pris connector"
+   },
    "merged": 0,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "Xuanjinlong",
-   "reviewed": 1,
-   "role": "Code Guardian",
-   "types": [
-    [
-     "Review",
-     1
-    ]
-   ]
+   "reviewed": 1
   },
   "xunzhuo": {
    "added": 2302,
@@ -3491,88 +4470,96 @@
      4
     ]
    ],
-   "areas": [
-    [
-     "Gateway & Routing",
-     5
-    ],
-    [
-     "KV Cache",
-     3
-    ],
-    [
-     "Inference Runtime",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 1711,
-   "features": {
-    "Gateway & Routing": [
-     "Gateway",
-     "Prefix Cache",
-     "Routing"
-    ],
-    "Inference Runtime": [
-     "Engine Integration"
-    ],
-    "KV Cache": [
-     "KV Cache"
-    ]
+   "first": {
+    "date": "2025-03-07",
+    "number": 810,
+    "title": "[Refactor]: gateway-plugins ext-proc server codebase"
    },
    "merged": 8,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     5,
+     0,
+     0,
+     3,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     3,
+     2,
+     0,
+     3,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 4,
    "name": "Xunzhuo",
-   "reviewed": 10,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "Code",
-     5
-    ],
-    [
-     "Documentation",
-     2
-    ],
-    [
-     "Testing",
-     2
-    ],
-    [
-     "CI/CD",
-     1
-    ],
-    [
-     "Review",
-     10
-    ]
-   ]
+   "reviewed": 10
   },
   "xvoron": {
    "added": 27,
    "approvers": [],
-   "areas": [
-    [
-     "Inference Runtime",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 10,
-   "features": {
-    "Inference Runtime": [
-     "Runtime"
-    ]
+   "first": {
+    "date": "2025-10-30",
+    "number": 1708,
+    "title": "[BUG] fix: aibrix_benchmark streaming issue #1674"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "xvoron",
-   "reviewed": 0,
-   "role": "Runtime Engineer",
-   "types": [
-    [
-     "Code",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "yaegaki1erika": {
    "added": 39,
@@ -3582,20 +4569,49 @@
      1
     ]
    ],
-   "areas": [],
+   "badges": [
+    "First Brick"
+   ],
    "deleted": 18,
-   "features": {},
+   "first": {
+    "date": "2025-07-23",
+    "number": 1313,
+    "title": "[feat] Support dynamic metrics port via model.aibrix.ai/metric-port label"
+   },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "Yaegaki1Erika",
-   "reviewed": 0,
-   "role": "Community Builder",
-   "types": [
-    [
-     "Code",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "yapple": {
    "added": 67,
@@ -3605,44 +4621,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Inference Runtime",
-     1
-    ],
-    [
-     "KV Cache",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 0,
-   "features": {
-    "Inference Runtime": [
-     "Engine Integration"
-    ],
-    "KV Cache": [
-     "KV Cache"
-    ]
+   "first": {
+    "date": "2025-10-29",
+    "number": 1705,
+    "title": "[Integration] add AIBrix KVCache x SGLang dockerfile"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     1,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 3,
    "name": "yapple",
-   "reviewed": 2,
-   "role": "Runtime Engineer",
-   "types": [
-    [
-     "Code",
-     1
-    ],
-    [
-     "Documentation",
-     1
-    ],
-    [
-     "Review",
-     2
-    ]
-   ]
+   "reviewed": 2
   },
   "yyzxw": {
    "added": 16,
@@ -3656,51 +4677,49 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Gateway & Routing",
-     2
-    ],
-    [
-     "Inference Runtime",
-     1
-    ],
-    [
-     "KV Cache",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 9,
-   "features": {
-    "Gateway & Routing": [
-     "Gateway"
-    ],
-    "Inference Runtime": [
-     "Runtime"
-    ],
-    "KV Cache": [
-     "KV Cache"
-    ]
+   "first": {
+    "date": "2025-05-27",
+    "number": 1139,
+    "title": "[Docs] fix: update example yaml ai runtime tag to v0.3.0"
    },
    "merged": 4,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     2,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 2,
    "name": "yyzxw",
-   "reviewed": 0,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "Documentation",
-     3
-    ],
-    [
-     "Code",
-     1
-    ],
-    [
-     "Examples",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "zhangjyr": {
    "added": 36108,
@@ -3722,67 +4741,50 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Gateway & Routing",
-     11
-    ],
-    [
-     "Batch Inference",
-     5
-    ],
-    [
-     "Autoscaling",
-     3
-    ]
+   "badges": [
+    "On Fire",
+    "First Brick"
    ],
    "deleted": 3979,
-   "features": {
-    "Autoscaling": [
-     "PodAutoscaler",
-     "KPA"
-    ],
-    "Batch Inference": [
-     "Batch API",
-     "Batch Processing"
-    ],
-    "Gateway & Routing": [
-     "Gateway",
-     "Routing",
-     "Prefix Cache"
-    ]
+   "first": {
+    "date": "2025-01-21",
+    "number": 554,
+    "title": "Gateway plugin report total incoming requests and pending requests"
    },
    "merged": 19,
+   "monthly": {
+    "merged": [
+     2,
+     2,
+     4,
+     1,
+     1,
+     1,
+     3,
+     0,
+     2,
+     2,
+     1,
+     0
+    ],
+    "reviewed": [
+     2,
+     2,
+     0,
+     1,
+     0,
+     1,
+     1,
+     0,
+     0,
+     2,
+     0,
+     0
+    ]
+   },
    "months": 10,
    "name": "zhangjyr",
-   "reviewed": 9,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "Code",
-     15
-    ],
-    [
-     "Testing",
-     12
-    ],
-    [
-     "Documentation",
-     8
-    ],
-    [
-     "CI/CD",
-     6
-    ],
-    [
-     "Examples",
-     3
-    ],
-    [
-     "Review",
-     9
-    ]
-   ]
+   "reviewed": 9
   },
   "zhengkezhou1": {
    "added": 266,
@@ -3792,65 +4794,96 @@
      1
     ]
    ],
-   "areas": [
-    [
-     "Gateway & Routing",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 1,
-   "features": {
-    "Gateway & Routing": [
-     "Gateway",
-     "Prefix Cache"
-    ]
+   "first": {
+    "date": "2025-08-30",
+    "number": 1502,
+    "title": "[Misc]chore: ignore auto-generated ` _version.py` file"
    },
    "merged": 2,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     1,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 2,
    "name": "zhengkezhou1",
-   "reviewed": 0,
-   "role": "Traffic Maestro",
-   "types": [
-    [
-     "Code",
-     2
-    ],
-    [
-     "Testing",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "zhenyu-02": {
    "added": 1746,
    "approvers": [],
-   "areas": [
-    [
-     "Autoscaling",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 1,
-   "features": {
-    "Autoscaling": [
-     "PodAutoscaler"
-    ]
+   "first": {
+    "date": "2025-10-21",
+    "number": 1682,
+    "title": "[Misc] Add Integration Test Utilities for PodAutoscaler Controller"
    },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "zhenyu-02",
-   "reviewed": 0,
-   "role": "Elasticity Engineer",
-   "types": [
-    [
-     "Code",
-     1
-    ],
-    [
-     "Testing",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "zhixian82": {
    "added": 213,
@@ -3864,42 +4897,49 @@
      2
     ]
    ],
-   "areas": [
-    [
-     "Workload Orchestration",
-     4
-    ],
-    [
-     "KV Cache",
-     1
-    ]
+   "badges": [
+    "First Brick"
    ],
    "deleted": 76,
-   "features": {
-    "KV Cache": [
-     "KV Cache"
-    ],
-    "Workload Orchestration": [
-     "RayCluster",
-     "StormService",
-     "PodSet"
-    ]
+   "first": {
+    "date": "2025-05-20",
+    "number": 1082,
+    "title": "[Bug]fix: add scale subresource to rayclusterfleet"
    },
    "merged": 6,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     2,
+     0,
+     0,
+     0,
+     1,
+     0,
+     3,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 3,
    "name": "zhixian82",
-   "reviewed": 0,
-   "role": "Service Orchestrator",
-   "types": [
-    [
-     "Code",
-     5
-    ],
-    [
-     "Testing",
-     1
-    ]
-   ]
+   "reviewed": 0
   },
   "zjd0112": {
    "added": 0,
@@ -3909,20 +4949,49 @@
      1
     ]
    ],
-   "areas": [],
+   "badges": [
+    "First Brick"
+   ],
    "deleted": 2,
-   "features": {},
+   "first": {
+    "date": "2025-03-12",
+    "number": 849,
+    "title": "[Docs] Remove repeated lines"
+   },
    "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     1,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
    "months": 1,
    "name": "zjd0112",
-   "reviewed": 0,
-   "role": "Community Builder",
-   "types": [
-    [
-     "Documentation",
-     1
-    ]
-   ]
+   "reviewed": 0
   }
  },
  "year": "2025"

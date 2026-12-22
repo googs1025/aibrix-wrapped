@@ -19,7 +19,7 @@ function resetCard() {
   $("#feedback").textContent = "";
   $("#notice").textContent = "";
   $("canvas").removeAttribute("aria-label");
-  $("canvas").getContext("2d").clearRect(0, 0, 1080, 1350);
+  $("canvas").getContext("2d").clearRect(0, 0, 1080, $("canvas").height);
   const year = $("#year").value;
   if (location.search || year !== "2026")
     history.replaceState(
@@ -31,7 +31,7 @@ function resetCard() {
 
 async function loadYear(year) {
   if (!cache.has(year)) {
-    const response = await fetch("./" + year + ".json?v=4");
+    const response = await fetch("./" + year + ".json?v=5");
     if (!response.ok) throw new Error("snapshot unavailable");
     cache.set(year, await response.json());
   }
@@ -182,36 +182,36 @@ async function show(suggestions = false) {
     url.searchParams.set("user", row.name);
     const canvas = document.createElement("canvas");
     canvas.width = 1080;
-    canvas.height = 1350;
+
     await drawCard(canvas, row, snapshot);
     if (id !== version) return;
     const preview = $("canvas");
+    preview.height = canvas.height;
     preview.getContext("2d").drawImage(canvas, 0, 0);
+    const first = row.first;
+    const kind = row.merged ? "First brick" : "First review";
+    const link = $("#milestone");
+    link.href = "https://github.com/vllm-project/aibrix/pull/" + first.number;
+    link.textContent = kind + " · PR #" + first.number + " ↗";
+    const activity = row.monthly.merged.map(
+      (n, i) =>
+        i + 1 + ": " + n + " merged, " + row.monthly.reviewed[i] + " reviewed",
+    );
     preview.setAttribute(
       "aria-label",
-      row.name +
-        ", " +
-        year +
-        ", " +
-        row.role +
-        ", " +
-        row.merged +
-        " merged, " +
-        row.reviewed +
-        " reviewed, " +
-        row.months +
-        " active months, " +
-        row.added +
-        " lines added, " +
-        row.deleted +
-        " deleted. Approvers: " +
-        row.approvers.join("; ") +
-        ". Components: " +
-        row.areas
-          .map(([a, n]) => a + " (" + n + "): " + row.features[a].join(", "))
-          .join("; ") +
-        ". Contribution types: " +
-        row.types.map(([kind]) => kind).join(", "),
+      [
+        row.name,
+        year,
+        row.merged + " merged",
+        row.reviewed + " reviewed",
+        row.months + " active months",
+        row.added + " lines added",
+        row.deleted + " deleted",
+        "Monthly activity " + activity.join("; "),
+        "Approvers " + row.approvers.join("; "),
+        row.badges.join(", "),
+        kind + " #" + first.number + " " + first.date + " " + first.title,
+      ].join(". "),
     );
     current = {
       url: url.href,

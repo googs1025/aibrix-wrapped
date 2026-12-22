@@ -33,6 +33,7 @@ async function drawCard(canvas, row, snapshot) {
     avatar(row.name),
     ...row.approvers.map(([name]) => avatar(name)),
   ]);
+  canvas.height = approvers.length ? 1730 : 1464;
   const ctx = canvas.getContext("2d"),
     white = "#f3f8ff",
     blue = "#8ad6ff",
@@ -85,12 +86,12 @@ async function drawCard(canvas, row, snapshot) {
       ctx.restore();
     } else text(name.slice(0, 2).toUpperCase(), x, y, 32);
   }
-  const bg = ctx.createLinearGradient(0, 0, 340, 1350);
+  const bg = ctx.createLinearGradient(0, 0, 340, canvas.height);
   bg.addColorStop(0, "#142639");
   bg.addColorStop(0.66, "#070e19");
   bg.addColorStop(1, "#101d2b");
   ctx.fillStyle = bg;
-  ctx.fillRect(0, 0, 1080, 1350);
+  ctx.fillRect(0, 0, 1080, canvas.height);
   if (brand) {
     ctx.save();
     ctx.globalCompositeOperation = "screen";
@@ -113,15 +114,13 @@ async function drawCard(canvas, row, snapshot) {
     "monospace",
   );
 
-  ctx.save();
-  ctx.translate(0, -72);
   const handle = "@" + row.name;
   ctx.font = "700 80px Arial";
   const width = Math.min(ctx.measureText(handle).width, 790);
-  portrait(face, row.name, 540 - width / 2 - 12, 283, 50);
-  text(handle, 605, 286, 80, white, 700, width);
-  text(row.role, 540, 377, 37, blue, 600);
-  rule(425);
+  portrait(face, row.name, 540 - width / 2 - 12, 210, 50);
+  text(handle, 605, 213, 80, white, 700, width);
+  text("AIBrix Contributor", 540, 298, 33, blue, 600);
+  rule(342);
   const stats = [
     [row.merged, "PRs merged"],
     [row.reviewed, "PRs reviewed"],
@@ -129,82 +128,123 @@ async function drawCard(canvas, row, snapshot) {
   ];
   stats.forEach(([value, label], i) => {
     const x = 230 + 310 * i;
-    text(fmt(value), x, 493, 62, white, 700);
-    text(label, x, 555, 28, muted);
-    if (i) rule(452, x - 155, x - 155, 571);
+    text(fmt(value), x, 401, 62, white, 700);
+    text(label, x, 461, 28, muted);
+    if (i) rule(365, x - 155, x - 155, 479);
   });
-  rule(598);
-  ctx.translate(0, -20);
-  rule(630, 540, 540, 758);
-  text("+" + fmt(row.added), 307, 683, 65, "#65e8b1", 700, 435);
-  text("−" + fmt(row.deleted), 773, 683, 65, "#ff8996", 700, 435);
-  text("Lines added", 307, 741, 28, muted);
-  text("Lines deleted", 773, 741, 28, muted);
-  rule(793);
-  ctx.translate(0, -18);
-  heading("MY PR APPROVERS", 851);
-  if (!approvers.length)
-    text("No recorded approvals for merged PRs", 540, 961, 30, muted);
-  row.approvers.forEach(([name, n], i) => {
-    const step = Math.min(255, 960 / approvers.length),
-      x = 540 + (i - (approvers.length - 1) / 2) * step;
-    portrait(approvers[i], name, x, 941, 38);
-    circle(x + 29, 970, 16, "#101721");
-    circle(x + 29, 970, 13, "#71e8bb");
-    text("✓", x + 29, 970, 20, "#102738", 700);
-    text("@" + name, x, 1020, 23, white, 500, step - 12);
-    text(fmt(n) + (n === 1 ? " PR" : " PRs"), x, 1053, 21, blue);
+  rule(501);
+  rule(518, 540, 540, 616);
+  text("+" + fmt(row.added), 307, 550, 56, "#65e8b1", 700, 435);
+  text("−" + fmt(row.deleted), 773, 550, 56, "#ff8996", 700, 435);
+  text("Lines added", 307, 602, 28, muted);
+  text("Lines deleted", 773, 602, 28, muted);
+  const green = "#69e4b0";
+  rule(637);
+  text("MONTHLY ACTIVITY", 74, 687, 25, blue, 700, 410, "left");
+  circle(675, 685, 8, green);
+  text("Merged", 695, 687, 24, muted, 500, 140, "left");
+  circle(840, 685, 8, blue);
+  text("Reviewed", 860, 687, 24, muted, 500, 146, "left");
+  const { merged, reviewed } = row.monthly;
+  const totals = merged.map((n, i) => n + reviewed[i]);
+  const peak = Math.max(1, ...totals);
+  const months = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ");
+  totals.forEach((n, i) => {
+    const x = 111 + i * 78;
+    const h = n ? Math.max(5, (n * 136) / peak) : 0;
+    const base = 879;
+    if (n) {
+      ctx.save();
+      ctx.beginPath();
+      ctx.roundRect(x - 21, base - h, 42, h, [6, 6, 0, 0]);
+      ctx.clip();
+      ctx.fillStyle = blue;
+      ctx.fillRect(x - 21, base - h, 42, h);
+      ctx.fillStyle = green;
+      ctx.fillRect(x - 21, base, 42, (-h * merged[i]) / n);
+      ctx.restore();
+      text(fmt(n), x, base - h - 18, 22, n === peak ? white : muted, 600, 74);
+    } else {
+      ctx.fillStyle = "#334861";
+      ctx.fillRect(x - 21, base - 3, 42, 3);
+    }
+    text(months[i], x, 907, 22, n === peak ? white : muted);
   });
-  ctx.restore();
-  rule(969);
-  heading("TOP COMPONENTS", 1006);
-  if (!row.areas.length)
-    text(
-      row.merged
-        ? "No feature match for these paths"
-        : "Review contributions only",
-      540,
-      1102,
-      26,
-      muted,
-    );
-  row.areas.forEach(([area, n], i) => {
-    const y = 1054 + i * 55;
-    text(area, 74, y, 25, white, 600, 300, "left");
-    const features = row.features[area].filter((name) => name !== area);
-    text(features.join(" · "), 395, y, 22, muted, 480, 467, "left");
-    text(
-      fmt(n) + (n === 1 ? " PR" : " PRs"),
-      1006,
-      y,
-      23,
-      blue,
-      500,
-      125,
-      "right",
-    );
+  rule(944);
+  if (approvers.length) {
+    heading("MY PR APPROVERS", 988);
+    row.approvers.forEach(([name, n], i) => {
+      const step = Math.min(255, 960 / approvers.length),
+        x = 540 + (i - (approvers.length - 1) / 2) * step;
+      portrait(approvers[i], name, x, 1066, 38);
+      text("@" + name, x, 1140, 24, white, 500, step - 12);
+      text(fmt(n) + (n === 1 ? " PR" : " PRs"), x, 1174, 22, blue);
+    });
+    rule(1210);
+  } else ctx.translate(0, -266);
+  heading("ACHIEVEMENTS", 1254);
+  row.badges.forEach((badge, i) => {
+    const x = 540 + (i - (row.badges.length - 1) / 2) * 318;
+    const color = [blue, green, "#c8bcff"][i];
+    ctx.fillStyle = color + "12";
+    ctx.strokeStyle = color + "78";
+    ctx.beginPath();
+    ctx.roundRect(x - 149, 1284, 298, 60, 30);
+    ctx.fill();
+    ctx.stroke();
+    text("✦  " + badge, x, 1316, 25, color, 600, 270);
   });
-  heading("CONTRIBUTION TYPES", 1219);
+  const first = row.first;
+  rule(1379);
   text(
-    row.types.map(([kind]) => kind).join("   ·   ") || "Community",
-    540,
-    1261,
-    24,
-    white,
-    500,
-    920,
+    row.merged ? "FIRST BRICK" : "FIRST REVIEW",
+    74,
+    1423,
+    25,
+    blue,
+    700,
+    350,
+    "left",
   );
-  rule(1291);
+  text(
+    "#" + first.number + "   /   " + first.date,
+    1006,
+    1423,
+    24,
+    muted,
+    500,
+    528,
+    "right",
+    "monospace",
+  );
+  ctx.font = "600 30px Arial";
+  const chars = Array.from(first.title);
+  while (chars.length && ctx.measureText(chars.join("") + "…").width > 925)
+    chars.pop();
+  const title = chars.join("");
+  text(
+    title + (title !== first.title ? "…" : ""),
+    74,
+    1480,
+    30,
+    white,
+    600,
+    932,
+    "left",
+  );
+  rule(1530);
+  text("AIBrix wouldn't be the same without you.", 540, 1580, 30, muted);
+  text("Thank you, " + handle + "! ♥", 540, 1628, 36, blue, 700, 926);
   text(
     "Through " + snapshot.date,
     74,
-    1321,
-    22,
+    1692,
+    21,
     muted,
     400,
     480,
     "left",
     "monospace",
   );
-  text("#AIBrixWrapped", 1006, 1321, 22, blue, 400, 430, "right", "monospace");
+  text("#AIBrixWrapped", 1006, 1692, 21, blue, 400, 430, "right", "monospace");
 }

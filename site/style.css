@@ -404,3 +404,31 @@ details a {
     overflow-wrap: anywhere;
   }
 }
+main h1 {
+  margin-bottom: 12px;
+}
+.thanks {
+  margin: 0 auto 30px;
+  color: #bdd2e6;
+  font-size: 18px;
+  line-height: 1.5;
+  text-wrap: balance;
+}
+.thanks span {
+  color: #91d3ff;
+  white-space: nowrap;
+}
+.caption {
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+}
+@media (max-width: 650px) {
+  .thanks {
+    font-size: 15px;
+    margin-bottom: 20px;
+  }
+  .caption {
+    font-size: 12px;
+  }
+}

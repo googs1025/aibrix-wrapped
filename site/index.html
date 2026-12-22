@@ -5,9 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>AIBrix Wrapped · Community yearbook</title>
     <link rel="icon" href="./brand.jpg" />
-    <link rel="stylesheet" href="./style.css?v=4" />
-    <script defer src="./card.js?v=4"></script>
-    <script defer src="./app.js?v=4"></script>
+    <link rel="stylesheet" href="./style.css?v=5" />
+    <script defer src="./card.js?v=5"></script>
+    <script defer src="./app.js?v=5"></script>
   </head>
   <body>
     <header>
@@ -18,6 +18,9 @@
     </header>
     <main>
       <h1>AIBrix Wrapped <em>2026</em></h1>
+      <p class="thanks">
+        Brick by brick, we built AIBrix together. <span>Thank you!</span>
+      </p>
       <form>
         @<input
           id="user"
@@ -38,11 +41,11 @@
       <output id="notice" role="status"></output>
       <article hidden>
         <div class="caption">
-          <button id="close">← Back to search</button>
+          <button id="close">← Back to search</button><a id="milestone"></a>
         </div>
         <canvas
           width="1080"
-          height="1350"
+          height="1730"
           role="img"
           aria-label="Contribution card"
         ></canvas>
@@ -90,15 +93,19 @@
           time.
         </p>
         <p>
-          Top Components counts a PR once per area across source, tests, docs,
-          examples and workflows. Titles and area labels help resolve generic
-          paths. Contribution Types describes how you contributed. See the
-          <a
-            href="https://github.com/googs1025/aibrix-wrapped/blob/main/components.py"
-            >classification rules</a
-          >. Titles are playful descriptions, not official roles. This is an
-          independent community project.
+          Each reviewed PR appears in its first review month of the year. Later
+          reviews of the same PR still count toward active months. First Brick
+          marks the first PR merged this year. Review-only cards show the first
+          review instead.
         </p>
+        <p>
+          Up to three badges are shown in order. Year-Round Builder means 12
+          active months, Code Guardian over 100 reviewed PRs, Ship It over 50
+          merges, On Fire six consecutive active months short of the full year,
+          and Team Player reviews for at least ten authors. First Brick or First
+          Review fills a remaining spot.
+        </p>
+        <p>This is an independent community project.</p>
       </details>
     </main>
   </body>
