@@ -4,9 +4,16 @@ let version = 0,
   current;
 const query = new URLSearchParams(location.search);
 if (query.get("year") === "2025") $("#year").value = "2025";
-$("#user").value = query.get("user") || "";
+$("#user").value = (query.get("user") || "").replace(/^@/, "");
 
-function updateAchievements(row, snapshot) {
+const search = setupSearch($("#user"), $("#names"), (name) => {
+  $("#user").value = name;
+  $("#user").blur();
+  show();
+});
+setupPoster();
+
+function updateAchievements(row, snapshot, height) {
   const values = achievementStats(row);
   const rules = [
     ...row.badges,
@@ -42,7 +49,7 @@ function updateAchievements(row, snapshot) {
     "Achievements: " + score + ". View details",
   );
   $("#achievements").style.top =
-    ((row.approvers.length ? 1243 : 977) / $("canvas").height) * 100 + "%";
+    ((row.approvers.length ? 1243 : 977) / height) * 100 + "%";
 }
 $("#achievements").onclick = () => $("#guide").showModal();
 $("#dismiss").onclick = () => $("#guide").close();
@@ -71,8 +78,10 @@ function resetCard() {
   $("#native").hidden = true;
   $("#feedback").textContent = "";
   $("#notice").textContent = "";
-  $("canvas").removeAttribute("aria-label");
-  $("canvas").getContext("2d").clearRect(0, 0, 1080, $("canvas").height);
+  $("#poster").removeAttribute("src");
+  $("#poster").alt = "Open contribution card";
+  $("#regions").replaceChildren();
+  $("#month-info").hidden = true;
   const year = $("#year").value;
   if (location.search || year !== "2026")
     history.replaceState(
@@ -84,7 +93,7 @@ function resetCard() {
 
 async function loadYear(year) {
   if (!cache.has(year)) {
-    const response = await fetch("./" + year + ".json?v=6");
+    const response = await fetch("./" + year + ".json?v=8");
     if (!response.ok) throw new Error("snapshot unavailable");
     cache.set(year, await response.json());
   }
@@ -96,6 +105,7 @@ const tiles = new Map();
 let selected, locked;
 
 function clearSelection() {
+  $("#tile-tip").hidden = true;
   selected?.classList.remove("chosen");
   selected = null;
   locked = false;
@@ -133,12 +143,44 @@ function selectTile(tile, row, pin = false) {
       open,
     );
   }
+  const tip = $("#tile-tip");
+  if (!pin && matchMedia("(hover:hover)").matches) {
+    tip.textContent =
+      "@" +
+      row.name +
+      " · " +
+      row.merged +
+      " merged · " +
+      row.reviewed +
+      " reviewed";
+    tip.hidden = false;
+    const r = tile.getBoundingClientRect();
+    tip.style.left =
+      Math.max(
+        8,
+        Math.min(
+          innerWidth - tip.offsetWidth - 8,
+          r.left + r.width / 2 - tip.offsetWidth / 2,
+        ),
+      ) + "px";
+    tip.style.top =
+      (r.top > tip.offsetHeight + 12
+        ? r.top - tip.offsetHeight - 8
+        : r.bottom + 8) + "px";
+  }
   if (pin) {
+    tip.hidden = true;
     locked = true;
     wall.classList.add("has-match");
   }
 }
 
+function hideTip() {
+  $("#tile-tip").hidden = true;
+}
+wall.addEventListener("pointerleave", hideTip);
+window.addEventListener("scroll", hideTip, { passive: true });
+window.addEventListener("resize", hideTip);
 function renderWall(snapshot) {
   if (wall.dataset.year === snapshot.year) return;
   const rows = Object.values(snapshot.people);
@@ -149,7 +191,7 @@ function renderWall(snapshot) {
   ];
   document
     .querySelectorAll(".stats strong")
-    .forEach((el, i) => (el.textContent = totals[i].toLocaleString("en-US")));
+    .forEach((el, i) => countUp(el, totals[i]));
   $("#stamp").textContent = "Through " + snapshot.date;
   clearSelection();
   wall.replaceChildren();
@@ -168,6 +210,7 @@ function renderWall(snapshot) {
       "aria-label",
       row.name + ", active months: " + row.months,
     );
+    button.style.animationDelay = tiles.size * 2 + "ms";
     button.style.background =
       colors[Math.floor(Math.sqrt(row.months - 1) * 1.6)];
     button.onpointermove = (e) => {
@@ -206,7 +249,7 @@ async function show(suggestions = false) {
   const key = username();
   $("h1 em").textContent = year;
   if (wall.dataset.year !== year) $("section").hidden = true;
-  $("#names").replaceChildren();
+  search.hide();
   try {
     await loadYear(year);
     if (id !== version) return;
@@ -218,7 +261,7 @@ async function show(suggestions = false) {
       const names = Object.keys(snapshot.people).filter((n) =>
         n.startsWith(key),
       );
-      $("#names").replaceChildren(...names.map((n) => new Option(n, n)));
+      search.display(names.map((n) => snapshot.people[n]));
       return;
     }
     if (!Object.hasOwn(snapshot.people, key)) {
@@ -238,10 +281,12 @@ async function show(suggestions = false) {
 
     await drawCard(canvas, row, snapshot);
     if (id !== version) return;
-    const preview = $("canvas");
+    const preview = $("#poster");
+    preview.width = canvas.width;
     preview.height = canvas.height;
-    updateAchievements(row, snapshot);
-    preview.getContext("2d").drawImage(canvas, 0, 0);
+    preview.src = canvas.toDataURL("image/png");
+    updateAchievements(row, snapshot, canvas.height);
+    cardRegions(row, snapshot, canvas.height);
     const first = row.first;
     const kind = row.merged ? "First brick" : "First review";
     const link = $("#milestone");
@@ -252,9 +297,11 @@ async function show(suggestions = false) {
         i + 1 + ": " + n + " merged, " + row.monthly.reviewed[i] + " reviewed",
     );
     preview.setAttribute(
-      "aria-label",
+      "alt",
       [
+        "Enlarge card",
         row.name,
+        "Contributor since " + row.since,
         year,
         row.merged + " merged",
         row.reviewed + " reviewed",
@@ -302,7 +349,10 @@ $("form").onsubmit = (e) => {
   show();
 };
 $("#year").onchange = () => show();
-$("#user").oninput = () => show(true);
+$("#user").oninput = ({ target }) => {
+  if (target.value.startsWith("@")) target.value = target.value.slice(1);
+  show(true);
+};
 $("#close").onclick = () => {
   $("#user").value = "";
   show();
@@ -312,8 +362,12 @@ $("#save").onclick = () => {
   if (!current) return;
   const a = document.createElement("a");
   a.download = current.file;
-  a.href = $("canvas").toDataURL("image/png");
+  a.href = $("#poster").src;
   a.click();
+  if (matchMedia("(pointer:coarse)").matches) {
+    $("#feedback").textContent =
+      "If the download doesn't start, open the card and touch and hold the image to save it.";
+  }
 };
 $("#share").onclick = async () => {
   if (!current) return;

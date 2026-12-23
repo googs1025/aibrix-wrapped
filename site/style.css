@@ -5,6 +5,7 @@ body {
   margin: 0;
   background:
     radial-gradient(ellipse 65% 540px at 50% -100px, #143956, transparent),
+    radial-gradient(#7ccaff0c 1px, transparent 1px) 0 0/23px 23px,
     #080f19;
   color: #f1f7ff;
   font:
@@ -215,7 +216,7 @@ footer {
   color: #849cb4;
   font-size: 13px;
 }
-canvas {
+#poster {
   display: block;
   width: min(100%, 470px);
   margin: 0 auto 18px;
@@ -362,7 +363,7 @@ input:focus {
   color: #9fbcd7;
   overflow-wrap: anywhere;
 }
-canvas {
+#poster {
   margin-top: 6px;
 }
 details {
@@ -437,7 +438,7 @@ main h1 {
   width: min(100%, 470px);
   margin: 6px auto 18px;
 }
-.card-frame canvas {
+.card-frame #poster {
   margin: 0;
   width: 100%;
 }
@@ -532,4 +533,197 @@ main h1 {
 }
 #badge-list li:not(.earned) b span {
   filter: grayscale(1);
+}
+form {
+  position: relative;
+}
+#names,
+#tile-tip,
+#month-info {
+  z-index: 10;
+  border: 1px solid #385776;
+  background: #102034;
+  box-shadow: 0 10px 30px #02081380;
+  color: white;
+  border-radius: 12px;
+}
+#names {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  width: 100%;
+  max-height: min(330px, 36svh);
+  overflow: auto;
+  text-align: left;
+}
+#names [role="option"] {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 10px 14px;
+  font-size: 15px;
+  cursor: pointer;
+}
+#names [role="option"]:hover,
+#names [aria-selected="true"] {
+  background: #22435f;
+}
+#names img {
+  border-radius: 50%;
+}
+#names b {
+  overflow-wrap: anywhere;
+}
+#names small {
+  margin-left: auto;
+  color: #b9d6e9;
+  flex-shrink: 0;
+}
+#tile-tip {
+  position: fixed;
+  padding: 10px 15px;
+  font-size: 14px;
+  pointer-events: none;
+  max-width: 95vw;
+  overflow-wrap: anywhere;
+}
+#poster {
+  height: auto;
+  cursor: zoom-in;
+  -webkit-touch-callout: default;
+}
+#regions > * {
+  position: absolute;
+  display: block;
+  cursor: pointer;
+  padding: 0;
+  border-radius: 6px;
+}
+#regions > *:focus-visible,
+#regions > *:hover {
+  background: #94d6ff16;
+  outline: 1px solid #92cefc;
+}
+#month-info {
+  position: absolute;
+  left: 2%;
+  right: 2%;
+  font-size: 13px;
+  padding: 8px;
+  pointer-events: none;
+  transform: translateY(-100%);
+}
+#zoom {
+  margin: 0;
+  width: 100vw;
+  height: 100dvh;
+  max-height: none;
+  max-width: none;
+  border: none;
+  background: #04090ff7;
+  color: white;
+  padding: 0;
+  text-align: center;
+}
+#zoom[open] {
+  display: grid;
+  place-items: center;
+  align-content: center;
+}
+#zoom img {
+  max-width: 100vw;
+  max-height: calc(100dvh - 92px);
+  -webkit-touch-callout: default;
+}
+#zoom p {
+  color: #bdd2e6;
+  font-size: 13px;
+}
+#zoom button {
+  position: absolute;
+  right: 10px;
+  top: max(8px, env(safe-area-inset-top));
+  width: 44px;
+  height: 44px;
+  font-size: 28px;
+  background: #203750;
+  border-radius: 50%;
+}
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+nav {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  font-size: 14px;
+  margin: 0 0 22px;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+.stats strong {
+  font-variant-numeric: tabular-nums;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .grid button {
+    animation: light 360ms ease-out backwards;
+  }
+  @keyframes light {
+    from {
+      opacity: 0.14;
+      filter: brightness(0.6);
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}
+@media (max-width: 650px) {
+  #names [role="option"] {
+    padding: 9px;
+    gap: 7px;
+    font-size: 14px;
+  }
+  #names small {
+    max-width: 85px;
+    text-align: right;
+  }
+  nav {
+    gap: 12px;
+    font-size: 12px;
+  }
+  #month-info {
+    font-size: 12px;
+  }
+}
+@media (max-width: 780px), (pointer: coarse) {
+  .actions {
+    position: sticky;
+    bottom: 0;
+    z-index: 4;
+    padding: 8px 0 calc(8px + env(safe-area-inset-bottom));
+    background: #080f19f2;
+    gap: 6px;
+  }
+  #native:not([hidden]) {
+    grid-column: auto;
+  }
+  .actions:has(#native:not([hidden])) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .actions button {
+    border-radius: 10px;
+    font-size: 13px;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  #zoom p {
+    display: none;
+  }
+  #zoom img {
+    max-height: 100dvh;
+  }
 }

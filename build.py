@@ -57,9 +57,16 @@ def aggregate(prs, year):
                     added=0, deleted=0, approvers=Counter())
 
     people = defaultdict(profile)
+    since = {}
+
+    def record(name, when):
+        since[name] = min(since.get(name, when[:4]), when[:4])
+
     for pr in prs:
         author = login(pr['author'])
         merged = pr['mergedAt'] or ''
+        if author and merged:
+            record(author, merged)
         approved = set()
         first_reviews = {}
         for review in pr['reviews']['nodes']:
@@ -67,6 +74,7 @@ def aggregate(prs, year):
             when = review['submittedAt']
             if not reviewer or reviewer == author or not when:
                 continue
+            record(reviewer, when)
             if when[:4] == year:
                 people[reviewer]['months'].add(int(when[5:7]))
                 first_reviews[reviewer] = min(when, first_reviews.get(reviewer, when))
@@ -102,7 +110,7 @@ def aggregate(prs, year):
         row['monthly'] = dict(merged=monthly(merges), reviewed=monthly(reviews))
         row['approvers'] = sorted(row['approvers'].items(),
                                   key=lambda item: (-item[1], item[0].lower()))[:5]
-        row.update(name=name, months=len(months), merged=len(merges), reviewed=len(reviews))
+        row.update(name=name, since=since[name], months=len(months), merged=len(merges), reviewed=len(reviews))
         result[name.lower()] = row
     return result
 

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "people": {
   "1fanwang": {
    "added": 661,
@@ -53,6 +53,7 @@
    "months": 2,
    "name": "1fanwang",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "6riemann9": {
@@ -107,14 +108,15 @@
    "months": 1,
    "name": "6Riemann9",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "aarnavnoble": {
-   "added": 8084,
+   "added": 8182,
    "approvers": [
     [
      "googs1025",
-     14
+     15
     ],
     [
      "varungup90",
@@ -131,7 +133,7 @@
     "number": 3010,
     "title": "[Bug] Match the PodAutoscaler owner kind when mapping HPA events"
    },
-   "merged": 43,
+   "merged": 44,
    "monthly": {
     "merged": [
      0,
@@ -145,7 +147,7 @@
      0,
      38,
      4,
-     1
+     2
     ],
     "reviewed": [
      0,
@@ -165,6 +167,7 @@
    "months": 3,
    "name": "AarnavNoble",
    "reviewed": 0,
+   "since": "2026",
    "streak": 3
   },
   "abe-servescale": {
@@ -219,6 +222,7 @@
    "months": 3,
    "name": "abe-servescale",
    "reviewed": 0,
+   "since": "2026",
    "streak": 3
   },
   "addielaruee": {
@@ -273,6 +277,7 @@
    "months": 1,
    "name": "addielaruee",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "agilealpha1": {
@@ -331,6 +336,7 @@
    "months": 1,
    "name": "agilealpha1",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "alpe": {
@@ -385,6 +391,7 @@
    "months": 1,
    "name": "alpe",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "alsh007": {
@@ -443,6 +450,7 @@
    "months": 3,
    "name": "AlSh007",
    "reviewed": 0,
+   "since": "2026",
    "streak": 3
   },
   "alvarobalbin": {
@@ -492,6 +500,7 @@
    "months": 1,
    "name": "AlvaroBalbin",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "amirf194": {
@@ -546,6 +555,7 @@
    "months": 1,
    "name": "AmirF194",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "anai-guo": {
@@ -608,6 +618,7 @@
    "months": 2,
    "name": "Anai-Guo",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "anencore94": {
@@ -662,6 +673,7 @@
    "months": 1,
    "name": "anencore94",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "ankit373": {
@@ -711,6 +723,7 @@
    "months": 2,
    "name": "ankit373",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "anonymouszed-beep": {
@@ -765,6 +778,7 @@
    "months": 2,
    "name": "ANONYMOUSZED-beep",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "arijitroy003": {
@@ -823,6 +837,7 @@
    "months": 1,
    "name": "arijitroy003",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "arnavnagzirkar": {
@@ -877,6 +892,7 @@
    "months": 1,
    "name": "arnavnagzirkar",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "ashrafahmed9": {
@@ -931,6 +947,7 @@
    "months": 1,
    "name": "AshrafAhmed9",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "ashsmith": {
@@ -980,6 +997,7 @@
    "months": 1,
    "name": "ashsmith",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "askarshabdanov1-collab": {
@@ -1034,6 +1052,7 @@
    "months": 2,
    "name": "askarshabdanov1-collab",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "atao2004": {
@@ -1088,6 +1107,7 @@
    "months": 1,
    "name": "atao2004",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "autopear": {
@@ -1142,6 +1162,7 @@
    "months": 1,
    "name": "autopear",
    "reviewed": 0,
+   "since": "2025",
    "streak": 1
   },
   "beastgotfried": {
@@ -1196,6 +1217,7 @@
    "months": 1,
    "name": "beastgotfried",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "begcdn": {
@@ -1245,6 +1267,7 @@
    "months": 1,
    "name": "begcdn",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "bolubo": {
@@ -1312,6 +1335,7 @@
    "months": 4,
    "name": "bolubo",
    "reviewed": 7,
+   "since": "2026",
    "streak": 4
   },
   "bryandero98": {
@@ -1366,6 +1390,7 @@
    "months": 1,
    "name": "Bryandero98",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "btxu-db": {
@@ -1420,6 +1445,7 @@
    "months": 2,
    "name": "btxu-db",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "c-c-hao": {
@@ -1474,6 +1500,7 @@
    "months": 1,
    "name": "C-C-Hao",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "carolwinddd": {
@@ -1529,6 +1556,7 @@
    "months": 3,
    "name": "CarolWinddd",
    "reviewed": 1,
+   "since": "2026",
    "streak": 2
   },
   "catyans": {
@@ -1587,6 +1615,7 @@
    "months": 2,
    "name": "catyans",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "chaitu860": {
@@ -1641,6 +1670,7 @@
    "months": 1,
    "name": "chaitu860",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "chiiydd": {
@@ -1690,6 +1720,7 @@
    "months": 1,
    "name": "chiiydd",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "chrikrah": {
@@ -1739,6 +1770,7 @@
    "months": 2,
    "name": "chrikrah",
    "reviewed": 4,
+   "since": "2026",
    "streak": 2
   },
   "czczycz": {
@@ -1797,6 +1829,7 @@
    "months": 2,
    "name": "czczycz",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "daixinwang": {
@@ -1846,6 +1879,7 @@
    "months": 1,
    "name": "daixinwang",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "daveli8086": {
@@ -1901,6 +1935,7 @@
    "months": 2,
    "name": "DaveLi8086",
    "reviewed": 1,
+   "since": "2026",
    "streak": 2
   },
   "dczhu": {
@@ -1955,6 +1990,7 @@
    "months": 1,
    "name": "dczhu",
    "reviewed": 0,
+   "since": "2025",
    "streak": 1
   },
   "debugsy": {
@@ -2004,6 +2040,7 @@
    "months": 1,
    "name": "DebugSy",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "denghom": {
@@ -2058,6 +2095,7 @@
    "months": 1,
    "name": "DengHom",
    "reviewed": 0,
+   "since": "2025",
    "streak": 1
   },
   "devinhuang2001": {
@@ -2116,6 +2154,7 @@
    "months": 2,
    "name": "devinhuang2001",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "dhyeytr": {
@@ -2165,6 +2204,7 @@
    "months": 1,
    "name": "DhyeyTr",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "dilipna": {
@@ -2219,6 +2259,7 @@
    "months": 1,
    "name": "dilipna",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "dittops": {
@@ -2273,6 +2314,7 @@
    "months": 2,
    "name": "dittops",
    "reviewed": 0,
+   "since": "2025",
    "streak": 1
   },
   "dogeone-bit": {
@@ -2327,6 +2369,7 @@
    "months": 1,
    "name": "dogeONE-bit",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "dongjiang1989": {
@@ -2385,6 +2428,7 @@
    "months": 2,
    "name": "dongjiang1989",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "dongmin0204": {
@@ -2439,6 +2483,7 @@
    "months": 1,
    "name": "dongmin0204",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "dsthakurrawat": {
@@ -2498,6 +2543,7 @@
    "months": 5,
    "name": "DsThakurRawat",
    "reviewed": 1,
+   "since": "2026",
    "streak": 5
   },
   "dwyaneshi": {
@@ -2572,6 +2618,7 @@
    "months": 11,
    "name": "DwyaneShi",
    "reviewed": 33,
+   "since": "2024",
    "streak": 8
   },
   "ecgang": {
@@ -2626,6 +2673,7 @@
    "months": 1,
    "name": "ecgang",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "erenata16": {
@@ -2676,6 +2724,7 @@
    "months": 2,
    "name": "ErenAta16",
    "reviewed": 5,
+   "since": "2026",
    "streak": 2
   },
   "erictanjn": {
@@ -2730,6 +2779,7 @@
    "months": 2,
    "name": "erictanjn",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "faust-benchou": {
@@ -2784,6 +2834,7 @@
    "months": 2,
    "name": "FAUST-BENCHOU",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "fjvbn2003": {
@@ -2838,6 +2889,7 @@
    "months": 1,
    "name": "fjvbn2003",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "fleqing": {
@@ -2892,6 +2944,7 @@
    "months": 1,
    "name": "fleqing",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "franzego": {
@@ -2946,6 +2999,7 @@
    "months": 1,
    "name": "franzego",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "fungaren": {
@@ -3000,6 +3054,7 @@
    "months": 1,
    "name": "fungaren",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "g1en-114": {
@@ -3054,6 +3109,7 @@
    "months": 1,
    "name": "G1en-114",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "gabrnavarro": {
@@ -3108,6 +3164,7 @@
    "months": 1,
    "name": "gabrnavarro",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "gegemeimingzi": {
@@ -3162,6 +3219,7 @@
    "months": 1,
    "name": "gegemeimingzi",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "genmin": {
@@ -3216,6 +3274,7 @@
    "months": 1,
    "name": "Genmin",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "georgiapreda": {
@@ -3265,6 +3324,7 @@
    "months": 1,
    "name": "GeorgiaPreda",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "goguzgungor": {
@@ -3323,6 +3383,7 @@
    "months": 1,
    "name": "Goguzgungor",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "googs1025": {
@@ -3388,12 +3449,13 @@
      34,
      60,
      35,
-     47
+     49
     ]
    },
    "months": 11,
    "name": "googs1025",
-   "reviewed": 212,
+   "reviewed": 214,
+   "since": "2025",
    "streak": 7
   },
   "hamacekh": {
@@ -3448,6 +3510,7 @@
    "months": 2,
    "name": "hamacekh",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "hansburg183": {
@@ -3506,6 +3569,7 @@
    "months": 1,
    "name": "Hansburg183",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "hengguangcui11-cyber": {
@@ -3564,6 +3628,7 @@
    "months": 2,
    "name": "hengguangcui11-cyber",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "henrichter": {
@@ -3618,6 +3683,7 @@
    "months": 1,
    "name": "henrichter",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "henriquejsza": {
@@ -3672,6 +3738,7 @@
    "months": 1,
    "name": "henriquejsza",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "heyzackwang": {
@@ -3726,6 +3793,7 @@
    "months": 1,
    "name": "HeyZackWang",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "hiro208": {
@@ -3784,6 +3852,7 @@
    "months": 1,
    "name": "Hiro208",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "hmdsefi": {
@@ -3842,6 +3911,7 @@
    "months": 2,
    "name": "hmdsefi",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "huadeng408": {
@@ -3896,6 +3966,7 @@
    "months": 1,
    "name": "huadeng408",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "ianliuy": {
@@ -3950,6 +4021,7 @@
    "months": 1,
    "name": "ianliuy",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "ijayer": {
@@ -4008,6 +4080,7 @@
    "months": 1,
    "name": "ijayer",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "io-wy": {
@@ -4066,6 +4139,7 @@
    "months": 1,
    "name": "io-wy",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "jackmeson1": {
@@ -4132,6 +4206,7 @@
    "months": 3,
    "name": "Jackmeson1",
    "reviewed": 0,
+   "since": "2026",
    "streak": 3
   },
   "jaeminbird": {
@@ -4186,6 +4261,7 @@
    "months": 1,
    "name": "jaeminbird",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "jan-stanek": {
@@ -4240,6 +4316,7 @@
    "months": 1,
    "name": "jan-stanek",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "jasonlee-1024": {
@@ -4290,6 +4367,7 @@
    "months": 2,
    "name": "jasonlee-1024",
    "reviewed": 2,
+   "since": "2026",
    "streak": 1
   },
   "jeffwan": {
@@ -4366,6 +4444,7 @@
    "months": 12,
    "name": "Jeffwan",
    "reviewed": 202,
+   "since": "2024",
    "streak": 12
   },
   "jiangxiaobin96": {
@@ -4424,6 +4503,7 @@
    "months": 3,
    "name": "jiangxiaobin96",
    "reviewed": 0,
+   "since": "2025",
    "streak": 2
   },
   "jimmywang0417": {
@@ -4478,6 +4558,7 @@
    "months": 1,
    "name": "JimmyWang0417",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "jing-ze": {
@@ -4532,6 +4613,7 @@
    "months": 1,
    "name": "Jing-ze",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "jinkim48": {
@@ -4595,6 +4677,7 @@
    "months": 3,
    "name": "JinKim48",
    "reviewed": 1,
+   "since": "2026",
    "streak": 3
   },
   "johnsonshi": {
@@ -4653,6 +4736,7 @@
    "months": 1,
    "name": "johnsonshi",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "jonglee999": {
@@ -4711,6 +4795,7 @@
    "months": 1,
    "name": "Jonglee999",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "justanotherdevv": {
@@ -4760,6 +4845,7 @@
    "months": 1,
    "name": "JustAnotherDevv",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "justinchen033": {
@@ -4814,6 +4900,7 @@
    "months": 1,
    "name": "justinchen033",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "kcodess2807": {
@@ -4868,6 +4955,7 @@
    "months": 2,
    "name": "Kcodess2807",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "kirep-06": {
@@ -4930,6 +5018,7 @@
    "months": 2,
    "name": "Kirep-06",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "lettycat": {
@@ -4984,6 +5073,7 @@
    "months": 1,
    "name": "lettycat",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "liangdong1201": {
@@ -5038,6 +5128,7 @@
    "months": 1,
    "name": "liangdong1201",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "lingyi-liang": {
@@ -5105,6 +5196,7 @@
    "months": 3,
    "name": "LingYi-Liang",
    "reviewed": 1,
+   "since": "2026",
    "streak": 3
   },
   "linolayani": {
@@ -5159,6 +5251,7 @@
    "months": 2,
    "name": "linolayani",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "lllleolin-max": {
@@ -5213,6 +5306,7 @@
    "months": 1,
    "name": "lllleolin-max",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "logicalguy77": {
@@ -5267,6 +5361,7 @@
    "months": 1,
    "name": "LogicalGuy77",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "manibajpai22": {
@@ -5329,6 +5424,7 @@
    "months": 2,
    "name": "ManiBAJPAI22",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "mannxo": {
@@ -5378,6 +5474,7 @@
    "months": 1,
    "name": "MannXo",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "mikemikimike": {
@@ -5432,6 +5529,7 @@
    "months": 1,
    "name": "mikemikimike",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "mrsibe": {
@@ -5486,6 +5584,7 @@
    "months": 1,
    "name": "mrsibe",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "muonchaser": {
@@ -5535,6 +5634,7 @@
    "months": 1,
    "name": "MuonChaser",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "my-git9": {
@@ -5589,6 +5689,7 @@
    "months": 1,
    "name": "my-git9",
    "reviewed": 0,
+   "since": "2025",
    "streak": 1
   },
   "naroam1": {
@@ -5643,6 +5744,7 @@
    "months": 1,
    "name": "naroam1",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "nelzyhh": {
@@ -5697,6 +5799,7 @@
    "months": 4,
    "name": "NelZyhh",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "nirajan1111": {
@@ -5746,6 +5849,7 @@
    "months": 1,
    "name": "nirajan1111",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "njx-njx": {
@@ -5800,6 +5904,7 @@
    "months": 1,
    "name": "NJX-njx",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "nurali-techie": {
@@ -5855,6 +5960,7 @@
    "months": 2,
    "name": "nurali-techie",
    "reviewed": 2,
+   "since": "2025",
    "streak": 1
   },
   "nwangfw": {
@@ -5914,6 +6020,7 @@
    "months": 3,
    "name": "nwangfw",
    "reviewed": 2,
+   "since": "2024",
    "streak": 3
   },
   "omerap12": {
@@ -5972,6 +6079,7 @@
    "months": 2,
    "name": "omerap12",
    "reviewed": 0,
+   "since": "2025",
    "streak": 1
   },
   "original4422": {
@@ -6026,6 +6134,7 @@
    "months": 1,
    "name": "original4422",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "pandacooming": {
@@ -6075,12 +6184,13 @@
      0,
      0,
      2,
-     14
+     15
     ]
    },
    "months": 3,
    "name": "pandacooming",
-   "reviewed": 16,
+   "reviewed": 17,
+   "since": "2026",
    "streak": 3
   },
   "paramveersingh-s": {
@@ -6139,6 +6249,7 @@
    "months": 2,
    "name": "Paramveersingh-S",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "paranoidrick": {
@@ -6188,6 +6299,7 @@
    "months": 1,
    "name": "paranoidRick",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "pbillaut": {
@@ -6250,6 +6362,7 @@
    "months": 2,
    "name": "pbillaut",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "pdggk": {
@@ -6304,6 +6417,7 @@
    "months": 1,
    "name": "PDGGK",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "peakpine": {
@@ -6358,6 +6472,7 @@
    "months": 1,
    "name": "Peakpine",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "penfree": {
@@ -6416,6 +6531,7 @@
    "months": 3,
    "name": "penfree",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "perrylink": {
@@ -6470,6 +6586,7 @@
    "months": 1,
    "name": "PerryLink",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "phakeandy": {
@@ -6524,6 +6641,7 @@
    "months": 1,
    "name": "phakeandy",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "pjdurden": {
@@ -6582,6 +6700,7 @@
    "months": 2,
    "name": "pjdurden",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "pratikgx": {
@@ -6636,6 +6755,7 @@
    "months": 1,
    "name": "pratikgx",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "ptimizeroracle": {
@@ -6686,6 +6806,7 @@
    "months": 1,
    "name": "ptimizeroracle",
    "reviewed": 6,
+   "since": "2026",
    "streak": 1
   },
   "pujitha24": {
@@ -6744,6 +6865,7 @@
    "months": 2,
    "name": "pujitha24",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "pyextreme": {
@@ -6798,6 +6920,7 @@
    "months": 1,
    "name": "PyExtreme",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "qi-wutu": {
@@ -6847,6 +6970,7 @@
    "months": 1,
    "name": "qi-wutu",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "qidaye": {
@@ -6905,6 +7029,7 @@
    "months": 3,
    "name": "qidaye",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "rainiellm": {
@@ -6954,6 +7079,7 @@
    "months": 1,
    "name": "RainieLLM",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "raphaelfakhri": {
@@ -7003,6 +7129,7 @@
    "months": 1,
    "name": "RaphaelFakhri",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "rayne-li": {
@@ -7065,6 +7192,7 @@
    "months": 9,
    "name": "rayne-Li",
    "reviewed": 0,
+   "since": "2025",
    "streak": 3
   },
   "re1lya": {
@@ -7114,6 +7242,7 @@
    "months": 1,
    "name": "Re1lya",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "rishabhsai": {
@@ -7168,6 +7297,7 @@
    "months": 1,
    "name": "rishabhsai",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "rishabhsinha17": {
@@ -7226,6 +7356,7 @@
    "months": 1,
    "name": "rishabhsinha17",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "rleungx": {
@@ -7280,27 +7411,28 @@
    "months": 1,
    "name": "rleungx",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "ro10kie": {
-   "added": 1202,
+   "added": 1734,
    "approvers": [
     [
      "varungup90",
-     3
+     4
     ]
    ],
    "authors": 0,
    "badges": [
     "First Brick"
    ],
-   "deleted": 28,
+   "deleted": 70,
    "first": {
     "date": "2026-12-07",
     "number": 3774,
     "title": "[Bug] Purge the prefix index when a container restarts in place"
    },
-   "merged": 3,
+   "merged": 4,
    "monthly": {
     "merged": [
      0,
@@ -7314,7 +7446,7 @@
      0,
      0,
      0,
-     3
+     4
     ],
     "reviewed": [
      0,
@@ -7334,6 +7466,7 @@
    "months": 1,
    "name": "ro10kie",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "roshpr": {
@@ -7388,6 +7521,7 @@
    "months": 1,
    "name": "roshpr",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "rupertmaiti2005": {
@@ -7446,6 +7580,7 @@
    "months": 1,
    "name": "RupertMaiti2005",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "sanmuny": {
@@ -7500,6 +7635,7 @@
    "months": 2,
    "name": "sanmuny",
    "reviewed": 0,
+   "since": "2025",
    "streak": 2
   },
   "sarankumar1325": {
@@ -7554,6 +7690,7 @@
    "months": 2,
    "name": "sarankumar1325",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "sarnadabhilash": {
@@ -7608,6 +7745,7 @@
    "months": 1,
    "name": "SarnadAbhilash",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "sarthakb11": {
@@ -7662,6 +7800,7 @@
    "months": 1,
    "name": "SarthakB11",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "sasuke39": {
@@ -7716,6 +7855,7 @@
    "months": 1,
    "name": "sasuke39",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "saylee21": {
@@ -7772,6 +7912,7 @@
    "months": 3,
    "name": "saylee21",
    "reviewed": 22,
+   "since": "2026",
    "streak": 3
   },
   "scarlet25151": {
@@ -7834,12 +7975,13 @@
      4,
      0,
      9,
-     28
+     30
     ]
    },
    "months": 11,
    "name": "scarlet25151",
-   "reviewed": 71,
+   "reviewed": 73,
+   "since": "2025",
    "streak": 7
   },
   "sceneryback": {
@@ -7889,6 +8031,7 @@
    "months": 1,
    "name": "sceneryback",
    "reviewed": 0,
+   "since": "2025",
    "streak": 1
   },
   "sh0116": {
@@ -7947,6 +8090,7 @@
    "months": 1,
    "name": "sh0116",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "sh4shv4t": {
@@ -8001,6 +8145,7 @@
    "months": 2,
    "name": "sh4shv4t",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "shaurya2k06": {
@@ -8055,6 +8200,7 @@
    "months": 1,
    "name": "Shaurya2k06",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "shivangsharma01": {
@@ -8113,6 +8259,7 @@
    "months": 1,
    "name": "shivangsharma01",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "shuaiyafei": {
@@ -8162,6 +8309,7 @@
    "months": 1,
    "name": "shuaiyafei",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "shubham-rasal": {
@@ -8220,6 +8368,7 @@
    "months": 2,
    "name": "Shubham-Rasal",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "shubhamojha1": {
@@ -8274,6 +8423,7 @@
    "months": 1,
    "name": "shubhamojha1",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "shylin26": {
@@ -8323,6 +8473,7 @@
    "months": 1,
    "name": "Shylin26",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "sohom-cs": {
@@ -8378,6 +8529,7 @@
    "months": 3,
    "name": "sohom-cs",
    "reviewed": 1,
+   "since": "2026",
    "streak": 3
   },
   "spicysharkco": {
@@ -8436,6 +8588,7 @@
    "months": 1,
    "name": "spicysharkco",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "ssfdgsg": {
@@ -8485,6 +8638,7 @@
    "months": 1,
    "name": "ssfdgsg",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "stywzn": {
@@ -8543,6 +8697,7 @@
    "months": 1,
    "name": "stywzn",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "suntp": {
@@ -8597,6 +8752,7 @@
    "months": 2,
    "name": "suntp",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "suyi32": {
@@ -8659,6 +8815,7 @@
    "months": 4,
    "name": "Suyi32",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "theminjunchoi": {
@@ -8717,6 +8874,7 @@
    "months": 2,
    "name": "theminjunchoi",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "thundercloud12": {
@@ -8771,6 +8929,7 @@
    "months": 1,
    "name": "Thundercloud12",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "tmchow": {
@@ -8829,6 +8988,7 @@
    "months": 1,
    "name": "tmchow",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "tokiospeed": {
@@ -8883,6 +9043,7 @@
    "months": 1,
    "name": "tokiospeed",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "tomhol": {
@@ -8937,6 +9098,7 @@
    "months": 1,
    "name": "tomhol",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "tomsen02": {
@@ -8986,6 +9148,7 @@
    "months": 1,
    "name": "tomsen02",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "trukhinyuri": {
@@ -9035,6 +9198,7 @@
    "months": 1,
    "name": "trukhinyuri",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "v-3604": {
@@ -9097,14 +9261,15 @@
    "months": 3,
    "name": "V-3604",
    "reviewed": 0,
+   "since": "2026",
    "streak": 3
   },
   "varungup90": {
-   "added": 139791,
+   "added": 143593,
    "approvers": [
     [
      "scarlet25151",
-     38
+     40
     ],
     [
      "Jeffwan",
@@ -9112,7 +9277,7 @@
     ],
     [
      "googs1025",
-     16
+     17
     ],
     [
      "zhangjyr",
@@ -9133,13 +9298,13 @@
     "First Brick",
     "First Review"
    ],
-   "deleted": 60266,
+   "deleted": 62871,
    "first": {
     "date": "2026-01-16",
     "number": 1892,
     "title": "Update metrics to align with latest version of vllm"
    },
-   "merged": 140,
+   "merged": 143,
    "monthly": {
     "merged": [
      5,
@@ -9153,7 +9318,7 @@
      8,
      22,
      8,
-     32
+     35
     ],
     "reviewed": [
      6,
@@ -9167,12 +9332,13 @@
      89,
      204,
      157,
-     72
+     73
     ]
    },
    "months": 12,
    "name": "varungup90",
-   "reviewed": 645,
+   "reviewed": 646,
+   "since": "2024",
    "streak": 12
   },
   "vatsalyatandon": {
@@ -9232,6 +9398,7 @@
    "months": 2,
    "name": "vatsalyatandon",
    "reviewed": 7,
+   "since": "2026",
    "streak": 2
   },
   "vidit-lab": {
@@ -9290,6 +9457,7 @@
    "months": 1,
    "name": "Vidit-lab",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "vie-serendipity": {
@@ -9344,6 +9512,7 @@
    "months": 1,
    "name": "vie-serendipity",
    "reviewed": 0,
+   "since": "2025",
    "streak": 1
   },
   "weichenxu923": {
@@ -9398,6 +9567,7 @@
    "months": 1,
    "name": "weichenxu923",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "wguo7": {
@@ -9456,6 +9626,7 @@
    "months": 2,
    "name": "wguo7",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "whalepark": {
@@ -9515,6 +9686,7 @@
    "months": 3,
    "name": "whalepark",
    "reviewed": 2,
+   "since": "2026",
    "streak": 3
   },
   "wieghx": {
@@ -9569,6 +9741,7 @@
    "months": 1,
    "name": "wieghx",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "wuyan-zs": {
@@ -9618,6 +9791,7 @@
    "months": 1,
    "name": "wuyan-zs",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "xiaoyu-xyz": {
@@ -9672,6 +9846,7 @@
    "months": 1,
    "name": "xiaoyu-xyz",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "xiedeyantu": {
@@ -9730,6 +9905,7 @@
    "months": 1,
    "name": "xiedeyantu",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "xieus": {
@@ -9784,6 +9960,7 @@
    "months": 1,
    "name": "xieus",
    "reviewed": 0,
+   "since": "2024",
    "streak": 1
   },
   "xvchris": {
@@ -9833,6 +10010,7 @@
    "months": 1,
    "name": "xvchris",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "yahavb": {
@@ -9891,6 +10069,7 @@
    "months": 2,
    "name": "yahavb",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "yang1032": {
@@ -9949,6 +10128,7 @@
    "months": 4,
    "name": "Yang1032",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "yaojiejia": {
@@ -10007,6 +10187,7 @@
    "months": 2,
    "name": "yaojiejia",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "yaokaiy": {
@@ -10061,6 +10242,7 @@
    "months": 1,
    "name": "yaokaiy",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "yasas-sri": {
@@ -10115,6 +10297,7 @@
    "months": 1,
    "name": "Yasas-Sri",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "yigitcan-ozturk": {
@@ -10173,6 +10356,7 @@
    "months": 1,
    "name": "yigitcan-ozturk",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "yisususu": {
@@ -10231,6 +10415,7 @@
    "months": 1,
    "name": "yisususu",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "young-1231": {
@@ -10285,6 +10470,7 @@
    "months": 1,
    "name": "Young-1231",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "yujun-qian6": {
@@ -10340,6 +10526,7 @@
    "months": 2,
    "name": "Yujun-Qian6",
    "reviewed": 1,
+   "since": "2026",
    "streak": 1
   },
   "yumestk": {
@@ -10398,6 +10585,7 @@
    "months": 1,
    "name": "yumestk",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "zedongh": {
@@ -10460,22 +10648,23 @@
    "months": 2,
    "name": "zedongh",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "zeyu-zeyu": {
-   "added": 30048,
+   "added": 30086,
    "approvers": [
+    [
+     "googs1025",
+     10
+    ],
     [
      "Jeffwan",
      10
     ],
     [
-     "googs1025",
-     9
-    ],
-    [
      "varungup90",
-     4
+     5
     ],
     [
      "chrikrah",
@@ -10487,13 +10676,13 @@
     "First Brick",
     "First Review"
    ],
-   "deleted": 5221,
+   "deleted": 5246,
    "first": {
     "date": "2026-09-26",
     "number": 2809,
     "title": "[Feat] Answer 503 with Retry-After for a model whose ModelClaim is not placed yet"
    },
-   "merged": 28,
+   "merged": 30,
    "monthly": {
     "merged": [
      0,
@@ -10507,7 +10696,7 @@
      1,
      19,
      5,
-     3
+     5
     ],
     "reviewed": [
      0,
@@ -10527,6 +10716,7 @@
    "months": 4,
    "name": "Zeyu-ZEYU",
    "reviewed": 9,
+   "since": "2026",
    "streak": 4
   },
   "zhangjyr": {
@@ -10595,6 +10785,7 @@
    "months": 8,
    "name": "zhangjyr",
    "reviewed": 30,
+   "since": "2024",
    "streak": 5
   },
   "zhutong196": {
@@ -10649,6 +10840,7 @@
    "months": 2,
    "name": "zhutong196",
    "reviewed": 0,
+   "since": "2026",
    "streak": 2
   },
   "zhuyanhuazhuyanhua": {
@@ -10698,6 +10890,7 @@
    "months": 1,
    "name": "zhuyanhuazhuyanhua",
    "reviewed": 1,
+   "since": "2026",
    "streak": 1
   },
   "zilinfg": {
@@ -10752,6 +10945,7 @@
    "months": 1,
    "name": "zilinfg",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "zlg-codes": {
@@ -10806,6 +11000,7 @@
    "months": 1,
    "name": "zlg-codes",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   },
   "zupengwang": {
@@ -10855,6 +11050,7 @@
    "months": 1,
    "name": "zupengwang",
    "reviewed": 0,
+   "since": "2026",
    "streak": 1
   }
  },

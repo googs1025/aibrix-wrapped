@@ -25,6 +25,16 @@ class Yearbook(unittest.TestCase):
         self.assertEqual(reader['reviewed'], 2)
         self.assertEqual(reader['badges'], ['First Review'])
 
+    def test_since(self):
+        early = pr(3, 8, [7])
+        early['mergedAt'] = '2025-08-01T00:00:00Z'
+        early['reviews']['nodes'][0]['submittedAt'] = '2024-12-03T00:00:00Z'
+        rows = aggregate([pr(4, 1, [1]), early], '2026')
+        self.assertEqual(rows['reader']['since'], '2024')
+        self.assertEqual(rows['author']['since'], '2025')
+        self.assertEqual(rows['author']['merged'], 1)
+        self.assertEqual(rows['reader']['reviewed'], 1)
+
     def test_exclusions(self):
         item = pr(1, 3, [1, 1, 2, 2])
         a, b, c, d = item['reviews']['nodes']
@@ -50,6 +60,7 @@ class Yearbook(unittest.TestCase):
             self.assertEqual(data['year'], year)
             self.assertTrue(data['people'])
             for key, p in data['people'].items():
+                self.assertTrue('2024' <= p['since'] <= year)
                 self.assertEqual(key, p['name'].lower())
                 self.assertTrue(1 <= p['months'] <= 12)
                 self.assertTrue(1 <= len(p['badges']) <= 7)

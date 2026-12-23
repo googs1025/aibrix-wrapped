@@ -39,12 +39,10 @@ def collect(year):
         page = query('pullRequests(first:45,orderBy:{field:UPDATED_AT,direction:DESC}'+cursor+
                      '){nodes{'+FIELDS+'} pageInfo{hasNextPage endCursor}}')['pullRequests']
         for pr in page['nodes']:
-            if pr['updatedAt'][:4] < year:
-                break
             complete(pr,'reviews','state submittedAt author{login __typename}')
             prs[pr['number']] = pr
         print(len(prs), page['nodes'][-1]['updatedAt'], flush=True)
-        if not page['pageInfo']['hasNextPage'] or page['nodes'][-1]['updatedAt'][:4] < year:
+        if not page['pageInfo']['hasNextPage']:
             break
         cursor = after(page)
     dest = CACHE / (year+'.json')

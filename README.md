@@ -6,6 +6,10 @@ An independent community project for contributors to [vllm-project/aibrix](https
 
 Each square on the contributor wall represents one person. Brighter colors mean more months with a merge or review. Hover to explore, click or tap to pin a profile, then select **View card**. Typing an exact username highlights its square. Clearing the input resets the selection.
 
+Use the username suggestions or pick a square on the wall. Select a month to see its totals or an approver to visit their card. If an approver has no activity in that edition, their link opens GitHub. Select the image outside the interactive areas for a full-screen view. On supported phones, long-press the expanded image to save it.
+
+The shared link has a generic social preview. The PNG has a QR code pointing to the project homepage. When hosting elsewhere, replace site/qr.png and the absolute social image URLs in site/index.html.
+
 ## Run locally
 
 With Python 3.10 or newer, run the following from the repository root and open http://127.0.0.1:8834/.
@@ -31,7 +35,7 @@ Only publish the site directory. Raw responses stay in the ignored .cache direct
 
 ## What counts
 
-- UTC calendar years. We scan public PRs ordered by last update and paginate their reviews. Missing identities, bot accounts identified by GitHub and self-reviews are excluded.
+- UTC calendar years. We scan public PRs back to repository creation and paginate their reviews. Contributor since is the first visible merge or non-self review year, excluding issues and unmerged submissions. Missing identities, bot accounts identified by GitHub and self-reviews are excluded.
 - Merged PRs count by merge date. Additions and deletions sum GitHub's per-PR diff totals including docs, generated files and tests.
 - Reviews count distinct PRs by other authors with a submitted review during the year, including comment reviews. Ordinary issue comments do not count. An active month contains at least one merge or submitted review.
 - Up to five approvers appear by distinct merged PRs with a recorded approval by merge time. Multiple people may approve one PR. GitHub may later dismiss or remove reviews.

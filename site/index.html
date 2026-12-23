@@ -4,10 +4,28 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>AIBrix Wrapped · Community yearbook</title>
+    <meta property="og:title" content="AIBrix Wrapped · Community yearbook" />
+    <meta
+      property="og:description"
+      content="Look up your GitHub username and download your AIBrix contribution card."
+    />
+    <meta
+      property="og:image"
+      content="https://googs1025.github.io/aibrix-wrapped/preview.png"
+    />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:image"
+      content="https://googs1025.github.io/aibrix-wrapped/preview.png"
+    />
     <link rel="icon" href="./brand.jpg" />
-    <link rel="stylesheet" href="./style.css?v=7" />
-    <script defer src="./card.js?v=7"></script>
-    <script defer src="./app.js?v=7"></script>
+    <link rel="stylesheet" href="./style.css?v=8" />
+    <script defer src="./card.js?v=8"></script>
+    <script defer src="./interactions.js?v=8"></script>
+    <script defer src="./app.js?v=8"></script>
   </head>
   <body>
     <header>
@@ -31,9 +49,13 @@
           autocomplete="off"
           required
           autocapitalize="none"
-          list="names"
-        /><datalist id="names"></datalist
-        ><select id="year" aria-label="Year">
+          role="combobox"
+          aria-controls="names"
+          aria-expanded="false"
+          aria-autocomplete="list"
+        />
+        <div id="names" role="listbox" aria-label="Contributors" hidden></div>
+        <select id="year" aria-label="Year">
           <option>2026</option>
           <option>2025</option></select
         ><button id="generate" class="primary">View card →</button>
@@ -44,12 +66,15 @@
           <button id="close">← Back to search</button><a id="milestone"></a>
         </div>
         <div class="card-frame">
-          <canvas
-            width="1080"
-            height="1730"
-            role="img"
-            aria-label="Contribution card"
-          ></canvas>
+          <img
+            id="poster"
+            tabindex="0"
+            role="button"
+            aria-haspopup="dialog"
+            alt="Open contribution card"
+          />
+          <div id="regions"></div>
+          <div id="month-info" hidden></div>
           <button
             id="achievements"
             aria-label="View achievement details"
@@ -58,6 +83,11 @@
             <span>i</span>
           </button>
         </div>
+        <dialog id="zoom" aria-label="Full size contribution card">
+          <button aria-label="Close full screen">×</button>
+          <img alt="Contribution card" />
+          <p>Touch and hold the image to save it.</p>
+        </dialog>
         <dialog id="guide" aria-labelledby="guide-title">
           <div class="guide-header">
             <h2 id="guide-title">Achievements</h2>
@@ -72,11 +102,12 @@
         </dialog>
         <div class="actions">
           <button hidden id="native">Share</button
-          ><button id="save" disabled>Download PNG ↓</button
+          ><button id="save" disabled>Save PNG</button
           ><button id="share" disabled>Copy link</button>
         </div>
         <p id="feedback" role="status"></p>
       </article>
+      <div id="tile-tip" hidden></div>
       <section hidden>
         <div class="stats">
           <div><strong></strong>Contributors</div>
@@ -98,6 +129,14 @@
       <footer>
         <span>Public GitHub activity</span><span id="stamp"></span>
       </footer>
+      <nav aria-label="Project links">
+        <a href="https://github.com/googs1025/aibrix-wrapped">GitHub ↗</a>
+        <a href="https://aibrix.readthedocs.io/latest/">AIBrix Docs ↗</a>
+        <a href="https://aibrix.github.io/">Blog ↗</a>
+        <a href="https://github.com/googs1025/aibrix-wrapped/issues"
+          >Feedback ↗</a
+        >
+      </nav>
       <details>
         <summary>How we count contributions</summary>
         <p>
@@ -114,10 +153,11 @@
           time.
         </p>
         <p>
-          Each reviewed PR appears in its first review month of the year. Later
-          reviews of the same PR still count toward active months. First Brick
-          marks the first PR merged this year. Review-only cards show the first
-          review instead.
+          Contributor since uses the first public PR merge or submitted review
+          in this repository. Each reviewed PR appears in its first review month
+          of the year. Later reviews of the same PR still count toward active
+          months. First Brick marks the first PR merged this year. Review-only
+          cards show the first review instead.
         </p>
         <p>
           Select Achievements on your card to see all seven badges, their

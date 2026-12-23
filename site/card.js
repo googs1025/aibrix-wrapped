@@ -51,13 +51,20 @@ function achievementStats(row) {
   };
 }
 
+const qrImage = new Image();
+qrImage.src = "./qr.png";
+
 async function drawCard(canvas, row, snapshot) {
   const [brand, face, ...approvers] = await Promise.all([
     avatar(),
     avatar(row.name),
     ...row.approvers.map(([name]) => avatar(name)),
   ]);
-  canvas.height = approvers.length ? 1730 : 1464;
+  const qrReady = await qrImage.decode().then(
+    () => true,
+    () => false,
+  );
+  canvas.height = approvers.length ? 1830 : 1564;
   const ctx = canvas.getContext("2d"),
     white = "#f3f8ff",
     blue = "#8ad6ff",
@@ -143,7 +150,7 @@ async function drawCard(canvas, row, snapshot) {
   const width = Math.min(ctx.measureText(handle).width, 790);
   portrait(face, row.name, 540 - width / 2 - 12, 210, 50);
   text(handle, 605, 213, 80, white, 700, width);
-  text("AIBrix Contributor", 540, 298, 33, blue, 600);
+  text("Contributor since " + row.since, 540, 298, 33, blue, 600);
   rule(342);
   const stats = [
     [row.merged, "PRs merged"],
@@ -214,6 +221,10 @@ async function drawCard(canvas, row, snapshot) {
     1243,
   );
   const statsByBadge = achievementStats(row);
+  Object.keys(snapshot.rules).forEach((_, i) => {
+    ctx.fillStyle = i < row.badges.length ? blue : "#304458";
+    ctx.fillRect(391 + i * 43, 1264, 38, 4);
+  });
   const shown = row.badges.slice(0, 3);
   shown.forEach((badge, i) => {
     const x = 540 + (i - (shown.length - 1) / 2) * 318;
@@ -221,7 +232,7 @@ async function drawCard(canvas, row, snapshot) {
     ctx.fillStyle = color + "12";
     ctx.strokeStyle = color + "78";
     ctx.beginPath();
-    ctx.roundRect(x - 149, 1269, 298, 54, 27);
+    ctx.roundRect(x - 149, 1278, 298, 54, 27);
     ctx.fill();
     ctx.stroke();
     ctx.font = "600 25px Arial";
@@ -229,7 +240,7 @@ async function drawCard(canvas, row, snapshot) {
     text(
       badgeIcons[badge],
       x - labelWidth / 2 - 5,
-      1297,
+      1305,
       29,
       color,
       400,
@@ -237,8 +248,8 @@ async function drawCard(canvas, row, snapshot) {
       "center",
       '"Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif',
     );
-    text(badge, x + 20, 1297, 25, color, 600, 232);
-    text(statsByBadge[badge], x, 1350, 23, muted, 500, 300);
+    text(badge, x + 20, 1305, 25, color, 600, 232);
+    text(statsByBadge[badge], x, 1356, 23, muted, 500, 300);
   });
   const first = row.first;
   rule(1379);
@@ -279,18 +290,38 @@ async function drawCard(canvas, row, snapshot) {
     "left",
   );
   rule(1530);
-  text("AIBrix wouldn't be the same without you.", 540, 1580, 30, muted);
-  text("Thank you, " + handle + "! ♥", 540, 1628, 36, blue, 700, 926);
   text(
-    "Through " + snapshot.date,
+    "AIBrix wouldn't be the same without you.",
     74,
-    1692,
-    21,
+    1590,
+    31,
     muted,
-    400,
-    480,
+    500,
+    680,
+    "left",
+  );
+  text("Thank you, " + handle + "! ♥", 74, 1640, 37, blue, 700, 680, "left");
+  text(
+    "googs1025.github.io/aibrix-wrapped",
+    74,
+    1710,
+    26,
+    white,
+    500,
+    680,
     "left",
     "monospace",
   );
-  text("#AIBrixWrapped", 1006, 1692, 21, blue, 400, 430, "right", "monospace");
+  text(
+    "Through " + snapshot.date + "    #AIBrixWrapped",
+    74,
+    1760,
+    22,
+    muted,
+    400,
+    680,
+    "left",
+    "monospace",
+  );
+  if (qrReady) ctx.drawImage(qrImage, 801, 1578);
 }
