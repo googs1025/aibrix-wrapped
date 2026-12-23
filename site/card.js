@@ -27,6 +27,16 @@ function avatar(name) {
   return images.get(url);
 }
 
+const badgeIcons = {
+  "First Brick": "🧱",
+  "First Review": "👀",
+  "On Fire": "🔥",
+  "Ship It": "🚀",
+  "Code Guardian": "🛡️",
+  "Team Player": "🤝",
+  "Year-Round Builder": "🏆",
+};
+
 function achievementStats(row) {
   const prs = (n) => n + (n === 1 ? " PR" : " PRs");
   return {
@@ -214,7 +224,20 @@ async function drawCard(canvas, row, snapshot) {
     ctx.roundRect(x - 149, 1269, 298, 54, 27);
     ctx.fill();
     ctx.stroke();
-    text("✦  " + badge, x, 1297, 25, color, 600, 270);
+    ctx.font = "600 25px Arial";
+    const labelWidth = Math.min(232, ctx.measureText(badge).width);
+    text(
+      badgeIcons[badge],
+      x - labelWidth / 2 - 5,
+      1297,
+      29,
+      color,
+      400,
+      34,
+      "center",
+      '"Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif',
+    );
+    text(badge, x + 20, 1297, 25, color, 600, 232);
     text(statsByBadge[badge], x, 1350, 23, muted, 500, 300);
   });
   const first = row.first;

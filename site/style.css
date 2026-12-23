@@ -524,3 +524,12 @@ main h1 {
   display: block;
   margin-top: 12px;
 }
+
+#badge-list b span {
+  font-size: 19px;
+  vertical-align: middle;
+  margin-right: 7px;
+}
+#badge-list li:not(.earned) b span {
+  filter: grayscale(1);
+}

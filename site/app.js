@@ -21,7 +21,10 @@ function updateAchievements(row, snapshot) {
       const earned = row.badges.includes(badge);
       li.classList.toggle("earned", earned);
       const title = document.createElement("b");
-      title.textContent = (earned ? "✓ " : "○ ") + badge;
+      const icon = document.createElement("span");
+      icon.setAttribute("aria-hidden", "true");
+      icon.textContent = badgeIcons[badge];
+      title.append(icon, badge + (earned ? " ✓" : " ○"));
       title.setAttribute(
         "aria-label",
         badge + (earned ? ", unlocked" : ", locked"),
