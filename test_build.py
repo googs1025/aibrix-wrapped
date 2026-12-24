@@ -1,7 +1,7 @@
 import json
 import unittest
 from pathlib import Path
-from build import aggregate, badges, BADGE_RULES, longest_streak
+from build import aggregate, badges, BADGE_RULES, longest_streak, yearbook
 
 
 def pr(number, month, review_months):
@@ -44,6 +44,20 @@ class Yearbook(unittest.TestCase):
         d['submittedAt'] = '2025-12-01T00:00:00Z'
         self.assertEqual(list(aggregate([item], '2026')), ['author'])
 
+    def test_review_impact(self):
+        a, b = pr(1, 4, [1, 2]), pr(2, 2, [3])
+        b['reviews']['nodes'][0]['state'] = 'COMMENTED'
+        a['reviews']['nodes'].append(dict(state='APPROVED', submittedAt='2026-01-02',
+                                         author={'login': 'Jeffwan', '__typename': 'User'}))
+        people, counts = yearbook([a, b], '2026')
+        self.assertEqual(counts, dict(prs=2, reviewers=2, submissions=4,
+                                      maintainers=1, maintainerPRs=1, maintainerSubmissions=1))
+        self.assertEqual(people['reader']['topAuthors'], [('author', 2)])
+        self.assertEqual(people['reader']['approved'], 1)
+        self.assertEqual(people['reader']['authors'], 1)
+        self.assertNotIn('topAuthors', people['author'])
+        self.assertTrue(people['jeffwan']['maintainer'])
+
     def test_badges(self):
         self.assertEqual(badges(50, 100, {1,2,3,5,6,7}, 9), ['First Brick', 'First Review'])
         self.assertEqual(badges(51, 101, set(range(7,13)), 10),
@@ -59,6 +73,12 @@ class Yearbook(unittest.TestCase):
             data = json.loads(Path('site',year+'.json').read_text())
             self.assertEqual(data['year'], year)
             self.assertTrue(data['people'])
+            reviewers = [p for p in data['people'].values() if p['reviewed']]
+            self.assertEqual(data['reviews']['reviewers'], len(reviewers))
+            self.assertEqual(data['reviews']['maintainers'], sum(p['maintainer'] for p in reviewers))
+            for row in reviewers:
+                self.assertLessEqual(row['approved'], row['reviewed'])
+                self.assertLessEqual(sum(n for _, n in row['topAuthors']), row['reviewed'])
             for key, p in data['people'].items():
                 self.assertTrue('2024' <= p['since'] <= year)
                 self.assertEqual(key, p['name'].lower())

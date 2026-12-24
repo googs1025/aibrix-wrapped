@@ -49,7 +49,7 @@ function updateAchievements(row, snapshot, height) {
     "Achievements: " + score + ". View details",
   );
   $("#achievements").style.top =
-    ((row.approvers.length ? 1243 : 977) / height) * 100 + "%";
+    ((1243 + cardOffset(row)) / height) * 100 + "%";
 }
 $("#achievements").onclick = () => $("#guide").showModal();
 $("#dismiss").onclick = () => $("#guide").close();
@@ -93,7 +93,7 @@ function resetCard() {
 
 async function loadYear(year) {
   if (!cache.has(year)) {
-    const response = await fetch("./" + year + ".json?v=8");
+    const response = await fetch("./" + year + ".json?v=9");
     if (!response.ok) throw new Error("snapshot unavailable");
     cache.set(year, await response.json());
   }
@@ -181,8 +181,80 @@ function hideTip() {
 wall.addEventListener("pointerleave", hideTip);
 window.addEventListener("scroll", hideTip, { passive: true });
 window.addEventListener("resize", hideTip);
+function renderReviewers(snapshot) {
+  const list = $("#reviewers"),
+    more = $("#more");
+  const rows = Object.values(snapshot.people)
+    .filter((r) => r.reviewed)
+    .sort((a, b) =>
+      a.name.localeCompare(b.name, "en", { sensitivity: "base" }),
+    );
+  function filter(maintainersOnly) {
+    const group = rows.filter((r) => !maintainersOnly || r.maintainer);
+    const stats = snapshot.reviews;
+    const prs = maintainersOnly ? stats.maintainerPRs : stats.prs;
+    const reviews = maintainersOnly
+      ? stats.maintainerSubmissions
+      : stats.submissions;
+    $("#everyone").setAttribute("aria-pressed", String(!maintainersOnly));
+    $("#maintainers").setAttribute("aria-pressed", String(maintainersOnly));
+    $("#review-counts").textContent =
+      group.length +
+      " reviewers · " +
+      prs.toLocaleString("en-US") +
+      " distinct PRs · " +
+      reviews.toLocaleString("en-US") +
+      " reviews submitted";
+    list.replaceChildren(
+      ...group.map((row) => {
+        const link = document.createElement("a");
+        link.href =
+          "?" + new URLSearchParams({ year: snapshot.year, user: row.name });
+        const img = new Image(52, 52);
+        img.loading = "lazy";
+        img.alt = "";
+        img.src =
+          "https://avatars.githubusercontent.com/" +
+          encodeURIComponent(row.name) +
+          "?s=112";
+        img.onerror = () => {
+          img.hidden = true;
+        };
+        const name = document.createElement("b");
+        name.textContent = "@" + row.name;
+        const count = document.createElement("span");
+        count.textContent =
+          row.reviewed + (row.reviewed === 1 ? " PR" : " PRs");
+        link.append(img, name, count);
+        if (row.maintainer) {
+          const badge = document.createElement("small");
+          badge.textContent = "Maintainer";
+          link.append(badge);
+        }
+        return link;
+      }),
+    );
+    function expand(open) {
+      more.hidden = group.length <= 6;
+      more.setAttribute("aria-expanded", String(open));
+      more.textContent = open
+        ? "Show fewer"
+        : "View all " + group.length + " reviewers";
+      Array.from(list.children).forEach(
+        (link, i) => (link.hidden = !open && i >= 6),
+      );
+    }
+    expand(false);
+    more.onclick = () => expand(more.getAttribute("aria-expanded") !== "true");
+  }
+  $("#everyone").onclick = () => filter(false);
+  $("#maintainers").onclick = () => filter(true);
+  filter(false);
+}
+
 function renderWall(snapshot) {
   if (wall.dataset.year === snapshot.year) return;
+  renderReviewers(snapshot);
   const rows = Object.values(snapshot.people);
   const totals = [
     rows.length,
@@ -310,6 +382,13 @@ async function show(suggestions = false) {
         row.deleted + " deleted",
         "Monthly activity " + activity.join("; "),
         "Approvers " + row.approvers.join("; "),
+        ...(row.reviewed
+          ? [
+              row.approved + " PRs approved",
+              row.authors + " authors reviewed",
+              "Most reviewed authors: " + row.topAuthors.join("; "),
+            ]
+          : []),
         row.badges.join(", "),
         kind + " #" + first.number + " " + first.date + " " + first.title,
       ].join(". "),

@@ -54,17 +54,26 @@ function achievementStats(row) {
 const qrImage = new Image();
 qrImage.src = "./qr.png";
 
+function impactY(row) {
+  return row.approvers.length ? 1210 : 944;
+}
+
+function cardOffset(row) {
+  return impactY(row) - 1210 + (row.reviewed ? 350 : 0);
+}
+
 async function drawCard(canvas, row, snapshot) {
-  const [brand, face, ...approvers] = await Promise.all([
+  const [brand, face, approvers, authors] = await Promise.all([
     avatar(),
     avatar(row.name),
-    ...row.approvers.map(([name]) => avatar(name)),
+    Promise.all(row.approvers.map(([name]) => avatar(name))),
+    Promise.all((row.topAuthors || []).map(([name]) => avatar(name))),
   ]);
   const qrReady = await qrImage.decode().then(
     () => true,
     () => false,
   );
-  canvas.height = approvers.length ? 1830 : 1564;
+  canvas.height = 1830 + cardOffset(row);
   const ctx = canvas.getContext("2d"),
     white = "#f3f8ff",
     blue = "#8ad6ff",
@@ -212,7 +221,32 @@ async function drawCard(canvas, row, snapshot) {
       text(fmt(n) + (n === 1 ? " PR" : " PRs"), x, 1174, 22, blue);
     });
     rule(1210);
-  } else ctx.translate(0, -266);
+  }
+  if (row.reviewed) {
+    const y = impactY(row);
+    heading("REVIEW IMPACT", y + 44);
+    [
+      [row.reviewed, "PRs reviewed"],
+      [row.approved, "PRs approved"],
+      [row.authors, "PR authors"],
+    ].forEach(([value, label], i) => {
+      const x = 230 + i * 310;
+      text(fmt(value), x, y + 101, 44, white, 700);
+      text(label, x, y + 143, 24, muted);
+    });
+    if (authors.length) {
+      text("Authors I reviewed most", 540, y + 192, 23, blue, 500);
+      row.topAuthors.forEach(([name, count], i) => {
+        const step = Math.min(255, 960 / authors.length);
+        const x = 540 + (i - (authors.length - 1) / 2) * step;
+        portrait(authors[i], name, x, y + 245, 29);
+        text("@" + name, x, y + 300, 22, white, 500, step - 12);
+        text(fmt(count) + (count === 1 ? " PR" : " PRs"), x, y + 328, 20, blue);
+      });
+    } else text("Author details unavailable", 540, y + 250, 25, muted);
+    rule(y + 350);
+  }
+  ctx.translate(0, cardOffset(row));
   heading(
     "ACHIEVEMENTS  ·  " +
       row.badges.length +

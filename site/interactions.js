@@ -161,17 +161,22 @@ function cardRegions(row, snapshot, height) {
     };
     place(button, 72 + 78 * i, 704, 78, 228);
   });
-  const step = Math.min(255, 960 / row.approvers.length);
-  row.approvers.forEach(([name], i) => {
-    const a = document.createElement("a");
-    const inYear = Object.hasOwn(snapshot.people, name.toLowerCase());
-    a.href = inYear
-      ? "?" + new URLSearchParams({ year: snapshot.year, user: name })
-      : "https://github.com/" + encodeURIComponent(name);
-    a.title = inYear
-      ? "View @" + name + "'s card"
-      : "View @" + name + " on GitHub";
-    a.setAttribute("aria-label", a.title);
-    place(a, 540 + (i - row.approvers.length / 2) * step, 1011, step, 182);
-  });
+  function peopleLinks(people, y, h) {
+    if (!people.length) return;
+    const step = Math.min(255, 960 / people.length);
+    people.forEach(([name], i) => {
+      const a = document.createElement("a");
+      const inYear = Object.hasOwn(snapshot.people, name.toLowerCase());
+      a.href = inYear
+        ? "?" + new URLSearchParams({ year: snapshot.year, user: name })
+        : "https://github.com/" + encodeURIComponent(name);
+      a.title = inYear
+        ? "View @" + name + "'s card"
+        : "View @" + name + " on GitHub";
+      a.setAttribute("aria-label", a.title);
+      place(a, 540 + (i - people.length / 2) * step, y, step, h);
+    });
+  }
+  peopleLinks(row.approvers, 1011, 182);
+  if (row.reviewed) peopleLinks(row.topAuthors, impactY(row) + 211, 132);
 }

@@ -22,10 +22,10 @@
       content="https://googs1025.github.io/aibrix-wrapped/preview.png"
     />
     <link rel="icon" href="./brand.jpg" />
-    <link rel="stylesheet" href="./style.css?v=8" />
-    <script defer src="./card.js?v=8"></script>
-    <script defer src="./interactions.js?v=8"></script>
-    <script defer src="./app.js?v=8"></script>
+    <link rel="stylesheet" href="./style.css?v=9" />
+    <script defer src="./card.js?v=9"></script>
+    <script defer src="./interactions.js?v=9"></script>
+    <script defer src="./app.js?v=9"></script>
   </head>
   <body>
     <header>
@@ -125,6 +125,23 @@
         </div>
         <div class="grid" aria-label="Contributors"></div>
         <div class="who" aria-live="polite"></div>
+        <div class="reviews">
+          <h2>Behind the Reviews</h2>
+          <p>Thank you to everyone who took the time to review a PR.</p>
+          <div class="filters" role="group" aria-label="Reviewer group">
+            <button id="everyone" aria-pressed="true">All reviewers</button>
+            <button id="maintainers" aria-pressed="false">
+              Current maintainers
+            </button>
+          </div>
+          <p id="review-counts" aria-live="polite"></p>
+          <div id="reviewers"></div>
+          <button
+            id="more"
+            aria-controls="reviewers"
+            aria-expanded="false"
+          ></button>
+        </div>
       </section>
       <footer>
         <span>Public GitHub activity</span><span id="stamp"></span>

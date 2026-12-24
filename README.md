@@ -10,6 +10,12 @@ Use the username suggestions or pick a square on the wall. Select a month to see
 
 The shared link has a generic social preview. The PNG has a QR code pointing to the project homepage. When hosting elsewhere, replace site/qr.png and the absolute social image URLs in site/index.html.
 
+## Behind the Reviews
+
+The wall lists contributors who submitted reviews, alphabetically. The filter uses the [current maintainer roster](https://github.com/vllm-project/aibrix/blob/ace7b1ed99988678020a12521e7962792ff95637/docs/source/community/community.rst) from December 24, 2026 for both editions, including activity before appointment. Update MAINTAINERS in build.py when the roster changes and rebuild both years.
+
+Each group counts distinct PRs across reviewers separately from total review submissions. Review Impact appears for reviewers only. Approvals count distinct PRs with an APPROVED review submitted that year, irrespective of merge date. The four most reviewed authors are ordered by distinct PRs, then username. Unknown and bot authors do not contribute to author counts.
+
 ## Run locally
 
 With Python 3.10 or newer, run the following from the repository root and open http://127.0.0.1:8834/.

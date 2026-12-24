@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "people": {
   "1fanwang": {
    "added": 661,
@@ -112,11 +112,11 @@
    "streak": 1
   },
   "aarnavnoble": {
-   "added": 8182,
+   "added": 8219,
    "approvers": [
     [
      "googs1025",
-     15
+     16
     ],
     [
      "varungup90",
@@ -127,13 +127,13 @@
    "badges": [
     "First Brick"
    ],
-   "deleted": 929,
+   "deleted": 930,
    "first": {
     "date": "2026-10-12",
     "number": 3010,
     "title": "[Bug] Match the PodAutoscaler owner kind when mapping HPA events"
    },
-   "merged": 44,
+   "merged": 45,
    "monthly": {
     "merged": [
      0,
@@ -147,7 +147,7 @@
      0,
      38,
      4,
-     2
+     3
     ],
     "reviewed": [
      0,
@@ -896,10 +896,14 @@
    "streak": 1
   },
   "ashrafahmed9": {
-   "added": 108,
+   "added": 160,
    "approvers": [
     [
      "googs1025",
+     1
+    ],
+    [
+     "varungup90",
      1
     ]
    ],
@@ -907,13 +911,13 @@
    "badges": [
     "First Brick"
    ],
-   "deleted": 10,
+   "deleted": 13,
    "first": {
     "date": "2026-12-18",
     "number": 3910,
     "title": "[Bug][API] Accept 24:00 as PodAutoscaler schedule endTime"
    },
-   "merged": 1,
+   "merged": 2,
    "monthly": {
     "merged": [
      0,
@@ -927,7 +931,7 @@
      0,
      0,
      0,
-     1
+     2
     ],
     "reviewed": [
      0,
@@ -1272,6 +1276,7 @@
   },
   "bolubo": {
    "added": 13616,
+   "approved": 0,
    "approvers": [
     [
      "varungup90",
@@ -1301,6 +1306,7 @@
     "number": 2750,
     "title": "[TEST] Add streaming chunk-edge coverage to Gateway integration suite"
    },
+   "maintainer": false,
    "merged": 30,
    "monthly": {
     "merged": [
@@ -1336,7 +1342,25 @@
    "name": "bolubo",
    "reviewed": 7,
    "since": "2026",
-   "streak": 4
+   "streak": 4,
+   "topAuthors": [
+    [
+     "varungup90",
+     2
+    ],
+    [
+     "googs1025",
+     1
+    ],
+    [
+     "jiangxiaobin96",
+     1
+    ],
+    [
+     "lllleolin-max",
+     1
+    ]
+   ]
   },
   "bryandero98": {
    "added": 106,
@@ -1505,6 +1529,7 @@
   },
   "carolwinddd": {
    "added": 2185,
+   "approved": 1,
    "approvers": [
     [
      "Jeffwan",
@@ -1522,6 +1547,7 @@
     "number": 2387,
     "title": "feat(gateway): add conductor algorithm as prefill/decode score policy for PD router"
    },
+   "maintainer": false,
    "merged": 2,
    "monthly": {
     "merged": [
@@ -1557,7 +1583,13 @@
    "name": "CarolWinddd",
    "reviewed": 1,
    "since": "2026",
-   "streak": 2
+   "streak": 2,
+   "topAuthors": [
+    [
+     "pjdurden",
+     1
+    ]
+   ]
   },
   "catyans": {
    "added": 863,
@@ -1725,6 +1757,7 @@
   },
   "chrikrah": {
    "added": 0,
+   "approved": 4,
    "approvers": [],
    "authors": 4,
    "badges": [
@@ -1736,6 +1769,7 @@
     "number": 3396,
     "title": "[Bug] Restart a ModelClaim engine that stays unready after it was ready"
    },
+   "maintainer": false,
    "merged": 0,
    "monthly": {
     "merged": [
@@ -1771,7 +1805,25 @@
    "name": "chrikrah",
    "reviewed": 4,
    "since": "2026",
-   "streak": 2
+   "streak": 2,
+   "topAuthors": [
+    [
+     "devinhuang2001",
+     1
+    ],
+    [
+     "shivangsharma01",
+     1
+    ],
+    [
+     "yisususu",
+     1
+    ],
+    [
+     "Zeyu-ZEYU",
+     1
+    ]
+   ]
   },
   "czczycz": {
    "added": 7543,
@@ -1884,6 +1936,7 @@
   },
   "daveli8086": {
    "added": 3016,
+   "approved": 0,
    "approvers": [
     [
      "varungup90",
@@ -1901,6 +1954,7 @@
     "number": 2153,
     "title": "fix: update metric name in throughput routing strategy"
    },
+   "maintainer": false,
    "merged": 2,
    "monthly": {
     "merged": [
@@ -1936,7 +1990,13 @@
    "name": "DaveLi8086",
    "reviewed": 1,
    "since": "2026",
-   "streak": 2
+   "streak": 2,
+   "topAuthors": [
+    [
+     "paranoidRick",
+     1
+    ]
+   ]
   },
   "dczhu": {
    "added": 2167,
@@ -2488,6 +2548,7 @@
   },
   "dsthakurrawat": {
    "added": 2575,
+   "approved": 0,
    "approvers": [
     [
      "varungup90",
@@ -2509,6 +2570,7 @@
     "number": 2643,
     "title": "docs: document both multi-node inference orchestration paths"
    },
+   "maintainer": false,
    "merged": 9,
    "monthly": {
     "merged": [
@@ -2544,10 +2606,17 @@
    "name": "DsThakurRawat",
    "reviewed": 1,
    "since": "2026",
-   "streak": 5
+   "streak": 5,
+   "topAuthors": [
+    [
+     "varungup90",
+     1
+    ]
+   ]
   },
   "dwyaneshi": {
    "added": 65348,
+   "approved": 26,
    "approvers": [
     [
      "Jeffwan",
@@ -2584,6 +2653,7 @@
     "number": 1947,
     "title": "[Feature] KVCache support block-first layout"
    },
+   "maintainer": true,
    "merged": 58,
    "monthly": {
     "merged": [
@@ -2619,7 +2689,25 @@
    "name": "DwyaneShi",
    "reviewed": 33,
    "since": "2024",
-   "streak": 8
+   "streak": 8,
+   "topAuthors": [
+    [
+     "zhangjyr",
+     13
+    ],
+    [
+     "Jeffwan",
+     6
+    ],
+    [
+     "dczhu",
+     2
+    ],
+    [
+     "nwangfw",
+     2
+    ]
+   ]
   },
   "ecgang": {
    "added": 97,
@@ -2678,6 +2766,7 @@
   },
   "erenata16": {
    "added": 4,
+   "approved": 0,
    "approvers": [],
    "authors": 4,
    "badges": [
@@ -2690,6 +2779,7 @@
     "number": 2572,
     "title": "Close the mkstemp descriptor before unlinking in the batch driver test"
    },
+   "maintainer": false,
    "merged": 1,
    "monthly": {
     "merged": [
@@ -2725,7 +2815,25 @@
    "name": "ErenAta16",
    "reviewed": 5,
    "since": "2026",
-   "streak": 2
+   "streak": 2,
+   "topAuthors": [
+    [
+     "rayne-Li",
+     2
+    ],
+    [
+     "scarlet25151",
+     1
+    ],
+    [
+     "tokiospeed",
+     1
+    ],
+    [
+     "tomsen02",
+     1
+    ]
+   ]
   },
   "erictanjn": {
    "added": 183,
@@ -3388,6 +3496,7 @@
   },
   "googs1025": {
    "added": 75208,
+   "approved": 144,
    "approvers": [
     [
      "varungup90",
@@ -3421,6 +3530,7 @@
     "number": 2059,
     "title": "[bug] Fix flaky test TestRandomRouting"
    },
+   "maintainer": true,
    "merged": 86,
    "monthly": {
     "merged": [
@@ -3449,14 +3559,32 @@
      34,
      60,
      35,
-     49
+     50
     ]
    },
    "months": 11,
    "name": "googs1025",
-   "reviewed": 214,
+   "reviewed": 215,
    "since": "2025",
-   "streak": 7
+   "streak": 7,
+   "topAuthors": [
+    [
+     "varungup90",
+     27
+    ],
+    [
+     "AarnavNoble",
+     18
+    ],
+    [
+     "Zeyu-ZEYU",
+     13
+    ],
+    [
+     "Jeffwan",
+     11
+    ]
+   ]
   },
   "hamacekh": {
    "added": 273,
@@ -4321,6 +4449,7 @@
   },
   "jasonlee-1024": {
    "added": 4,
+   "approved": 0,
    "approvers": [],
    "authors": 1,
    "badges": [
@@ -4333,6 +4462,7 @@
     "number": 1990,
     "title": "fix: add missing imports in chat app routers"
    },
+   "maintainer": false,
    "merged": 1,
    "monthly": {
     "merged": [
@@ -4368,10 +4498,17 @@
    "name": "jasonlee-1024",
    "reviewed": 2,
    "since": "2026",
-   "streak": 1
+   "streak": 1,
+   "topAuthors": [
+    [
+     "Yujun-Qian6",
+     2
+    ]
+   ]
   },
   "jeffwan": {
    "added": 135440,
+   "approved": 159,
    "approvers": [
     [
      "varungup90",
@@ -4410,6 +4547,7 @@
     "number": 1871,
     "title": "feat(docker-compose): polish simplified installation setup"
    },
+   "maintainer": true,
    "merged": 144,
    "monthly": {
     "merged": [
@@ -4445,7 +4583,25 @@
    "name": "Jeffwan",
    "reviewed": 202,
    "since": "2024",
-   "streak": 12
+   "streak": 12,
+   "topAuthors": [
+    [
+     "varungup90",
+     33
+    ],
+    [
+     "DwyaneShi",
+     31
+    ],
+    [
+     "googs1025",
+     18
+    ],
+    [
+     "zhangjyr",
+     15
+    ]
+   ]
   },
   "jiangxiaobin96": {
    "added": 347,
@@ -4618,6 +4774,7 @@
   },
   "jinkim48": {
    "added": 10993,
+   "approved": 0,
    "approvers": [
     [
      "Jeffwan",
@@ -4632,7 +4789,7 @@
      1
     ]
    ],
-   "authors": 1,
+   "authors": 2,
    "badges": [
     "First Brick",
     "First Review"
@@ -4643,6 +4800,7 @@
     "number": 2232,
     "title": "[Bug] Fix stale-handle KeyError and slot_mapping buffer overflow in connector type2"
    },
+   "maintainer": false,
    "merged": 6,
    "monthly": {
     "merged": [
@@ -4671,14 +4829,24 @@
      0,
      0,
      0,
-     0
+     1
     ]
    },
-   "months": 3,
+   "months": 4,
    "name": "JinKim48",
-   "reviewed": 1,
+   "reviewed": 2,
    "since": "2026",
-   "streak": 3
+   "streak": 3,
+   "topAuthors": [
+    [
+     "Suyi32",
+     1
+    ],
+    [
+     "whalepark",
+     1
+    ]
+   ]
   },
   "johnsonshi": {
    "added": 3212,
@@ -5133,6 +5301,7 @@
   },
   "lingyi-liang": {
    "added": 4437,
+   "approved": 0,
    "approvers": [
     [
      "googs1025",
@@ -5162,6 +5331,7 @@
     "number": 3114,
     "title": "[Bug] Keep late KV events out of evicted context indexes"
    },
+   "maintainer": false,
    "merged": 15,
    "monthly": {
     "merged": [
@@ -5197,7 +5367,13 @@
    "name": "LingYi-Liang",
    "reviewed": 1,
    "since": "2026",
-   "streak": 3
+   "streak": 3,
+   "topAuthors": [
+    [
+     "beastgotfried",
+     1
+    ]
+   ]
   },
   "linolayani": {
    "added": 81,
@@ -5909,6 +6085,7 @@
   },
   "nurali-techie": {
    "added": 735,
+   "approved": 0,
    "approvers": [
     [
      "googs1025",
@@ -5926,6 +6103,7 @@
     "number": 1853,
     "title": "[Feat] Support LoRA loading/unloading for SGLang"
    },
+   "maintainer": false,
    "merged": 2,
    "monthly": {
     "merged": [
@@ -5961,10 +6139,21 @@
    "name": "nurali-techie",
    "reviewed": 2,
    "since": "2025",
-   "streak": 1
+   "streak": 1,
+   "topAuthors": [
+    [
+     "Jeffwan",
+     1
+    ],
+    [
+     "varungup90",
+     1
+    ]
+   ]
   },
   "nwangfw": {
    "added": 3092,
+   "approved": 2,
    "approvers": [
     [
      "Jeffwan",
@@ -5986,6 +6175,7 @@
     "number": 2184,
     "title": "feat(batch): basic planner passthrough for integration test"
    },
+   "maintainer": false,
    "merged": 7,
    "monthly": {
     "merged": [
@@ -6021,7 +6211,13 @@
    "name": "nwangfw",
    "reviewed": 2,
    "since": "2024",
-   "streak": 3
+   "streak": 3,
+   "topAuthors": [
+    [
+     "DwyaneShi",
+     2
+    ]
+   ]
   },
   "omerap12": {
    "added": 216,
@@ -6139,6 +6335,7 @@
   },
   "pandacooming": {
    "added": 40247,
+   "approved": 4,
    "approvers": [
     [
      "varungup90",
@@ -6156,6 +6353,7 @@
     "number": 3254,
     "title": "[Feat] Cut gateway routing cost per pod without changing the decision rule"
    },
+   "maintainer": false,
    "merged": 41,
    "monthly": {
     "merged": [
@@ -6191,7 +6389,25 @@
    "name": "pandacooming",
    "reviewed": 17,
    "since": "2026",
-   "streak": 3
+   "streak": 3,
+   "topAuthors": [
+    [
+     "varungup90",
+     14
+    ],
+    [
+     "bolubo",
+     1
+    ],
+    [
+     "DsThakurRawat",
+     1
+    ],
+    [
+     "googs1025",
+     1
+    ]
+   ]
   },
   "paramveersingh-s": {
    "added": 1194,
@@ -6760,6 +6976,7 @@
   },
   "ptimizeroracle": {
    "added": 112,
+   "approved": 1,
    "approvers": [],
    "authors": 6,
    "badges": [
@@ -6772,6 +6989,7 @@
     "number": 2964,
     "title": "[Bug] Count assistant tool_calls in the chat routing text"
    },
+   "maintainer": false,
    "merged": 2,
    "monthly": {
     "merged": [
@@ -6807,7 +7025,25 @@
    "name": "ptimizeroracle",
    "reviewed": 6,
    "since": "2026",
-   "streak": 1
+   "streak": 1,
+   "topAuthors": [
+    [
+     "AarnavNoble",
+     1
+    ],
+    [
+     "ANONYMOUSZED-beep",
+     1
+    ],
+    [
+     "bolubo",
+     1
+    ],
+    [
+     "hengguangcui11-cyber",
+     1
+    ]
+   ]
   },
   "pujitha24": {
    "added": 1101,
@@ -7860,6 +8096,7 @@
   },
   "saylee21": {
    "added": 4828,
+   "approved": 1,
    "approvers": [
     [
      "varungup90",
@@ -7878,6 +8115,7 @@
     "number": 2959,
     "title": "[Bug] Fix flaky test_job_restore_after_mds_crash_during_in_progress (crash re-arms on restart)"
    },
+   "maintainer": false,
    "merged": 12,
    "monthly": {
     "merged": [
@@ -7913,10 +8151,29 @@
    "name": "saylee21",
    "reviewed": 22,
    "since": "2026",
-   "streak": 3
+   "streak": 3,
+   "topAuthors": [
+    [
+     "DsThakurRawat",
+     3
+    ],
+    [
+     "jiangxiaobin96",
+     2
+    ],
+    [
+     "Kcodess2807",
+     2
+    ],
+    [
+     "Kirep-06",
+     2
+    ]
+   ]
   },
   "scarlet25151": {
    "added": 18842,
+   "approved": 67,
    "approvers": [
     [
      "varungup90",
@@ -7947,6 +8204,7 @@
     "number": 1907,
     "title": "[Feat] Add metrics support in the gateway"
    },
+   "maintainer": false,
    "merged": 29,
    "monthly": {
     "merged": [
@@ -7982,7 +8240,25 @@
    "name": "scarlet25151",
    "reviewed": 73,
    "since": "2025",
-   "streak": 7
+   "streak": 7,
+   "topAuthors": [
+    [
+     "varungup90",
+     41
+    ],
+    [
+     "Jeffwan",
+     17
+    ],
+    [
+     "DwyaneShi",
+     8
+    ],
+    [
+     "zhangjyr",
+     5
+    ]
+   ]
   },
   "sceneryback": {
    "added": 7,
@@ -8478,6 +8754,7 @@
   },
   "sohom-cs": {
    "added": 2720,
+   "approved": 1,
    "approvers": [
     [
      "varungup90",
@@ -8495,6 +8772,7 @@
     "number": 2907,
     "title": "[Bug] Apply replayed KV event batches instead of leaving them unread"
    },
+   "maintainer": false,
    "merged": 7,
    "monthly": {
     "merged": [
@@ -8530,7 +8808,13 @@
    "name": "sohom-cs",
    "reviewed": 1,
    "since": "2026",
-   "streak": 3
+   "streak": 3,
+   "topAuthors": [
+    [
+     "wguo7",
+     1
+    ]
+   ]
   },
   "spicysharkco": {
    "added": 912,
@@ -9266,6 +9550,7 @@
   },
   "varungup90": {
    "added": 143593,
+   "approved": 403,
    "approvers": [
     [
      "scarlet25151",
@@ -9288,7 +9573,7 @@
      3
     ]
    ],
-   "authors": 153,
+   "authors": 154,
    "badges": [
     "Year-Round Builder",
     "Code Guardian",
@@ -9304,6 +9589,7 @@
     "number": 1892,
     "title": "Update metrics to align with latest version of vllm"
    },
+   "maintainer": true,
    "merged": 143,
    "monthly": {
     "merged": [
@@ -9332,17 +9618,36 @@
      89,
      204,
      157,
-     73
+     75
     ]
    },
    "months": 12,
    "name": "varungup90",
-   "reviewed": 646,
+   "reviewed": 648,
    "since": "2024",
-   "streak": 12
+   "streak": 12,
+   "topAuthors": [
+    [
+     "googs1025",
+     63
+    ],
+    [
+     "pandacooming",
+     41
+    ],
+    [
+     "AarnavNoble",
+     34
+    ],
+    [
+     "Jeffwan",
+     27
+    ]
+   ]
   },
   "vatsalyatandon": {
    "added": 2014,
+   "approved": 1,
    "approvers": [
     [
      "varungup90",
@@ -9364,6 +9669,7 @@
     "number": 3502,
     "title": "[Bug] Export realtime_running_requests_drain_rate_1m from the gateway plugin"
    },
+   "maintainer": false,
    "merged": 9,
    "monthly": {
     "merged": [
@@ -9399,7 +9705,25 @@
    "name": "vatsalyatandon",
    "reviewed": 7,
    "since": "2026",
-   "streak": 2
+   "streak": 2,
+   "topAuthors": [
+    [
+     "bolubo",
+     1
+    ],
+    [
+     "Kcodess2807",
+     1
+    ],
+    [
+     "Kirep-06",
+     1
+    ],
+    [
+     "pandacooming",
+     1
+    ]
+   ]
   },
   "vidit-lab": {
    "added": 451,
@@ -9631,6 +9955,7 @@
   },
   "whalepark": {
    "added": 14416,
+   "approved": 0,
    "approvers": [
     [
      "varungup90",
@@ -9652,6 +9977,7 @@
     "number": 2165,
     "title": "[Misc] Add brixbench benchmark module"
    },
+   "maintainer": false,
    "merged": 4,
    "monthly": {
     "merged": [
@@ -9687,7 +10013,13 @@
    "name": "whalepark",
    "reviewed": 2,
    "since": "2026",
-   "streak": 3
+   "streak": 3,
+   "topAuthors": [
+    [
+     "JinKim48",
+     2
+    ]
+   ]
   },
   "wieghx": {
    "added": 411,
@@ -10131,6 +10463,61 @@
    "since": "2026",
    "streak": 1
   },
+  "yanpengqi7": {
+   "added": 59,
+   "approvers": [
+    [
+     "varungup90",
+     1
+    ]
+   ],
+   "authors": 0,
+   "badges": [
+    "First Brick"
+   ],
+   "deleted": 23,
+   "first": {
+    "date": "2026-12-23",
+    "number": 3990,
+    "title": "[Docs] Document /health_generate as a vLLM readiness probe"
+   },
+   "merged": 1,
+   "monthly": {
+    "merged": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    "reviewed": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "months": 1,
+   "name": "YanpengQi7",
+   "reviewed": 0,
+   "since": "2026",
+   "streak": 1
+  },
   "yaojiejia": {
    "added": 2939,
    "approvers": [
@@ -10475,6 +10862,7 @@
   },
   "yujun-qian6": {
    "added": 570,
+   "approved": 0,
    "approvers": [
     [
      "Jeffwan",
@@ -10492,6 +10880,7 @@
     "number": 1996,
     "title": "[API] Support image attachments in chat flow with backend images handling"
    },
+   "maintainer": false,
    "merged": 4,
    "monthly": {
     "merged": [
@@ -10527,7 +10916,13 @@
    "name": "Yujun-Qian6",
    "reviewed": 1,
    "since": "2026",
-   "streak": 1
+   "streak": 1,
+   "topAuthors": [
+    [
+     "Jeffwan",
+     1
+    ]
+   ]
   },
   "yumestk": {
    "added": 140,
@@ -10653,6 +11048,7 @@
   },
   "zeyu-zeyu": {
    "added": 30086,
+   "approved": 8,
    "approvers": [
     [
      "googs1025",
@@ -10682,6 +11078,7 @@
     "number": 2809,
     "title": "[Feat] Answer 503 with Retry-After for a model whose ModelClaim is not placed yet"
    },
+   "maintainer": false,
    "merged": 30,
    "monthly": {
     "merged": [
@@ -10717,10 +11114,25 @@
    "name": "Zeyu-ZEYU",
    "reviewed": 9,
    "since": "2026",
-   "streak": 4
+   "streak": 4,
+   "topAuthors": [
+    [
+     "googs1025",
+     6
+    ],
+    [
+     "Jackmeson1",
+     2
+    ],
+    [
+     "jiangxiaobin96",
+     1
+    ]
+   ]
   },
   "zhangjyr": {
    "added": 48462,
+   "approved": 23,
    "approvers": [
     [
      "Jeffwan",
@@ -10751,6 +11163,7 @@
     "number": 2185,
     "title": "Batch refactoring to support dynamic worker. Deployment can be used as job worker now."
    },
+   "maintainer": true,
    "merged": 31,
    "monthly": {
     "merged": [
@@ -10786,7 +11199,25 @@
    "name": "zhangjyr",
    "reviewed": 30,
    "since": "2024",
-   "streak": 5
+   "streak": 5,
+   "topAuthors": [
+    [
+     "varungup90",
+     10
+    ],
+    [
+     "Jeffwan",
+     6
+    ],
+    [
+     "Jackmeson1",
+     2
+    ],
+    [
+     "scarlet25151",
+     2
+    ]
+   ]
   },
   "zhutong196": {
    "added": 72,
@@ -10845,6 +11276,7 @@
   },
   "zhuyanhuazhuyanhua": {
    "added": 0,
+   "approved": 0,
    "approvers": [],
    "authors": 1,
    "badges": [
@@ -10856,6 +11288,7 @@
     "number": 3808,
     "title": "[Docs] Add a vLLM-Omni StormService serving sample"
    },
+   "maintainer": false,
    "merged": 0,
    "monthly": {
     "merged": [
@@ -10891,7 +11324,13 @@
    "name": "zhuyanhuazhuyanhua",
    "reviewed": 1,
    "since": "2026",
-   "streak": 1
+   "streak": 1,
+   "topAuthors": [
+    [
+     "googs1025",
+     1
+    ]
+   ]
   },
   "zilinfg": {
    "added": 45,
@@ -11053,6 +11492,14 @@
    "since": "2026",
    "streak": 1
   }
+ },
+ "reviews": {
+  "maintainerPRs": 978,
+  "maintainerSubmissions": 2082,
+  "maintainers": 5,
+  "prs": 1050,
+  "reviewers": 26,
+  "submissions": 2312
  },
  "rules": {
   "Code Guardian": "Review more than 100 distinct PRs by others.",
